@@ -1,0 +1,95 @@
+{"day":46,"range":"1801–1840","words":[
+{"n":"1801","w":"console","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 위로하다, 위안을 주다", "en": "She *consoled* her friend after he lost the game.", "ko": "그녀는 경기에서 진 친구를 *위로했다*."}]},
+{"n":"1802","w":"symptom","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 증상, 증후", "en": "Fever and cough are common *symptoms* of the flu.", "ko": "열과 기침은 독감의 흔한 *증상*이다."},
+ {"id": "b", "m": "[명] 징후, 조짐", "en": "Rising prices can be a *symptom* of a weak economy.", "ko": "물가 상승은 약한 경제의 *징후*일 수 있다."}]},
+{"n":"1803","w":"courteous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 예의 바른, 공손한", "en": "The hotel staff were *courteous* and helpful.", "ko": "호텔 직원들은 *예의 바르고* 도움이 되었다."}]},
+{"n":"1804","w":"cumulative","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 누적되는, 누계의", "en": "Lack of sleep has a *cumulative* effect on your health.", "ko": "수면 부족은 건강에 *누적되는* 영향을 준다."}]},
+{"n":"1805","w":"invade","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 침입하다, 침략하다", "en": "Germany *invaded* Poland in 1939.", "ko": "독일은 1939년에 폴란드를 *침략했다*."},
+ {"id": "b", "m": "[동] 침해하다", "en": "Reading my diary *invades* my privacy.", "ko": "내 일기를 읽는 것은 내 사생활을 *침해한다*."}]},
+{"n":"1806","w":"deference","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 존경[경의](을 표하는 행동)", "en": "He bowed in *deference* to the elderly man.", "ko": "그는 노인에게 *경의*를 표하며 고개 숙였다."}]},
+{"n":"1807","w":"savage","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 야만적인, 매우 사나운", "en": "The *savage* dog attacked a child in the park.", "ko": "*매우 사나운* 개가 공원에서 아이를 공격했다."}]},
+{"n":"1808","w":"patch","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 부분, 조각 / [동] 덧대다", "en": "Mom *patched* my jeans with a *patch* of red cloth.", "ko": "엄마는 빨간 천 *조각*을 내 청바지에 *덧댔다*."},
+ {"id": "b", "m": "[명] 작은 땅", "en": "Grandpa grows beans on a *patch* of land behind his house.", "ko": "할아버지는 집 뒤 *작은 땅*에서 콩을 기르신다."}]},
+{"n":"1809","w":"thread","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 실 / [동] (실 등을) 꿰다", "en": "She *threaded* the needle with red *thread*.", "ko": "그녀는 빨간 *실*을 바늘에 *꿰었다*."},
+ {"id": "b", "m": "[명] (이야기 등의) 가닥, 맥락", "en": "I lost the *thread* of the story halfway through.", "ko": "나는 중간에 이야기의 *맥락*을 놓쳤다."}]},
+{"n":"1810","w":"demolish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (건물을) 철거하다, 파괴하다", "en": "They *demolished* the old factory to build a park.", "ko": "그들은 공원을 지으려고 낡은 공장을 *철거했다*."},
+ {"id": "b", "m": "[동] (이론을) 뒤집다", "en": "New evidence *demolished* his theory.", "ko": "새 증거가 그의 이론을 *뒤집었다*."}]},
+{"n":"1811","w":"curb","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 억제하다, 제한하다 / [명] 제한하는 것", "en": "The city *curbed* car use to reduce air pollution.", "ko": "시는 대기 오염을 줄이려고 자동차 사용을 *제한했다*."}]},
+{"n":"1812","w":"flexible","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 유연한, 구부리기 쉬운", "en": "Gymnasts have very *flexible* bodies.", "ko": "체조 선수들은 몸이 매우 *유연하다*."},
+ {"id": "b", "m": "[형] 융통성 있는", "en": "My job has *flexible* hours, so I can pick up my kids.", "ko": "내 일은 근무 시간이 *융통성 있어서* 아이들을 데리러 갈 수 있다."}]},
+{"n":"1813","w":"feminine","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 여성스러운, 여자 같은", "en": "She likes *feminine* clothes with flowers and lace.", "ko": "그녀는 꽃과 레이스가 달린 *여성스러운* 옷을 좋아한다."}]},
+{"n":"1814","w":"diffuse","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 번지다, 퍼지다, 퍼뜨리다", "en": "A drop of ink *diffused* slowly through the water.", "ko": "잉크 한 방울이 물속으로 천천히 *퍼졌다*."},
+ {"id": "b", "m": "[형] 널리 퍼진; 장황한, 산만한", "en": "His speech was so *diffuse* that nobody got the point.", "ko": "그의 연설은 너무 *장황해서* 아무도 요점을 몰랐다."}]},
+{"n":"1815","w":"respiratory","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 호흡의, 호흡기의", "en": "Smoking causes many *respiratory* diseases.", "ko": "흡연은 많은 *호흡기* 질환을 일으킨다."}]},
+{"n":"1816","w":"scream","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 비명을 지르다, 소리치다 / [명] 비명, 외침 소리", "en": "She *screamed* when she saw the snake; her *scream* woke everyone.", "ko": "그녀는 뱀을 보고 *비명을 질렀고*, 그 *비명*에 모두가 깼다."}]},
+{"n":"1817","w":"demoralize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 사기를 꺾다, 의기소침하게 하다", "en": "Losing five games in a row *demoralized* the team.", "ko": "5연패가 팀의 *사기를 꺾었다*."}]},
+{"n":"1818","w":"warn","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 경고하다, 주의를 주다", "en": "The sign *warns* people not to swim here.", "ko": "표지판은 사람들에게 여기서 수영하지 말라고 *경고한다*."}]},
+{"n":"1819","w":"forbid","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 금지하다; 못하게 하다", "en": "My parents *forbade* me to go out at night.", "ko": "부모님은 내가 밤에 외출하는 것을 *금지하셨다*."}]},
+{"n":"1820","w":"evacuate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 대피시키다; 피난하다", "en": "Police *evacuated* the building after the bomb threat.", "ko": "경찰은 폭탄 위협 후 건물에서 사람들을 *대피시켰다*."}]},
+{"n":"1821","w":"civilize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 문명화하다, 개화시키다; 세련되게 하다", "en": "Music and art help *civilize* a society.", "ko": "음악과 예술은 사회를 *세련되게 하는* 데 도움이 된다."}]},
+{"n":"1822","w":"testify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (법정에서) 증언하다", "en": "The witness *testified* against the driver in court.", "ko": "목격자는 법정에서 그 운전자에게 불리하게 *증언했다*."},
+ {"id": "b", "m": "[동] 증명하다", "en": "Her high grades *testify* to her hard work.", "ko": "그녀의 높은 성적은 그녀의 노력을 *증명한다*."}]},
+{"n":"1823","w":"utilize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 활용하다, 이용하다", "en": "We should *utilize* solar energy more.", "ko": "우리는 태양 에너지를 더 *활용해야* 한다."}]},
+{"n":"1824","w":"condense","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (기체가) 응결되다, 응결시키다", "en": "Steam *condenses* into water on a cold window.", "ko": "수증기는 차가운 창문에서 물로 *응결된다*."},
+ {"id": "b", "m": "[동] 농축되다, 농축시키다", "en": "*Condensed* milk is thick and very sweet.", "ko": "*농축시킨* 우유는 걸쭉하고 매우 달다."},
+ {"id": "c", "m": "[동] 요약하다", "en": "Please *condense* your report into one page.", "ko": "보고서를 한 쪽으로 *요약해* 주세요."}]},
+{"n":"1825","w":"prosper","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 번영하다, 번성하다, 번창하다", "en": "The town *prospered* after the railroad arrived.", "ko": "철도가 들어온 뒤 그 마을은 *번영했다*."}]},
+{"n":"1826","w":"compromise","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 타협, 절충; 절충안 / [동] 타협하다, 절충하다", "en": "They *compromised* and reached a *compromise* on the price.", "ko": "그들은 *타협해서* 가격에 대한 *절충안*에 이르렀다."},
+ {"id": "b", "m": "[동] (신용·평판 등을) 위태롭게 하다", "en": "One lie *compromised* his reputation.", "ko": "거짓말 하나가 그의 평판을 *위태롭게 했다*."}]},
+{"n":"1827","w":"evade","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 피하다, 모면하다", "en": "He *evaded* my question by changing the subject.", "ko": "그는 화제를 바꿔 내 질문을 *피했다*."}]},
+{"n":"1828","w":"deviant","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (정상에서) 벗어난, 일탈적인", "en": "The study looks at *deviant* behavior among teens.", "ko": "그 연구는 십대들의 *일탈적인* 행동을 살펴본다."}]},
+{"n":"1829","w":"downplay","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 경시하다, 대단치 않게 생각하다", "en": "The company *downplayed* the safety problem.", "ko": "그 회사는 안전 문제를 *대단치 않게 생각했다*."}]},
+{"n":"1830","w":"bouquet","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 부케, 꽃다발", "en": "He gave her a *bouquet* of roses.", "ko": "그는 그녀에게 장미 *꽃다발*을 주었다."}]},
+{"n":"1831","w":"debris","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 잔해, 파편; 쓰레기", "en": "Workers cleared the *debris* after the storm.", "ko": "폭풍이 지나간 뒤 인부들이 *잔해*를 치웠다."}]},
+{"n":"1832","w":"whip","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 채찍 / [동] 채찍질하다", "en": "The rider *whipped* the horse with a *whip*.", "ko": "기수는 *채찍*으로 말을 *채찍질했다*."},
+ {"id": "b", "m": "[동] 휘젓다, 거품을 내다", "en": "*Whip* the cream until it becomes thick.", "ko": "크림이 걸쭉해질 때까지 *거품을 내라*."}]},
+{"n":"1833","w":"rescue","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 구하다, 구조하다 / [명] 구조, 구출; 구조 작업", "en": "Firefighters *rescued* the boy, and the *rescue* took an hour.", "ko": "소방관들이 소년을 *구조했는데*, 그 *구조 작업*은 한 시간 걸렸다."}]},
+{"n":"1834","w":"utter","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (말을) 하다; (입으로 소리를) 내다", "en": "She left without *uttering* a word.", "ko": "그녀는 한마디도 *하지* 않고 떠났다."},
+ {"id": "b", "m": "[형] 철저한, 완전한", "en": "The party was an *utter* disaster.", "ko": "그 파티는 *완전한* 실패였다."}]},
+{"n":"1835","w":"devour","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 허겁지겁 먹어 치우다", "en": "The hungry boys *devoured* the pizza in minutes.", "ko": "배고픈 소년들은 몇 분 만에 피자를 *허겁지겁 먹어 치웠다*."},
+ {"id": "b", "m": "[동] (책 등을) 빨리 보다", "en": "She *devours* mystery novels on weekends.", "ko": "그녀는 주말마다 추리 소설을 *빨리 본다*."}]},
+{"n":"1836","w":"export","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 수출하다 / [명] 수출; ((~s)) 수출품", "en": "Korea *exports* cars, and cars are its main *exports*.", "ko": "한국은 자동차를 *수출하며*, 자동차는 주요 *수출품*이다."}]},
+{"n":"1837","w":"thrive","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 잘 자라다, 번창[번영]하다", "en": "The plants *throve* in the warm, wet weather.", "ko": "식물들이 따뜻하고 습한 날씨에 *잘 자랐다*."}]},
+{"n":"1838","w":"thrill","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 전율, 떨림 / [동] 열광시키다, 전율케 하다", "en": "The final goal *thrilled* the fans, a *thrill* they'll never forget.", "ko": "마지막 골은 팬들을 *열광시켰고*, 그 *전율*은 잊지 못할 것이다."}]},
+{"n":"1839","w":"underestimate","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 너무 적게 잡다; 과소평가하다 / [명] 적게 잡음; 과소평가", "en": "We *underestimated* the cost of the trip and ran out of money.", "ko": "우리는 여행 비용을 *너무 적게 잡아서* 돈이 떨어졌다."}]},
+{"n":"1840","w":"overestimate","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 너무 많이 잡다; 과대평가하다 / [명] 많이 잡음; 과대평가", "en": "Next time we *overestimated* it and came home with extra cash.", "ko": "다음번엔 *너무 많이 잡아서* 돈이 남은 채 돌아왔다."}]}]}

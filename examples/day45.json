@@ -1,0 +1,96 @@
+{"day":45,"range":"1761–1800","words":[
+{"n":"1761","w":"underneath","confusable":false,"ex":[
+ {"id": "a", "m": "[전] (~의 바로) 밑에, 아래에 / [부] 아래에", "en": "The cat is sleeping *underneath* the table.", "ko": "고양이가 식탁 *밑에서* 자고 있다."},
+ {"id": "b", "m": "[명] ((the)) 밑면", "en": "Check the *underneath* of the car for rust.", "ko": "차의 *밑면*에 녹이 슬었는지 확인해라."}]},
+{"n":"1762","w":"beware","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 조심하다, 주의하다, 경계하다", "en": "*Beware* of the dog; it bites.", "ko": "개를 *조심하세요*. 물어요."}]},
+{"n":"1763","w":"surveillance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 감시", "en": "The bank is under 24-hour video *surveillance*.", "ko": "그 은행은 24시간 영상 *감시*를 받고 있다."}]},
+{"n":"1764","w":"harmonious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 조화로운, 사이가 좋은", "en": "They have a *harmonious* relationship with their neighbors.", "ko": "그들은 이웃과 *사이가 좋은* 관계를 맺고 있다."}]},
+{"n":"1765","w":"gross","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 총계의, 모두 합친 / [부] 모두 (합해서)", "en": "His *gross* income is $50,000 before taxes.", "ko": "세전 그의 *총계* 소득은 5만 달러다."}]},
+{"n":"1766","w":"admonition","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 경고, 책망", "en": "Despite his mother's *admonition*, he ate all the candy.", "ko": "엄마의 *경고*에도 그는 사탕을 다 먹었다."}]},
+{"n":"1767","w":"tease","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 놀리다; 괴롭히다 / [명] 놀리기 좋아하는 사람; 장난", "en": "My brother is a *tease*; he *teases* me about my hair.", "ko": "오빠는 *놀리기 좋아하는 사람*이라 내 머리 모양을 *놀린다*."}]},
+{"n":"1768","w":"congress","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 국회, 의회", "en": "The bill was passed by *Congress* last week.", "ko": "그 법안은 지난주 *의회*를 통과했다."},
+ {"id": "b", "m": "[명] (공식적인) 회의", "en": "Doctors from 40 countries attended the medical *congress*.", "ko": "40개국의 의사들이 그 의학 *회의*에 참석했다."}]},
+{"n":"1769","w":"ballot","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 비밀 투표; 투표용지 / [동] 투표하다[하게 하다]", "en": "Members *balloted* on the issue and put their *ballots* in a box.", "ko": "회원들은 그 문제를 *투표했고* 상자에 *투표용지*를 넣었다."},
+ {"id": "b", "m": "[명] ((the)) 총투표수", "en": "She won 60 percent of the *ballot*.", "ko": "그녀는 *총투표수*의 60퍼센트를 얻었다."}]},
+{"n":"1770","w":"supervise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 감독하다, 관리하다, 지휘하다", "en": "Teachers *supervise* the students during lunch.", "ko": "교사들은 점심시간에 학생들을 *감독한다*."}]},
+{"n":"1771","w":"collaborate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 공동으로 일하다, 협력하다", "en": "The two scientists *collaborated* with each other on the study.", "ko": "두 과학자는 그 연구에서 서로 *협력했다*."}]},
+{"n":"1772","w":"totalitarian","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 전체주의의", "en": "In a *totalitarian* state, the government controls everything.", "ko": "*전체주의의* 국가에서는 정부가 모든 것을 통제한다."}]},
+{"n":"1773","w":"abstain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (투표를) 기권하다", "en": "Three members *abstained* from the vote.", "ko": "세 명의 회원이 투표에서 *기권했다*."},
+ {"id": "b", "m": "[동] 삼가다, 절제하다", "en": "Patients should *abstain* from alcohol before surgery.", "ko": "환자는 수술 전에 술을 *삼가야* 한다."}]},
+{"n":"1774","w":"bother","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 괴롭히다, 귀찮게 하다", "en": "Don't *bother* me while I'm studying.", "ko": "내가 공부하는 동안 *귀찮게 하지* 마."},
+ {"id": "b", "m": "[동] 신경 쓰다, 애를 쓰다", "en": "He didn't even *bother* to say goodbye.", "ko": "그는 작별 인사를 하려고 *애를 쓰지*도 않았다."}]},
+{"n":"1775","w":"veteran","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 베테랑, 노련한 사람", "en": "She is a *veteran* of the newspaper with 30 years' experience.", "ko": "그녀는 30년 경력의 신문사 *베테랑*이다."},
+ {"id": "b", "m": "[명] 퇴역 군인, 참전 용사", "en": "My grandfather is a Korean War *veteran*.", "ko": "할아버지는 한국전쟁 *참전 용사*이시다."}]},
+{"n":"1776","w":"abolish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (법률·제도·조직 등을) 폐지하다", "en": "The U.S. *abolished* slavery in 1865.", "ko": "미국은 1865년에 노예제를 *폐지했다*."}]},
+{"n":"1777","w":"upturn","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (어느 정도의 기간에 걸친) 호전, 상승", "en": "Shops hope for an *upturn* in sales this winter.", "ko": "가게들은 이번 겨울 매출의 *상승*을 기대한다."}]},
+{"n":"1778","w":"compensate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 보상하다, 배상하다, 보상금을 주다", "en": "The airline *compensated* us for the lost bags.", "ko": "항공사는 잃어버린 가방에 대해 우리에게 *보상했다*."},
+ {"id": "b", "m": "[동] 보완하다, 상쇄하다", "en": "His hard work *compensates* for his lack of talent.", "ko": "그의 노력은 재능 부족을 *보완한다*."}]},
+{"n":"1779","w":"terrain","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 지형, 지세", "en": "Jeeps are built for rough *terrain*.", "ko": "지프는 험한 *지형*에 맞게 만들어진다."}]},
+{"n":"1780","w":"agitated","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 불안해하는, 동요된", "en": "She became *agitated* when her son didn't come home.", "ko": "아들이 집에 오지 않자 그녀는 *불안해했다*."}]},
+{"n":"1781","w":"whiny","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 불평하는, 투덜대는, 징징거리는", "en": "The *whiny* child wanted candy all day.", "ko": "*징징거리는* 아이는 하루 종일 사탕을 원했다."}]},
+{"n":"1782","w":"swell","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 부풀다, 붓다 / [명] 팽창", "en": "My ankle had *swollen* after I fell.", "ko": "넘어진 뒤 발목이 *부었다*."},
+ {"id": "b", "m": "[동] 증가하다 / [명] 증대", "en": "The crowd *swelled* to over 10,000 people.", "ko": "군중이 만 명 넘게 *증가했다*."}]},
+{"n":"1783","w":"bland","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 특별한 맛이 안 나는", "en": "Hospital food is often *bland*.", "ko": "병원 음식은 흔히 *특별한 맛이 안 난다*."},
+ {"id": "b", "m": "[형] 특징 없는, 단조로운", "en": "The new building has a *bland* gray design.", "ko": "새 건물은 *특징 없는* 회색 디자인이다."}]},
+{"n":"1784","w":"warehouse","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 창고; (창고형의) 대형 할인점", "en": "The boxes are stored in a *warehouse* near the port.", "ko": "그 상자들은 항구 근처 *창고*에 보관되어 있다."}]},
+{"n":"1785","w":"sentence","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 문장", "en": "Write a *sentence* using the new word.", "ko": "새 단어를 써서 *문장*을 하나 만들어라."},
+ {"id": "b", "m": "[명] 형벌, 선고 / [동] 형을 선고하다", "en": "The judge *sentenced* him to a ten-year *sentence*.", "ko": "판사는 그에게 10년 *형벌*의 *형을 선고했다*."}]},
+{"n":"1786","w":"amplify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 증폭시키다", "en": "Speakers *amplify* the sound of the guitar.", "ko": "스피커는 기타 소리를 *증폭시킨다*."}]},
+{"n":"1787","w":"afflict","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 괴롭히다, 피해를 주다", "en": "Back pain *afflicts* many office workers.", "ko": "허리 통증은 많은 사무직 노동자를 *괴롭힌다*."}]},
+{"n":"1788","w":"verge","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (풀이 나 있는) 길가, 도로변", "en": "He parked his car on the grass *verge*.", "ko": "그는 풀이 난 *길가*에 차를 세웠다."}]},
+{"n":"1789","w":"collapse","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 붕괴되다, 무너지다 / [명] 붕괴", "en": "The old bridge *collapsed*, and its *collapse* blocked the river.", "ko": "낡은 다리가 *무너졌고*, 그 *붕괴*로 강이 막혔다."},
+ {"id": "b", "m": "[동] 실패하다; 폭락하다 / [명] 실패", "en": "The company *collapsed* after the deal failed.", "ko": "거래가 무산되자 그 회사는 *실패했다*."}]},
+{"n":"1790","w":"glare","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 노려보다 / [명] 노려봄", "en": "She *glared* at him with an angry *glare*.", "ko": "그녀는 화난 *노려봄*으로 그를 *노려보았다*."},
+ {"id": "b", "m": "[동] 눈부시게 빛나다 / [명] 눈 부신 빛", "en": "Wear sunglasses to block the *glare* of the sun.", "ko": "햇빛의 *눈 부신 빛*을 막으려면 선글라스를 써라."}]},
+{"n":"1791","w":"adore","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 아주 좋아하다; 흠모하다, 애모하다", "en": "The children *adore* their grandmother.", "ko": "아이들은 할머니를 *아주 좋아한다*."}]},
+{"n":"1792","w":"dwell","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 살다, 거주하다", "en": "Long ago, people *dwelt* in caves.", "ko": "오래전 사람들은 동굴에 *살았다*."},
+ {"id": "b", "m": "[동] ((on/upon)) 곰곰이 생각하다", "en": "Don't *dwell* on your past mistakes.", "ko": "지난 실수를 *곰곰이 생각하지* 마라."}]},
+{"n":"1793","w":"dignity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 존엄성; 품위, 위엄, 위신; 자존감", "en": "Every person deserves to be treated with *dignity*.", "ko": "모든 사람은 *존엄성*을 지키며 대우받을 자격이 있다."}]},
+{"n":"1794","w":"adjourn","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (회의를) 중단하다, 휴정하다", "en": "The judge *adjourned* the trial until Monday.", "ko": "판사는 월요일까지 재판을 *휴정했다*."}]},
+{"n":"1795","w":"defeat","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 패배 / [동] 패배시키다, 무찌르다", "en": "Korea *defeated* Japan, and Japan accepted the *defeat*.", "ko": "한국이 일본을 *패배시켰고*, 일본은 그 *패배*를 받아들였다."},
+ {"id": "b", "m": "[명] 타도, 타파 / [동] 좌절시키다", "en": "Lack of money *defeated* our plan to travel.", "ko": "돈이 부족해 여행 계획이 *좌절되었다*."}]},
+{"n":"1796","w":"adjoin","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 인접하다, 붙어있다", "en": "The kitchen *adjoins* the dining room.", "ko": "부엌은 식당과 *붙어있다*."}]},
+{"n":"1797","w":"vertical","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 수직의, 세로의; 수직 구조의 / [명] ((the)) 수직(선)", "en": "The wall must be perfectly *vertical* to the floor.", "ko": "벽은 바닥과 완벽하게 *수직*이어야 한다."}]},
+{"n":"1798","w":"horizontal","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 수평의, 가로의; 수평 구조의 / [명] ((the)) 수평(선)", "en": "And the shelf on the wall must be *horizontal*.", "ko": "그리고 벽에 단 선반은 *수평*이어야 한다."}]},
+{"n":"1799","w":"virtue","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 미덕, 덕(德); 선, 선행; 장점", "en": "Patience is a *virtue* that helps in every job.", "ko": "인내는 모든 일에 도움이 되는 *미덕*이다."}]},
+{"n":"1800","w":"vice","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 악, 비도덕; 범죄 행위, 나쁜 품행", "en": "But laziness is a *vice* that ruins any job.", "ko": "하지만 게으름은 어떤 일이든 망치는 *악*이다."},
+ {"id": "b", "m": "[형] 대리의", "en": "The *vice* president leads the meeting when the president is away.", "ko": "회장이 없을 때는 *대리의* 회장(부회장)이 회의를 이끈다."}]}]}
