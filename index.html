@@ -67,7 +67,7 @@ button{touch-action:manipulation;cursor:pointer}
 .days{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .day{min-height:84px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--card);text-align:left;box-shadow:var(--shadow)}
 .day b{display:block;font-size:18px;color:var(--green-text)}
-.day span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.day span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
 .day em{font-style:normal;color:var(--orange);font-weight:700}
 .note{color:var(--muted);font-size:13px;line-height:1.6;margin:14px 2px 0}
 
@@ -85,35 +85,43 @@ button{touch-action:manipulation;cursor:pointer}
 .chip{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:15px;font-weight:600}
 .chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
 
+#list:focus{outline:none}
 #list{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;
   padding:14px calc(var(--sar) + 12px) calc(var(--sab) + 40vh) calc(var(--sal) + 12px)}
 .card{margin:0 auto 14px;width:100%;max-width:720px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
-  padding:16px 18px 18px;position:relative;scroll-margin-top:14px}
-.card.unk{border-color:var(--orange);box-shadow:0 0 0 2px color-mix(in srgb,var(--orange) 22%,transparent),var(--shadow)}
-.card.out{opacity:.55}
-.head{display:flex;align-items:flex-start;gap:10px}
-.head .ttl{flex:1;min-width:0}
+  padding:16px 16px 10px;position:relative;scroll-margin-top:14px}
+.card.pair{border-color:color-mix(in srgb,var(--green) 35%,var(--line))}
+.vs{text-align:center;color:var(--green-text);font-weight:700;margin:4px 0 6px;border-top:1px dashed var(--line);padding-top:6px}
 .meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;min-height:20px}
 .tag{padding:1px 8px;border-radius:999px;background:var(--green-soft);color:var(--green-text);font-weight:600;font-size:12px}
 .hw-title{font-family:var(--serif);font-size:clamp(26px,6.4vw,34px);font-weight:700;letter-spacing:-.01em;margin:2px 0 10px;color:var(--text);line-height:1.15;word-break:break-word}
-.mark{flex:none;min-width:88px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--orange);background:var(--card);
-  color:var(--orange);font-weight:700;font-size:15px;white-space:nowrap}
+.field{display:block;width:100%;text-align:left;border:0;background:none;padding:0;border-radius:12px;cursor:pointer;-webkit-user-select:none;user-select:none}
+.field.m{margin-bottom:6px}
+.mean{padding:8px 12px;border-radius:12px;background:var(--green-soft);color:var(--green-text);font-size:15px;line-height:1.55}
+.ml{display:flex;gap:8px}
+.ml + .ml{margin-top:3px}
+.pos{flex:none;font-weight:800;font-size:12px;line-height:1;padding:4px 6px;margin-top:2px;border-radius:6px;background:var(--green);color:#fff;height:fit-content}
+.ml span:last-child{font-weight:600}
+.irr{margin-top:4px;font-size:13px;color:var(--muted);font-family:var(--serif)}
+.exs{list-style:none;margin:0;padding:0}
+.ex{display:flex;gap:10px;align-items:flex-start;padding:12px 0 12px 10px;border-top:1px solid var(--line);margin-left:-10px;border-left:3px solid transparent}
+.exs .ex:first-child{border-top:0}
+.ex.unk{border-left-color:var(--orange);background:linear-gradient(90deg,var(--orange-soft),transparent 70%)}
+.ex.out{opacity:.5}
+.ex-body{flex:1;min-width:0}
+.en{font-family:var(--serif);font-size:clamp(19px,4.6vw,22px);line-height:1.5;margin:0 0 6px}
+.en .hw{color:var(--green-text);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.ko{font-size:16px;line-height:1.6;color:var(--muted)}
+.ko .hk{color:var(--text);font-weight:700;text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:4px}
+.mark{flex:none;min-width:72px;min-height:44px;padding:0 10px;border-radius:999px;border:1.5px solid var(--orange);background:var(--card);
+  color:var(--orange);font-weight:700;font-size:14px;white-space:nowrap}
 .mark.on{background:var(--orange);color:#fff}
 .mark.known{border-color:var(--green);color:var(--green-text)}
 .mark.known.on{background:var(--green);color:#fff}
-.field{display:block;width:100%;text-align:left;border:0;background:none;padding:0;border-radius:12px}
-.field.m{margin-bottom:12px}
-.mean{display:inline-block;padding:6px 11px;border-radius:10px;background:var(--green-soft);color:var(--green-text);font-weight:600;font-size:15px;line-height:1.5}
-.en{font-family:var(--serif);font-size:clamp(19px,4.6vw,23px);line-height:1.5;margin:0 0 8px}
-.en .hw{color:var(--green-text);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.ko{font-size:16px;line-height:1.65;color:var(--muted)}
-.field{cursor:pointer;-webkit-user-select:none;user-select:none}
-.ko .hk{color:var(--text);font-weight:700;text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:4px}
 .field.veil{min-height:44px}
 .field.veil .mean,.field.veil .ko{display:none}
 .field.veil::after{content:attr(data-veil);display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;
   border:1.5px dashed var(--line);color:var(--muted);font-size:14px;background:repeating-linear-gradient(-45deg,transparent 0 8px,color-mix(in srgb,var(--line) 40%,transparent) 8px 9px)}
-.word-sep{max-width:720px;margin:22px auto 8px;padding:0 6px;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em}
 .empty{max-width:720px;margin:40px auto;text-align:center;color:var(--muted);padding:30px;line-height:1.7}
 .empty b{display:block;color:var(--text);font-size:18px;margin-bottom:6px}
 .list-end{max-width:720px;margin:24px auto 0;text-align:center;color:var(--muted);font-size:14px}
@@ -223,16 +231,17 @@ const emph = s => esc(s).replace(/\*([^*]+)\*/g, '<b class="hw">$1</b>');
 const emphKo = s => esc(s).replace(/\*([^*]+)\*/g, '<b class="hk">$1</b>');
 
 /* ---------- 상태 ---------- */
-let marks = LS.get('marks', {});            // { "1165-0": {s:1,t:...} }
-let pos = LS.get('pos', {});                // { deckId: index }
+let marks = LS.get('marks', {});            // { "1165-a": {s:1,t:...} }  키 = 번호-예문id
+let pos = LS.get('pos', {});                // { deckId: 상자 순서 }
 let view = LS.get('view', {screen:'home', deck:null});
 let hideM = LS.get('hideM', false), hideKo = LS.get('hideKo', false);
-const flipped = new Set();   // 카드별로 탭해서 전체 설정과 반대로 바꾼 칸 ("키|m", "키|ko")
+const flipped = new Set();   // 탭해서 전체 설정과 반대로 바꾼 칸 ("1165|m", "1165-a|ko")
 const isUnk = k => !!(marks[k] && marks[k].s === 1);
-const allCards = [];
-DATA.forEach(d => d.cards.forEach(c => { c.day = d.day; allCards.push(c); }));
-const cardByKey = new Map(allCards.map(c => [c.k, c]));
-const unknownCount = () => allCards.reduce((n, c) => n + (isUnk(c.k) ? 1 : 0), 0);
+const allEx = [];
+DATA.forEach(d => d.boxes.forEach(b => b.words.forEach(w => w.ex.forEach(e => allEx.push(e.k)))));
+const unknownCount = () => allEx.reduce((n, k) => n + (isUnk(k) ? 1 : 0), 0);
+const dayEx = d => d.boxes.reduce((n, b) => n + b.words.reduce((m, w) => m + w.ex.length, 0), 0);
+const dayUnk = d => d.boxes.reduce((n, b) => n + b.words.reduce((m, w) => m + w.ex.filter(e => isUnk(e.k)).length, 0), 0);
 
 function setMark(k, s){
   marks[k] = {s, t: Date.now()};
@@ -248,25 +257,24 @@ function renderHome(){
   $('unknownTile').querySelector('.t2').textContent = uc ? '표시한 예문만 모아 보기' : '학습 중 "몰랐음"을 누르면 여기에 모입니다';
   const list = $('dayList'); list.innerHTML = '';
   DATA.forEach(d => {
-    const u = d.cards.filter(c => isUnk(c.k)).length;
+    const u = dayUnk(d);
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'day'; b.dataset.deck = 'd' + d.day;
-    b.innerHTML = `<b>DAY ${String(d.day).padStart(2,'0')}</b><span>예문 ${d.cards.length}${u ? ` · <em>몰랐음 ${u}</em>` : ''}</span>`;
+    b.innerHTML = `<b>DAY ${String(d.day).padStart(2,'0')}</b><span>단어 ${d.nwords} · 예문 ${dayEx(d)}${u ? `<br><em>몰랐음 ${u}</em>` : ''}</span>`;
     b.addEventListener('click', () => openDeck('d' + d.day));
     list.appendChild(b);
   });
   const pending = TOTAL_DAYS - DATA.length;
   $('pendingNote').textContent = pending > 0 ? `예문이 준비된 DAY만 표시됩니다. (준비 중 ${pending}개 DAY)` : '';
-  // 이어서 보기
   const rw = $('resumeWrap'); rw.innerHTML = '';
   const last = view.deck;
   if (last && deckExists(last)){
-    const cards = deckCards(last);
-    if (cards.length){
-      const i = Math.min(pos[last] || 0, cards.length - 1);
+    const bx = deckBoxes(last);
+    if (bx.length){
+      const i = Math.min(pos[last] || 0, bx.length - 1);
       const b = document.createElement('button');
       b.type = 'button'; b.className = 'tile resume';
-      b.innerHTML = `<div><div class="t1">이어서 보기</div><div class="t2">${esc(deckName(last))} · ${i+1} / ${cards.length}</div></div><div aria-hidden="true" style="font-size:22px;color:var(--green-text)">›</div>`;
+      b.innerHTML = `<div><div class="t1">이어서 보기</div><div class="t2">${esc(deckName(last))} · ${esc(bx[i].words.map(w => w.w).join(' / '))} (${i+1} / ${bx.length})</div></div><div aria-hidden="true" style="font-size:22px;color:var(--green-text)">›</div>`;
       b.addEventListener('click', () => openDeck(last));
       rw.appendChild(b);
     }
@@ -274,22 +282,29 @@ function renderHome(){
   renderSyncBadge();
 }
 
-/* ---------- 덱 ---------- */
+/* ---------- 덱 = 상자 목록 ---------- */
 function deckExists(id){ return id === 'unknown' || DATA.some(d => 'd' + d.day === id); }
 function deckName(id){ return id === 'unknown' ? '몰랐던 것' : 'DAY ' + String(id.slice(1)).padStart(2,'0'); }
-function deckCards(id){
-  if (id === 'unknown') return allCards.filter(c => isUnk(c.k));
+function deckBoxes(id){
+  if (id === 'unknown'){
+    const out = [];
+    DATA.forEach(d => d.boxes.forEach(b => {
+      const words = b.words.map(w => Object.assign({}, w, {ex: w.ex.filter(e => isUnk(e.k))})).filter(w => w.ex.length);
+      if (words.length) out.push({c: b.c, day: d.day, words});
+    }));
+    return out;
+  }
   const d = DATA.find(d => 'd' + d.day === id);
-  return d ? d.cards : [];
+  return d ? d.boxes : [];
 }
 
-let deck = null, cards = [], cur = 0;
+let deck = null, boxes = [], cur = 0;
 
 function fillSelect(){
   const sel = $('deckSel'); sel.innerHTML = '';
   DATA.forEach(d => {
     const o = document.createElement('option');
-    o.value = 'd' + d.day; o.textContent = `DAY ${String(d.day).padStart(2,'0')} (${d.cards.length})`;
+    o.value = 'd' + d.day; o.textContent = `DAY ${String(d.day).padStart(2,'0')} (단어 ${d.nwords})`;
     sel.appendChild(o);
   });
   const o = document.createElement('option');
@@ -300,8 +315,8 @@ function fillSelect(){
 
 function openDeck(id){
   if (!deckExists(id)) id = DATA.length ? 'd' + DATA[0].day : 'unknown';
-  deck = id; cards = deckCards(id);
-  cur = Math.max(0, Math.min(pos[id] || 0, cards.length - 1));
+  deck = id; boxes = deckBoxes(id);
+  cur = Math.max(0, Math.min(pos[id] || 0, boxes.length - 1));
   flipped.clear();
   view = {screen:'study', deck:id}; LS.set('view', view);
   $('home').classList.add('hidden'); $('study').classList.remove('hidden');
@@ -320,48 +335,62 @@ function goHome(){
 }
 
 function markLabel(unk){
-  if (deck === 'unknown') return unk ? '이제 앎 · 빼기' : '되돌리기';
+  if (deck === 'unknown') return unk ? '이제 앎' : '되돌리기';
   return unk ? '✓ 몰랐음' : '몰랐음';
 }
-function cardHTML(c, i){
-  const unk = isUnk(c.k);
-  const out = deck === 'unknown' && !unk;
-  const on = deck === 'unknown' ? !unk : unk;
-  return `<article class="card${unk ? ' unk' : ''}${out ? ' out' : ''}" data-i="${i}" data-k="${esc(c.k)}">
-    <div class="head">
-      <div class="ttl">
-        <div class="meta"><span>${esc(c.n)}</span>${deck === 'unknown' ? `<span>DAY ${String(c.day).padStart(2,'0')}</span>` : ''}${c.c ? '<span class="tag">혼동어휘</span>' : ''}</div>
-        <div class="hw-title" lang="en">${esc(c.w)}</div>
-      </div>
-      <button type="button" class="mark${deck === 'unknown' ? ' known' : ''}${on ? ' on' : ''}" aria-pressed="${unk}">${markLabel(unk)}</button>
+// "[동] 확보하다; … [형] 안정된 …" → 품사별 줄
+function meanHTML(mean){
+  const parts = mean.split(/\[(명|동|형|부|전|접)\]/).slice(1);
+  if (!parts.length) return `<div class="ml">${esc(mean)}</div>`;
+  let h = '';
+  for (let i = 0; i < parts.length; i += 2){
+    h += `<div class="ml"><span class="pos">${parts[i]}</span><span>${esc(parts[i+1].trim())}</span></div>`;
+  }
+  return h;
+}
+function exHTML(e){
+  const unk = isUnk(e.k), on = deck === 'unknown' ? !unk : unk;
+  return `<li class="ex${unk ? ' unk' : ''}${deck === 'unknown' && !unk ? ' out' : ''}" data-k="${esc(e.k)}">
+    <div class="ex-body">
+      <p class="en" lang="en">${emph(e.en)}</p>
+      <button type="button" class="field ko-f" data-f="ko" data-v="${esc(e.k)}|ko" data-veil="해석 — 탭해서 보기"><span class="ko">${emphKo(e.ko)}</span></button>
     </div>
-    <button type="button" class="field m" data-f="m" data-veil="뜻 — 탭해서 보기"><span class="mean">${esc(c.m)}</span></button>
-    <p class="en" lang="en">${emph(c.en)}</p>
-    <button type="button" class="field ko-f" data-f="ko" data-veil="해석 — 탭해서 보기"><span class="ko">${emphKo(c.ko)}</span></button>
-  </article>`;
+    <button type="button" class="mark${deck === 'unknown' ? ' known' : ''}${on ? ' on' : ''}" aria-pressed="${unk}" aria-label="몰랐음 표시">${markLabel(unk)}</button>
+  </li>`;
+}
+function wordHTML(w, box){
+  return `<section class="word">
+    <div class="meta"><span>${esc(w.n)}</span>${box.day ? `<span>DAY ${String(box.day).padStart(2,'0')}</span>` : ''}${w.c ? '<span class="tag">혼동어휘·반의어</span>' : ''}</div>
+    <div class="hw-title" lang="en">${esc(w.w)}</div>
+    <button type="button" class="field m" data-f="m" data-v="${esc(w.n)}|m" data-veil="뜻 — 탭해서 보기"><div class="mean">${meanHTML(w.mean)}${w.irr ? `<div class="irr">${esc(w.irr)}</div>` : ''}</div></button>
+    <ol class="exs">${w.ex.map(exHTML).join('')}</ol>
+  </section>`;
+}
+function boxHTML(b, i){
+  return `<article class="card${b.words.length > 1 ? ' pair' : ''}" data-i="${i}">${b.words.map(w => wordHTML(w, b)).join('<div class="vs" aria-hidden="true">↕</div>')}</article>`;
 }
 
 let cardEls = [];
 function renderList(){
   const l = $('list');
-  if (!cards.length){
-    l.innerHTML = `<div class="empty"><b>${deck === 'unknown' ? '몰랐던 예문이 없습니다' : '예문이 없습니다'}</b>${deck === 'unknown' ? 'DAY를 공부하면서 모르는 뜻에 "몰랐음"을 누르면 여기에 모입니다.' : ''}</div>`;
+  if (!boxes.length){
+    l.innerHTML = `<div class="empty"><b>${deck === 'unknown' ? '몰랐던 예문이 없습니다' : '예문이 없습니다'}</b>${deck === 'unknown' ? 'DAY를 공부하면서 모르는 예문에 "몰랐음"을 누르면 여기에 모입니다.' : ''}</div>`;
     cardEls = []; return;
   }
-  l.innerHTML = cards.map(cardHTML).join('') + `<div class="list-end">— ${esc(deckName(deck))} 끝 —</div>`;
+  l.innerHTML = boxes.map(boxHTML).join('') + `<div class="list-end">— ${esc(deckName(deck))} 끝 —</div>`;
   cardEls = Array.from(l.querySelectorAll('.card'));
 }
 
-function updateCard(i){
-  const el = cardEls[i]; if (!el) return;
-  const unk = isUnk(cards[i].k);
-  el.classList.toggle('unk', unk);
-  el.classList.toggle('out', deck === 'unknown' && !unk);
-  const b = el.querySelector('.mark');
+function updateEx(li){
+  const unk = isUnk(li.dataset.k);
+  li.classList.toggle('unk', unk);
+  li.classList.toggle('out', deck === 'unknown' && !unk);
+  const b = li.querySelector('.mark');
   b.classList.toggle('on', deck === 'unknown' ? !unk : unk);
   b.setAttribute('aria-pressed', unk);
   b.textContent = markLabel(unk);
 }
+function updateAllMarks(){ $('list').querySelectorAll('.ex').forEach(updateEx); }
 
 function applyToggles(){
   $('tglM').setAttribute('aria-pressed', hideM);
@@ -369,10 +398,9 @@ function applyToggles(){
   applyVeils();
 }
 function applyVeils(){
-  cardEls.forEach(card => {
-    const k = card.dataset.k;
-    card.querySelector('[data-f="m"]').classList.toggle('veil', hideM !== flipped.has(k + '|m'));
-    card.querySelector('[data-f="ko"]').classList.toggle('veil', hideKo !== flipped.has(k + '|ko'));
+  $('list').querySelectorAll('.field').forEach(f => {
+    const base = f.dataset.f === 'm' ? hideM : hideKo;
+    f.classList.toggle('veil', base !== flipped.has(f.dataset.v));
   });
 }
 
@@ -382,15 +410,15 @@ function jumpTo(i, smooth){
   $('list').scrollTo({top: Math.max(0, cardTop(i)), behavior: smooth ? 'smooth' : 'auto'});
 }
 function go(d){
-  if (!cards.length) return;
-  const n = Math.max(0, Math.min(cards.length - 1, cur + d));
+  if (!boxes.length) return;
+  const n = Math.max(0, Math.min(boxes.length - 1, cur + d));
   if (n === cur) return;
   cur = n; savePos(); updateUI(); jumpTo(n, true);
 }
 let posTimer;
 function savePos(){ clearTimeout(posTimer); posTimer = setTimeout(() => { pos[deck] = cur; LS.set('pos', pos); }, 200); }
 
-// 화면 위쪽(상단 40px 안)에 걸린 마지막 카드 = 지금 보고 있는 카드
+// 화면 위쪽(상단 40px 안)에 걸린 마지막 상자 = 지금 보고 있는 상자
 function syncIndex(){
   if (!cardEls.length) return;
   const y = $('list').scrollTop + 40;
@@ -403,17 +431,11 @@ function syncIndex(){
 }
 
 function updateUI(){
-  const n = cards.length;
-  const u = deck === 'unknown' ? 0 : cards.filter(c => isUnk(c.k)).length;
+  const n = boxes.length;
+  const u = deck === 'unknown' ? 0 : $('list').querySelectorAll('.ex.unk').length;
   $('pos').innerHTML = (n ? `${cur + 1} / ${n}` : '0 / 0') + (u ? `<span class="u">✓${u}</span>` : '');
   const o = $('deckSel').querySelector('option[value="unknown"]');
   if (o) o.textContent = `몰랐던 것 (${unknownCount()})`;
-}
-
-function toggleMark(i){
-  const k = cards[i].k;
-  setMark(k, isUnk(k) ? 0 : 1);
-  updateCard(i); updateUI();
 }
 
 /* ---------- 이벤트 ---------- */
@@ -424,11 +446,16 @@ $('tglM').addEventListener('click', () => { hideM = !hideM; LS.set('hideM', hide
 $('tglKo').addEventListener('click', () => { hideKo = !hideKo; LS.set('hideKo', hideKo); flipped.clear(); applyToggles(); });
 $('list').addEventListener('click', e => {
   const m = e.target.closest('.mark');
-  if (m){ toggleMark(+m.closest('.card').dataset.i); return; }
-  // 뜻·해석 칸을 탭하면 그 카드의 그 칸만 가리기 ↔ 보이기
+  if (m){
+    const li = m.closest('.ex'), k = li.dataset.k;
+    setMark(k, isUnk(k) ? 0 : 1);
+    updateEx(li); updateUI();
+    return;
+  }
+  // 뜻·해석 칸을 탭하면 그 칸만 가리기 ↔ 보이기
   const f = e.target.closest('.field');
   if (!f) return;
-  const id = f.closest('.card').dataset.k + '|' + f.dataset.f;
+  const id = f.dataset.v;
   if (flipped.has(id)) flipped.delete(id); else flipped.add(id);
   f.classList.toggle('veil');
 });
@@ -440,7 +467,7 @@ $('list').addEventListener('scroll', () => {
 let lastW = 0;
 new ResizeObserver(() => {
   const w = $('list').clientWidth;
-  if (w === lastW) return;           // 주소창 높이 변화는 무시, 회전 등 폭이 바뀔 때만 보던 카드 유지
+  if (w === lastW) return;           // 주소창 높이 변화는 무시, 회전 등 폭이 바뀔 때만 보던 상자 유지
   lastW = w;
   if ($('study').classList.contains('hidden')) return;
   lockScroll = true; jumpTo(cur, false);
@@ -543,8 +570,7 @@ async function sync(){
 function scheduleSync(ms){ clearTimeout(syncTimer); syncTimer = setTimeout(sync, ms); }
 function onMarksChanged(){
   if (!$('study').classList.contains('hidden')){
-    cards.forEach((_, i) => updateCard(i));
-    updateUI();
+    updateAllMarks(); updateUI();
   } else renderHome();
 }
 document.addEventListener('visibilitychange', () => {
