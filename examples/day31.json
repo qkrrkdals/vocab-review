@@ -1,0 +1,117 @@
+{"day":31,"range":"1201–1240","words":[
+{"n":"1201","w":"loan","confusable":false,"ex":[
+ {"m":"[명] 대출(금) / [동] 돈을 빌려주다","en":"The bank *loaned* them money to buy a house, and they will pay back the *loan* over 20 years.","ko":"은행이 그들에게 집 살 돈을 빌려주었고, 그들은 그 대출금을 20년에 걸쳐 갚을 것이다."},
+ {"m":"[명] 빌려줌, 대여 / [동] 대여하다","en":"This painting is on *loan* from a museum in Paris, which *loaned* it to us for a year.","ko":"이 그림은 파리의 한 미술관에서 빌려 온 것으로, 그 미술관이 1년 동안 대여해 주었다."}]},
+{"n":"1202","w":"legacy","confusable":false,"ex":[
+ {"m":"[명] 유산 (=inheritance)","en":"The scientist left a *legacy* of discoveries that still help us today.","ko":"그 과학자는 오늘날에도 우리에게 도움이 되는 발견들을 유산으로 남겼다."}]},
+{"n":"1203","w":"extinct","confusable":false,"ex":[
+ {"m":"[형] 멸종된","en":"Dinosaurs became *extinct* about 66 million years ago.","ko":"공룡은 약 6,600만 년 전에 멸종했다."},
+ {"m":"[형] 사라진","en":"Typewriters are almost *extinct* in modern offices.","ko":"요즘 사무실에서 타자기는 거의 사라졌다."},
+ {"m":"[형] (화산 등이) 활동을 멈춘 (↔active)","en":"Edinburgh Castle sits on top of an *extinct* volcano.","ko":"에든버러 성은 활동을 멈춘 화산 꼭대기에 자리 잡고 있다."}]},
+{"n":"1204","w":"deliver","confusable":false,"ex":[
+ {"m":"[동] 배달하다","en":"The pizza was *delivered* in just twenty minutes.","ko":"피자가 겨우 20분 만에 배달되었다."},
+ {"m":"[동] (연설 등을) 하다","en":"The principal *delivered* a short speech at the graduation ceremony.","ko":"교장 선생님이 졸업식에서 짧은 연설을 하셨다."},
+ {"m":"[동] 이행하다","en":"Politicians often make promises they can't *deliver* on.","ko":"정치인들은 지키지 못할 약속을 자주 한다."},
+ {"m":"[동] 분만시키다","en":"The doctor *delivered* the baby at three in the morning.","ko":"의사는 새벽 3시에 아기를 받았다."}]},
+{"n":"1205","w":"valid","confusable":false,"ex":[
+ {"m":"[형] 유효한 (↔invalid)","en":"Your bus pass is *valid* for one month.","ko":"이 버스 정기권은 한 달 동안 유효합니다."},
+ {"m":"[형] 타당한","en":"That's a *valid* point; I hadn't thought of it that way.","ko":"타당한 지적이야. 그런 식으로는 생각해 보지 못했어."}]},
+{"n":"1206","w":"unanimously","confusable":false,"ex":[
+ {"m":"[부] 만장일치로","en":"Our class *unanimously* voted for a field trip to the beach.","ko":"우리 반은 만장일치로 바닷가 현장 학습에 찬성했다."}]},
+{"n":"1207","w":"flavor","confusable":false,"ex":[
+ {"m":"[명] 맛, 풍미 / [동] 맛을 내다","en":"My mom *flavors* the soup with garlic, which gives it a rich *flavor*.","ko":"엄마는 마늘로 국의 맛을 내시는데, 그러면 풍미가 깊어진다."},
+ {"m":"[명] 양념, 향신료","en":"This shop sells natural *flavors* like vanilla and cinnamon for baking.","ko":"이 가게는 바닐라나 계피 같은 제빵용 천연 향신료를 판다."}]},
+{"n":"1208","w":"admire","confusable":false,"ex":[
+ {"m":"[동] 존경하다, 높이 평가하다","en":"I *admire* my grandmother for raising five children on her own.","ko":"나는 혼자서 다섯 아이를 키우신 할머니를 존경한다."},
+ {"m":"[동] (작품 등에) 감탄하다","en":"We stopped on the hill to *admire* the sunset.","ko":"우리는 언덕에서 멈춰 서서 노을을 감탄하며 바라보았다."}]},
+{"n":"1209","w":"dehydrate","confusable":false,"ex":[
+ {"m":"[동] 탈수 상태가 되다","en":"Drink plenty of water, or you'll *dehydrate* quickly in this heat.","ko":"물을 충분히 마셔. 안 그러면 이 더위에 금방 탈수가 올 거야."},
+ {"m":"[동] 탈수하다, 건조시키다","en":"Farmers *dehydrate* fruit so that it lasts for months.","ko":"농부들은 과일을 몇 달 동안 보관할 수 있도록 말린다."}]},
+{"n":"1210","w":"flock","confusable":false,"ex":[
+ {"m":"[명] 떼, 무리","en":"A *flock* of geese flew over the lake in a V shape.","ko":"기러기 떼가 V자 모양으로 호수 위를 날아갔다."},
+ {"m":"[동] 떼를 짓다, 몰려들다","en":"Tourists *flock* to the beach every summer.","ko":"매년 여름이면 관광객들이 해변으로 몰려든다."}]},
+{"n":"1211","w":"commitment","confusable":false,"ex":[
+ {"m":"[명] 약속","en":"I can't come tonight because I have a prior *commitment*.","ko":"선약이 있어서 오늘 밤에는 못 가."},
+ {"m":"[명] 전념, 헌신","en":"Learning a musical instrument takes years of *commitment*.","ko":"악기를 배우려면 몇 년간 꾸준히 전념해야 한다."}]},
+{"n":"1212","w":"fraction","confusable":false,"ex":[
+ {"m":"[명] 소량, 조금, 일부","en":"Only a small *fraction* of the students passed the difficult test.","ko":"그 어려운 시험에는 학생들 중 극히 일부만 합격했다."},
+ {"m":"[명] [수학] 분수","en":"One half and three quarters are both *fractions*.","ko":"2분의 1과 4분의 3은 둘 다 분수다."}]},
+{"n":"1213","w":"shaky","confusable":false,"ex":[
+ {"m":"[형] 떨리는, 휘청거리는","en":"After the long run, my legs felt *shaky*.","ko":"오래 달리고 나니 다리가 후들거렸다."},
+ {"m":"[형] 불안정한","en":"Their friendship has been *shaky* since the big fight.","ko":"크게 싸운 뒤로 그들의 우정은 불안정하다."}]},
+{"n":"1214","w":"incorporate","confusable":false,"ex":[
+ {"m":"[동] 포함하다, 편입시키다","en":"The new game *incorporates* many ideas suggested by players.","ko":"새 게임에는 플레이어들이 제안한 아이디어가 많이 들어가 있다."},
+ {"m":"[동] 법인 조직으로 만들다","en":"As the bakery grew, the owners *incorporated* it as a company.","ko":"빵집이 커지자 주인들은 그것을 법인 회사로 만들었다."}]},
+{"n":"1215","w":"county","confusable":false,"ex":[
+ {"m":"[명] 자치주, (미국의) 군(郡)","en":"He grew up on a farm in a small *county* in Texas.","ko":"그는 텍사스의 한 작은 군에 있는 농장에서 자랐다."}]},
+{"n":"1216","w":"rationale","confusable":false,"ex":[
+ {"m":"[명] 이유, 근거 (=reason)","en":"The teacher explained the *rationale* behind the new phone rule.","ko":"선생님은 새 휴대폰 규칙을 만든 이유를 설명해 주셨다."}]},
+{"n":"1217","w":"migrate","confusable":false,"ex":[
+ {"m":"[동] 이동하다","en":"Many birds *migrate* south for the winter.","ko":"많은 새들이 겨울을 나기 위해 남쪽으로 이동한다."},
+ {"m":"[동] 이주하다","en":"His family *migrated* from the countryside to Seoul to find work.","ko":"그의 가족은 일자리를 찾아 시골에서 서울로 이주했다."}]},
+{"n":"1218","w":"severe","confusable":false,"ex":[
+ {"m":"[형] 심각한","en":"The storm caused *severe* damage to the village.","ko":"그 폭풍은 마을에 심각한 피해를 입혔다."},
+ {"m":"[형] 가혹한, 혹독한","en":"The early settlers barely survived the *severe* winter.","ko":"초기 정착민들은 혹독한 겨울을 간신히 견뎌 냈다."},
+ {"m":"[형] 엄한","en":"The coach was *severe* with players who came late to practice.","ko":"코치는 연습에 늦는 선수들에게 엄했다."}]},
+{"n":"1219","w":"faculty","confusable":false,"ex":[
+ {"m":"[명] 교수진","en":"The university hired ten new *faculty* members this year.","ko":"그 대학은 올해 교수진 10명을 새로 채용했다."},
+ {"m":"[명] (대학의) 학부","en":"My cousin studies in the *faculty* of law.","ko":"내 사촌은 법학부에서 공부한다."},
+ {"m":"[명] 재능, 능력","en":"Even at ninety, my grandfather still has all his mental *faculties*.","ko":"아흔이 되셨어도 할아버지는 정신적 능력이 전혀 흐려지지 않으셨다."}]},
+{"n":"1220","w":"deadlock","confusable":false,"ex":[
+ {"m":"[명] 교착 상태","en":"The talks ended in *deadlock* because neither side would give in.","ko":"어느 쪽도 양보하지 않아서 협상은 교착 상태로 끝났다."}]},
+{"n":"1221","w":"undergo","confusable":false,"ex":[
+ {"m":"[동] 겪다, 경험하다","en":"My uncle *underwent* knee surgery last month.","ko":"삼촌은 지난달 무릎 수술을 받으셨다."}]},
+{"n":"1222","w":"stack","confusable":false,"ex":[
+ {"m":"[명] 무더기, 더미 / [동] 쌓다, 쌓이다","en":"Please *stack* the chairs after class and leave the *stack* by the door.","ko":"수업이 끝나면 의자를 쌓아서 그 더미를 문 옆에 두세요."},
+ {"m":"[명] 다량","en":"I have *stacks* of homework to finish this weekend.","ko":"이번 주말에 끝내야 할 숙제가 산더미다."},
+ {"m":"[명] (도서관의) 서가","en":"Old newspapers are kept in the library *stacks* downstairs.","ko":"오래된 신문들은 아래층 도서관 서가에 보관되어 있다."}]},
+{"n":"1223","w":"missionary","confusable":false,"ex":[
+ {"m":"[명] 선교사 / [형] 선교의, 전도의","en":"The *missionary* opened a small hospital during her *missionary* work abroad.","ko":"그 선교사는 해외 선교 활동 중에 작은 병원을 열었다."}]},
+{"n":"1224","w":"congratulate","confusable":false,"ex":[
+ {"m":"[동] 축하하다","en":"Everyone *congratulated* her on winning the speech contest.","ko":"모두가 그녀의 말하기 대회 우승을 축하했다."},
+ {"m":"[동] 기뻐하다, 자랑스러워하다","en":"He *congratulated* himself on finishing his first marathon.","ko":"그는 첫 마라톤을 완주한 자신이 자랑스러웠다."}]},
+{"n":"1225","w":"compete","confusable":false,"ex":[
+ {"m":"[동] 경쟁하다, 겨루다","en":"Small shops find it hard to *compete* with big supermarkets.","ko":"작은 가게들은 대형 마트와 경쟁하기가 힘들다."},
+ {"m":"[동] (경기 등에) 참가하다, 출전하다","en":"She will *compete* in the national swimming championship next month.","ko":"그녀는 다음 달 전국 수영 선수권 대회에 출전한다."}]},
+{"n":"1226","w":"treasure","confusable":false,"ex":[
+ {"m":"[명] 보물","en":"In the story, the pirates buried their *treasure* on a small island.","ko":"이야기 속에서 해적들은 작은 섬에 보물을 묻었다."},
+ {"m":"[동] 대단히 귀하게 여기다 (=cherish)","en":"I *treasure* the letters my grandfather wrote to me.","ko":"나는 할아버지가 써 주신 편지들을 무척 소중히 여긴다."}]},
+{"n":"1227","w":"publicize","confusable":false,"ex":[
+ {"m":"[동] 알리다, 광고하다","en":"The school *publicized* the concert with posters and a short video.","ko":"학교는 포스터와 짧은 영상으로 음악회를 홍보했다."}]},
+{"n":"1228","w":"presume","confusable":false,"ex":[
+ {"m":"[동] 추정하다, 간주하다 (=assume)","en":"I *presume* you're hungry after such a long trip.","ko":"그렇게 먼 길을 왔으니 배가 고프시겠지요."},
+ {"m":"[동] 주제넘게 굴다","en":"I wouldn't *presume* to tell you how to raise your kids.","ko":"제가 감히 아이를 어떻게 키우시라고 말씀드릴 처지는 아니지요."}]},
+{"n":"1229","w":"launch","confusable":false,"ex":[
+ {"m":"[동] (상품을) 출시하다 / [명] 출시","en":"The company *launched* a new phone, and the *launch* drew huge crowds.","ko":"그 회사가 새 휴대폰을 출시했는데, 출시 행사에 엄청난 인파가 몰렸다."},
+ {"m":"[동] 착수[시작]하다 / [명] 시작","en":"The city *launched* a clean-up campaign, and since its *launch* the streets have become cleaner.","ko":"시는 청소 캠페인을 시작했고, 그 이후로 거리가 깨끗해졌다."},
+ {"m":"[동] 발사하다 / [명] 발사","en":"They *launched* the rocket at dawn, and the *launch* was a success.","ko":"그들은 새벽에 로켓을 발사했고, 발사는 성공적이었다."}]},
+{"n":"1230","w":"cooperate","confusable":false,"ex":[
+ {"m":"[동] 협력하다, 협동하다","en":"If we all *cooperate*, we can finish the project in one day.","ko":"우리 모두 협력하면 그 프로젝트를 하루 만에 끝낼 수 있다."},
+ {"m":"[동] 협조하다","en":"The witness agreed to *cooperate* with the police.","ko":"그 목격자는 경찰에 협조하기로 했다."}]},
+{"n":"1231","w":"unlettered","confusable":false,"ex":[
+ {"m":"[형] 글을 못 읽는 (=illiterate)","en":"My great-grandmother was *unlettered*, but she knew hundreds of folk songs by heart.","ko":"증조할머니는 글을 읽지 못하셨지만 민요 수백 곡을 외우고 계셨다."}]},
+{"n":"1232","w":"contemporary","confusable":false,"ex":[
+ {"m":"[형] 현대의, 당대의 (=modern)","en":"This gallery shows *contemporary* art by young artists.","ko":"이 미술관은 젊은 작가들의 현대 미술을 전시한다."},
+ {"m":"[형] 동시대의 / [명] 동시대인, 동년배","en":"Haydn and Mozart were *contemporaries*, and *contemporary* critics often compared their music.","ko":"하이든과 모차르트는 동시대인이었고, 같은 시대의 비평가들은 두 사람의 음악을 자주 비교했다."}]},
+{"n":"1233","w":"aisle","confusable":false,"ex":[
+ {"m":"[명] 통로","en":"The milk is in the third *aisle* of the supermarket.","ko":"우유는 마트의 세 번째 통로에 있다."}]},
+{"n":"1234","w":"televise","confusable":false,"ex":[
+ {"m":"[동] 텔레비전으로 방송하다","en":"The World Cup final will be *televised* live around the world.","ko":"월드컵 결승전은 전 세계에 텔레비전으로 생중계된다."}]},
+{"n":"1235","w":"diminish","confusable":false,"ex":[
+ {"m":"[동] 줄어들다, 줄이다 (=reduce)","en":"The pain *diminished* soon after I took the medicine.","ko":"약을 먹자 곧 통증이 줄어들었다."},
+ {"m":"[동] 깎아내리다, 폄하하다","en":"Don't *diminish* her success by saying she was just lucky.","ko":"그냥 운이 좋았다고 말하면서 그녀의 성공을 깎아내리지 마."}]},
+{"n":"1236","w":"sidestep","confusable":false,"ex":[
+ {"m":"[동] 회피하다, (옆으로) 피하다","en":"The singer smiled and *sidestepped* the question about her private life.","ko":"그 가수는 웃으며 사생활에 관한 질문을 피해 갔다."}]},
+{"n":"1237","w":"comparative","confusable":true,"ex":[
+ {"m":"[형] 상대적인, 비교적 (=relative)","en":"After the noisy city, the village felt like a place of *comparative* peace.","ko":"시끄러운 도시에 있다 오니 그 마을은 비교적 평화로운 곳으로 느껴졌다."},
+ {"m":"[형] 비교의, 비교에 의한","en":"He wrote a *comparative* study of Korean and Japanese folk tales.","ko":"그는 한국과 일본 민담에 관한 비교 연구를 썼다."},
+ {"m":"[명] 비교급","en":"\"Bigger\" is the *comparative* of \"big.\"","ko":"'bigger'는 'big'의 비교급이다."}]},
+{"n":"1238","w":"comparable","confusable":true,"ex":[
+ {"m":"[형] 비교할만한, 견줄만한, 비슷한","en":"The camera on this cheap phone is *comparable* to those on much more expensive models.","ko":"이 저렴한 휴대폰의 카메라는 훨씬 비싼 모델들의 카메라와 견줄 만하다."}]},
+{"n":"1239","w":"evolution","confusable":true,"ex":[
+ {"m":"[명] (생물) 진화","en":"Darwin's theory of *evolution* explains how living things change over time.","ko":"다윈의 진화론은 생물이 시간에 따라 어떻게 변하는지를 설명한다."},
+ {"m":"[명] 발전","en":"The *evolution* of the phone into a pocket computer took only a few decades.","ko":"전화기가 주머니 속 컴퓨터로 발전하는 데는 불과 수십 년밖에 걸리지 않았다."}]},
+{"n":"1240","w":"revolution","confusable":true,"ex":[
+ {"m":"[명] 혁명, 큰 변화","en":"The smartphone started a *revolution* in the way we communicate.","ko":"스마트폰은 우리가 소통하는 방식에 혁명을 일으켰다."},
+ {"m":"[명] 공전, 회전","en":"One *revolution* of the Earth around the Sun takes about 365 days.","ko":"지구가 태양을 한 바퀴 공전하는 데는 약 365일이 걸린다."}]}
+]}
