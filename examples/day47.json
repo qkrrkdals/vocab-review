@@ -1,0 +1,97 @@
+{"day":47,"range":"1841–1880","words":[
+{"n":"1841","w":"cargo","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (선박·비행기의) 화물", "en": "The ship carried a *cargo* of rice to Africa.", "ko": "그 배는 아프리카로 쌀 *화물*을 실어 날랐다."}]},
+{"n":"1842","w":"frugal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 절약하는", "en": "My *frugal* dad fixes old things instead of buying new ones.", "ko": "*절약하는* 아빠는 새것을 사지 않고 낡은 물건을 고치신다."},
+ {"id": "b", "m": "[형] (식사가) 소박한", "en": "We had a *frugal* meal of bread and soup.", "ko": "우리는 빵과 수프로 *소박한* 식사를 했다."}]},
+{"n":"1843","w":"bypass","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 우회 도로 / [동] 우회하다", "en": "Trucks *bypass* the town by taking the new *bypass*.", "ko": "트럭들은 새 *우회 도로*를 타고 마을을 *우회한다*."},
+ {"id": "b", "m": "[동] (절차·단계 등을) 건너뛰다", "en": "He *bypassed* his manager and went straight to the boss.", "ko": "그는 관리자를 *건너뛰고* 바로 사장에게 갔다."}]},
+{"n":"1844","w":"despite","confusable":false,"ex":[
+ {"id": "a", "m": "[전] ~에도 불구하고", "en": "*Despite* the rain, the game went on.", "ko": "비*에도 불구하고* 경기는 계속되었다."}]},
+{"n":"1845","w":"eloquent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 달변의, 설득력 있는", "en": "Her *eloquent* speech moved the whole audience.", "ko": "그녀의 *설득력 있는* 연설은 청중 모두를 감동시켰다."},
+ {"id": "b", "m": "[형] (표정·동작 등이) 감정을 드러내는", "en": "His silence was more *eloquent* than words.", "ko": "그의 침묵은 말보다 더 *감정을 드러냈다*."}]},
+{"n":"1846","w":"ferment","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 발효되다, 발효시키다", "en": "Koreans *ferment* cabbage to make kimchi.", "ko": "한국인은 배추를 *발효시켜* 김치를 만든다."},
+ {"id": "b", "m": "[명] (사회적) 소란, 동요", "en": "The country was in *ferment* before the election.", "ko": "그 나라는 선거 전에 *동요* 상태에 있었다."}]},
+{"n":"1847","w":"prerequisite","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 전제 조건", "en": "Trust is a *prerequisite* for a good friendship.", "ko": "신뢰는 좋은 우정의 *전제 조건*이다."}]},
+{"n":"1848","w":"layered","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 층이 있는, 층을 이루고 있는", "en": "She baked a *layered* cake with cream in between.", "ko": "그녀는 사이사이 크림을 넣은 *층이 있는* 케이크를 구웠다."}]},
+{"n":"1849","w":"frontier","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 국경", "en": "Soldiers guarded the *frontier* between the two countries.", "ko": "군인들이 두 나라 사이의 *국경*을 지켰다."},
+ {"id": "b", "m": "[명] ((~s)) 지식의 최전선, 미개척분야", "en": "Scientists are pushing the *frontiers* of space research.", "ko": "과학자들은 우주 연구의 *미개척분야*를 넓히고 있다."}]},
+{"n":"1850","w":"oblivious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 의식하지 못하는", "en": "He was *oblivious* to the noise around him.", "ko": "그는 주변의 소음을 *의식하지 못했다*."}]},
+{"n":"1851","w":"versus","confusable":false,"ex":[
+ {"id": "a", "m": "[전] ~ 대(對) ~; ~에 비해, ~와 대조적으로", "en": "Tonight's game is Korea *versus* Brazil.", "ko": "오늘 밤 경기는 한국 *대* 브라질이다."}]},
+{"n":"1852","w":"secondhand","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 간접의", "en": "*Secondhand* smoke is harmful to children.", "ko": "*간접*흡연은 아이들에게 해롭다."},
+ {"id": "b", "m": "[형] 중고의", "en": "I bought a *secondhand* bike for $30.", "ko": "나는 30달러에 *중고* 자전거를 샀다."}]},
+{"n":"1853","w":"drowsy","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 졸리는; 나른한", "en": "This medicine may make you *drowsy*.", "ko": "이 약은 당신을 *졸리게* 할 수 있다."}]},
+{"n":"1854","w":"inhabit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 살다, 거주하다, 서식하다", "en": "Polar bears *inhabit* the Arctic.", "ko": "북극곰은 북극에 *서식한다*."}]},
+{"n":"1855","w":"entrust","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (일을) 맡기다", "en": "She *entrusted* her neighbor with her cat while away.", "ko": "그녀는 집을 비우는 동안 이웃에게 고양이를 *맡겼다*."}]},
+{"n":"1856","w":"downfall","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 몰락, 파멸; 몰락의 원인", "en": "Greed was the king's *downfall*.", "ko": "탐욕이 그 왕의 *몰락의 원인*이었다."}]},
+{"n":"1857","w":"cholesterol","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 콜레스테롤", "en": "Too much fried food can raise your *cholesterol*.", "ko": "튀긴 음식을 너무 많이 먹으면 *콜레스테롤*이 올라갈 수 있다."}]},
+{"n":"1858","w":"dual","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 이중의, 두 부분으로 된", "en": "He has *dual* citizenship in Korea and Canada.", "ko": "그는 한국과 캐나다의 *이중* 국적을 갖고 있다."}]},
+{"n":"1859","w":"precaution","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 예방책, 예방 조치", "en": "As a *precaution*, wear a helmet when you ride.", "ko": "*예방책*으로 자전거를 탈 때 헬멧을 써라."}]},
+{"n":"1860","w":"freight","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 화물; 화물 운송 / [동] 화물을 보내다", "en": "The company *freights* goods by train; *freight* is cheaper that way.", "ko": "그 회사는 기차로 *화물을 보내는데*, 그 방식의 *화물 운송*이 더 싸다."}]},
+{"n":"1861","w":"detergent","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 세제, 세정제", "en": "Use less *detergent* to protect the water.", "ko": "물을 보호하려면 *세제*를 덜 써라."}]},
+{"n":"1862","w":"overrun","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 가득 차다, 들끓다", "en": "The old house was *overrun* with mice.", "ko": "그 낡은 집은 쥐가 *들끓었다*."},
+ {"id": "b", "m": "[동] 초과하다 / [명] 초과", "en": "The meeting *overran* by an hour.", "ko": "회의는 한 시간을 *초과했다*."}]},
+{"n":"1863","w":"gratify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 기쁘게 하다; (욕구를) 충족시키다, 만족시키다", "en": "We were *gratified* by the warm response to our play.", "ko": "우리는 연극에 대한 따뜻한 반응에 *기뻤다*."}]},
+{"n":"1864","w":"forefather","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 조상, 선조", "en": "Our *forefathers* farmed this land for centuries.", "ko": "우리 *조상*들은 수 세기 동안 이 땅을 일구었다."}]},
+{"n":"1865","w":"clarify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 명확하게 하다", "en": "Could you *clarify* what you mean?", "ko": "무슨 뜻인지 *명확하게 해* 주시겠어요?"}]},
+{"n":"1866","w":"imprint","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 자국, 흔적 / [동] 찍다, 각인하다; (기억 등을) 새기다", "en": "The dog left an *imprint* of its paw in the wet cement.", "ko": "개가 젖은 시멘트에 발 *자국*을 남겼다."},
+ {"id": "b", "m": "[명] 출판사[발행자]명", "en": "The book was published under a children's *imprint*.", "ko": "그 책은 어린이 *출판사명*으로 출간되었다."}]},
+{"n":"1867","w":"frantic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 광분한, 제정신이 아닌; 정신없이 서두르는, 필사적인", "en": "She made a *frantic* search for her lost child.", "ko": "그녀는 잃어버린 아이를 *필사적인* 수색으로 찾았다."}]},
+{"n":"1868","w":"craving","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 갈망, 열망", "en": "Pregnant women often have *cravings* for certain foods.", "ko": "임신부는 흔히 특정 음식에 대한 *갈망*이 있다."}]},
+{"n":"1869","w":"vague","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 애매한, 막연한", "en": "He gave a *vague* answer about his plans.", "ko": "그는 자기 계획에 대해 *애매한* 대답을 했다."},
+ {"id": "b", "m": "[형] (형체가) 희미한", "en": "I saw the *vague* shape of a man in the fog.", "ko": "나는 안개 속에서 한 남자의 *희미한* 형체를 보았다."}]},
+{"n":"1870","w":"nomadic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 유목의; 방랑의", "en": "*Nomadic* tribes move with their animals to find grass.", "ko": "*유목* 부족들은 풀을 찾아 가축과 함께 이동한다."}]},
+{"n":"1871","w":"formidable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 강력한, 만만찮은", "en": "The champion was a *formidable* opponent.", "ko": "챔피언은 *만만찮은* 상대였다."},
+ {"id": "b", "m": "[형] (문제·과제 등이) 힘겨운, 버거운", "en": "Cleaning the whole house is a *formidable* task.", "ko": "집 전체를 청소하는 것은 *힘겨운* 일이다."}]},
+{"n":"1872","w":"conserve","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 아끼다, 아껴 쓰다", "en": "Turn off the lights to *conserve* energy.", "ko": "에너지를 *아끼려면* 불을 꺼라."},
+ {"id": "b", "m": "[동] 보호하다, 보존하다", "en": "The group works to *conserve* wild forests.", "ko": "그 단체는 야생 숲을 *보존하기* 위해 일한다."}]},
+{"n":"1873","w":"lord","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 귀족; (귀족을 칭하는) 경; ~장(長), 장관", "en": "The *lord* of the castle owned all the land.", "ko": "그 성의 *귀족*이 모든 땅을 소유했다."}]},
+{"n":"1874","w":"exquisite","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 매우 아름다운; 정교한, 섬세한", "en": "The queen wore an *exquisite* necklace of pearls.", "ko": "여왕은 *매우 아름다운* 진주 목걸이를 했다."},
+ {"id": "b", "m": "[형] (느낌이) 격렬한", "en": "He felt *exquisite* pain when he touched the burn.", "ko": "화상 부위를 만지자 그는 *격렬한* 통증을 느꼈다."}]},
+{"n":"1875","w":"illusion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 오해, 착각; 환상, 환각", "en": "The mirrors create the *illusion* of a bigger room.", "ko": "거울들은 방이 더 넓다는 *착각*을 일으킨다."}]},
+{"n":"1876","w":"duplicate","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 사본 / [형] 사본의 / [동] 복사하다, 사본을 만들다", "en": "I *duplicated* the key and gave the *duplicate* to my sister.", "ko": "나는 열쇠를 *복사해서* 그 *사본*을 여동생에게 주었다."},
+ {"id": "b", "m": "[동] 재현하다", "en": "Other scientists could not *duplicate* the results.", "ko": "다른 과학자들은 그 결과를 *재현할* 수 없었다."}]},
+{"n":"1877","w":"deliberate","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 신중한 / [동] 숙고하다", "en": "She *deliberated* for days before choosing a vase for Mom.", "ko": "그녀는 엄마에게 드릴 꽃병을 고르기 전에 며칠 동안 *숙고했다*."},
+ {"id": "b", "m": "[형] 의도적인, 고의적인", "en": "Her brother broke it, but it wasn't *deliberate*.", "ko": "남동생이 그것을 깼지만 *고의적인* 것은 아니었다."}]},
+{"n":"1878","w":"delicate","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 부서지기 쉬운, 연약한; 섬세한", "en": "The vase was so *delicate* that a light touch broke it.", "ko": "그 꽃병은 너무 *부서지기 쉬워서* 살짝 닿기만 해도 깨졌다."},
+ {"id": "b", "m": "[형] (문제 등이) 민감한, 까다로운", "en": "Telling Mom about it was a *delicate* matter.", "ko": "엄마에게 그 일을 말하는 것은 *민감한* 문제였다."}]},
+{"n":"1879","w":"poverty","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 가난, 빈곤; 결핍, 부족", "en": "He grew up in *poverty* and often went hungry.", "ko": "그는 *가난* 속에서 자라 자주 굶었다."}]},
+{"n":"1880","w":"property","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 재산, 소유물; 부동산", "en": "Now rich, he owns *property* all over the city.", "ko": "이제 부자가 된 그는 도시 곳곳에 *부동산*을 소유하고 있다."},
+ {"id": "b", "m": "[명] 속성, 특성", "en": "Copper has the *property* of carrying electricity well.", "ko": "구리는 전기를 잘 전하는 *속성*이 있다."}]}]}

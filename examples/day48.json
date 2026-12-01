@@ -1,0 +1,98 @@
+{"day":48,"range":"1881–1920","words":[
+{"n":"1881","w":"indulge","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 마음껏 하다; (욕구 등을) 충족시키다", "en": "On weekends, I *indulge* in long baths.", "ko": "주말에 나는 긴 목욕을 *마음껏 한다*."},
+ {"id": "b", "m": "[동] 제멋대로 하게 하다", "en": "Grandparents often *indulge* their grandchildren.", "ko": "조부모는 흔히 손주들을 *제멋대로 하게 한다*."}]},
+{"n":"1882","w":"advise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 조언하다, 충고하다", "en": "The doctor *advised* me to drink more water.", "ko": "의사는 나에게 물을 더 마시라고 *조언했다*."},
+ {"id": "b", "m": "[동] 알려주다, 통지하다", "en": "Please *advise* us of any change in your address.", "ko": "주소가 바뀌면 저희에게 *알려주세요*."}]},
+{"n":"1883","w":"inflame","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 흥분시키다, 격앙시키다; (상황을) 악화시키다, 자극하다", "en": "His rude words *inflamed* the angry crowd even more.", "ko": "그의 무례한 말이 화난 군중을 더욱 *격앙시켰다*."}]},
+{"n":"1884","w":"faint","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 희미한, 흐릿한", "en": "I heard a *faint* sound from the basement.", "ko": "나는 지하실에서 *희미한* 소리를 들었다."},
+ {"id": "b", "m": "[형] (가능성이) 아주 적은", "en": "There is only a *faint* chance of rain today.", "ko": "오늘 비가 올 가능성은 *아주 적다*."},
+ {"id": "c", "m": "[형] 기절할 듯한 / [동] 기절하다", "en": "Feeling *faint* from the heat, she finally *fainted*.", "ko": "더위에 *기절할 듯한* 느낌이 들더니 그녀는 결국 *기절했다*."}]},
+{"n":"1885","w":"causal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 인과 관계의", "en": "Scientists found a *causal* link between smoking and cancer.", "ko": "과학자들은 흡연과 암 사이의 *인과 관계*를 발견했다."}]},
+{"n":"1886","w":"inflow","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 유입(流入)", "en": "The city saw a large *inflow* of tourists in summer.", "ko": "그 도시는 여름에 관광객의 대규모 *유입*을 겪었다."}]},
+{"n":"1887","w":"flush","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 얼굴이 붉어지다 / [명] 홍조; (감정이) 울컥 솟구침", "en": "She *flushed* with shame, and a *flush* spread across her face.", "ko": "그녀는 부끄러워 *얼굴이 붉어졌고*, *홍조*가 얼굴에 번졌다."},
+ {"id": "b", "m": "[동] 물을 내리다, 물로 씻어 내다 / [명] 물로 씻어냄", "en": "Always *flush* the toilet after use.", "ko": "사용 후에는 항상 변기 *물을 내려라*."}]},
+{"n":"1888","w":"blank","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 빈 / [명] 빈칸", "en": "Fill in the *blanks* on this *blank* form.", "ko": "이 *빈* 서식의 *빈칸*을 채워라."},
+ {"id": "b", "m": "[형] 멍한 / [명] 멍함", "en": "He gave me a *blank* look when I asked.", "ko": "내가 묻자 그는 *멍한* 표정을 지었다."}]},
+{"n":"1889","w":"frown","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 얼굴을 찌푸리다, 찡그리다 / [명] 찌푸림, 찡그림", "en": "The teacher *frowned*, and her *frown* made us quiet.", "ko": "선생님이 *얼굴을 찌푸리자*, 그 *찡그림*에 우리는 조용해졌다."}]},
+{"n":"1890","w":"insomnia","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 불면증", "en": "Drinking coffee at night can cause *insomnia*.", "ko": "밤에 커피를 마시면 *불면증*이 생길 수 있다."}]},
+{"n":"1891","w":"condemn","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 비난하다", "en": "Many people *condemned* the attack on the school.", "ko": "많은 사람들이 학교에 대한 공격을 *비난했다*."},
+ {"id": "b", "m": "[동] 선고를 내리다; (좋지 않은 상황에) 처하게 하다", "en": "The court *condemned* him to life in prison.", "ko": "법원은 그에게 종신형 *선고를 내렸다*."}]},
+{"n":"1892","w":"retreat","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 후퇴하다, 물러가다 / [명] 후퇴", "en": "The army *retreated*, and the *retreat* saved many lives.", "ko": "군대가 *후퇴했고*, 그 *후퇴*로 많은 목숨을 구했다."},
+ {"id": "b", "m": "[명] 조용한 곳, 휴양지", "en": "The cabin is our summer *retreat* in the mountains.", "ko": "그 오두막은 산속의 여름 *휴양지*다."}]},
+{"n":"1893","w":"terminate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 끝나다, 끝내다, 종결시키다", "en": "The company *terminated* his contract early.", "ko": "회사는 그의 계약을 일찍 *종결시켰다*."}]},
+{"n":"1894","w":"masculine","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 남성적인", "en": "He has a deep, *masculine* voice.", "ko": "그는 굵고 *남성적인* 목소리를 가졌다."},
+ {"id": "b", "m": "[형] (단어의) 남성형의", "en": "In French, \"livre\" (book) is a *masculine* noun.", "ko": "프랑스어에서 \"livre(책)\"는 *남성형의* 명사다."}]},
+{"n":"1895","w":"haunt","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (어떤 장소에) 귀신이 출몰하다", "en": "People say a ghost *haunts* the old hotel.", "ko": "사람들은 그 오래된 호텔에 *귀신이 출몰한다*고 말한다."},
+ {"id": "b", "m": "[동] (생각 등이) 늘 따라다니다", "en": "The memory of the accident still *haunts* him.", "ko": "그 사고의 기억이 아직도 그를 *늘 따라다닌다*."}]},
+{"n":"1896","w":"vocation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 천직, 소명; 소명 의식, 사명감", "en": "She felt that teaching was her true *vocation*.", "ko": "그녀는 가르치는 일이 자신의 진정한 *천직*이라고 느꼈다."}]},
+{"n":"1897","w":"intricate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 복잡한, 정교한", "en": "The rug has an *intricate* pattern of flowers.", "ko": "그 양탄자에는 *정교한* 꽃무늬가 있다."}]},
+{"n":"1898","w":"refuge","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 피난(처), 도피(처)", "en": "During the storm, we took *refuge* in a church.", "ko": "폭풍 동안 우리는 교회로 *피난*했다."}]},
+{"n":"1899","w":"fancy","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 고급의; 화려한; 복잡한", "en": "We ate at a *fancy* restaurant for Mom's birthday.", "ko": "우리는 엄마 생신에 *고급* 식당에서 식사했다."},
+ {"id": "b", "m": "[명] 상상; 욕망", "en": "Flying cars are no longer just a *fancy*.", "ko": "하늘을 나는 자동차는 더 이상 *상상*만이 아니다."}]},
+{"n":"1900","w":"worldly","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 세속적인", "en": "Monks give up *worldly* things like money.", "ko": "수도승은 돈 같은 *세속적인* 것들을 포기한다."},
+ {"id": "b", "m": "[형] 세상을 많이 아는", "en": "My *worldly* uncle has lived in ten countries.", "ko": "*세상을 많이 아는* 삼촌은 열 나라에서 살아 보셨다."}]},
+{"n":"1901","w":"harassment","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 괴롭힘, 애먹음", "en": "The school has strict rules against online *harassment*.", "ko": "그 학교에는 온라인 *괴롭힘*에 대한 엄격한 규칙이 있다."}]},
+{"n":"1902","w":"patrol","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 순찰을 돌다 / [명] 순찰, 순찰대", "en": "Police *patrol* the park at night; the *patrol* keeps it safe.", "ko": "경찰은 밤에 공원에서 *순찰을 도는데*, 그 *순찰*이 공원을 안전하게 지킨다."}]},
+{"n":"1903","w":"allocate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 할당하다, 배당하다, 배분하다", "en": "The school *allocated* more money to the library.", "ko": "학교는 도서관에 더 많은 돈을 *배분했다*."}]},
+{"n":"1904","w":"incur","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (비용을) 발생시키다, 물게 되다", "en": "You will *incur* a fee if you return the book late.", "ko": "책을 늦게 반납하면 연체료를 *물게 된다*."},
+ {"id": "b", "m": "[동] (안 좋은 일을) 초래하다", "en": "His rude comment *incurred* the anger of his boss.", "ko": "그의 무례한 말은 상사의 분노를 *초래했다*."}]},
+{"n":"1905","w":"sarcastic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 빈정대는, 비꼬는", "en": "\"Great job,\" he said in a *sarcastic* tone after I failed.", "ko": "내가 실패하자 그는 \"잘했네.\"라고 *빈정대는* 어조로 말했다."}]},
+{"n":"1906","w":"scope","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 범위", "en": "That question is beyond the *scope* of this class.", "ko": "그 질문은 이 수업의 *범위*를 벗어난다."},
+ {"id": "b", "m": "[명] 기회, 여지", "en": "There is *scope* for improvement in your essay.", "ko": "네 에세이에는 개선의 *여지*가 있다."}]},
+{"n":"1907","w":"frost","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 서리; 혹한, 추운 날씨 / [동] 성에가 끼다", "en": "Morning *frost* covered the grass, and the windows *frosted* over.", "ko": "아침 *서리*가 잔디를 덮었고 창문에는 *성에가 끼었다*."}]},
+{"n":"1908","w":"kidnap","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 유괴하다, 납치하다", "en": "The criminals *kidnapped* a rich man's son.", "ko": "범인들이 부자의 아들을 *유괴했다*."}]},
+{"n":"1909","w":"delete","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 삭제하다, 지우다", "en": "I accidentally *deleted* all my photos.", "ko": "나는 실수로 사진을 전부 *삭제했다*."}]},
+{"n":"1910","w":"revenge","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 복수", "en": "He wanted *revenge* on the man who hurt his family.", "ko": "그는 가족을 해친 남자에게 *복수*하고 싶었다."}]},
+{"n":"1911","w":"inflict","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (괴로움 등을) 안기다, 가하다", "en": "The storm *inflicted* heavy damage on the town.", "ko": "폭풍은 그 마을에 큰 피해를 *가했다*."}]},
+{"n":"1912","w":"brew","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (맥주를) 양조하다 / [명] 양조 맥주", "en": "This small factory *brews* beer; its *brew* is famous.", "ko": "이 작은 공장은 맥주를 *양조하는데*, 그 *양조 맥주*가 유명하다."},
+ {"id": "b", "m": "[동] (차를) 끓이다", "en": "Grandma *brewed* a pot of green tea for us.", "ko": "할머니께서 우리에게 녹차 한 주전자를 *끓여* 주셨다."}]},
+{"n":"1913","w":"combat","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 전투, 싸움 / [동] 전투를 벌이다", "en": "Many soldiers died in *combat* during the war.", "ko": "전쟁 중에 많은 군인이 *전투*에서 죽었다."},
+ {"id": "b", "m": "[동] (문제를) 방지하다", "en": "The city planted trees to *combat* air pollution.", "ko": "시는 대기 오염을 *방지하려고* 나무를 심었다."}]},
+{"n":"1914","w":"recede","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (소리 등이) 서서히 멀어지다, 희미해지다", "en": "The sound of the train slowly *receded*.", "ko": "기차 소리가 *서서히 멀어졌다*."},
+ {"id": "b", "m": "[동] (기억 등이) 약해지다", "en": "As years passed, the painful memory *receded*.", "ko": "해가 지나면서 그 고통스러운 기억은 *약해졌다*."}]},
+{"n":"1915","w":"martial","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 싸움의, 전쟁의", "en": "Taekwondo is a Korean *martial* art.", "ko": "태권도는 한국의 *싸움의* 기술인 무술이다."}]},
+{"n":"1916","w":"withhold","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 주지 않다; 보류하다", "en": "The company *withheld* his pay until the work was done.", "ko": "회사는 일이 끝날 때까지 그의 임금을 *주지 않았다*."}]},
+{"n":"1917","w":"crucial","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 중대한, 결정적인", "en": "Sleep is *crucial* before a big exam.", "ko": "큰 시험 전에는 잠이 *결정적이다*."}]},
+{"n":"1918","w":"cruel","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 잔인한, 무자비한; 가혹한, 비참한", "en": "Staying up all night before the exam is *cruel* to your body.", "ko": "시험 전날 밤을 새우는 것은 몸에 *가혹한* 일이다."}]},
+{"n":"1919","w":"preserve","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 보존하다, 보호하다; (가치 등을) 보전하다, 유지하다", "en": "Salt was used to *preserve* fish in the old days.", "ko": "옛날에는 생선을 *보존하려고* 소금을 썼다."}]},
+{"n":"1920","w":"prevent","confusable":true,"ex":[
+ {"id": "a", "m": "[동] ~하는 것을 막다, 예방하다, 방지하다", "en": "It *prevented* the fish from rotting for months.", "ko": "그것은 몇 달 동안 생선이 *썩는 것을 막았다*."}]}]}
