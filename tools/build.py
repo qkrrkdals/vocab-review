@@ -9,6 +9,7 @@
 - DAY당 40단어, 번호·단어·혼동어휘 표시가 source/words.json(교재 원본)과 일치
 - 단어마다 예문 1개 이상, m/en/ko 빈칸 없음
 - 영어 예문에 *강조*가 있고, 강조한 말이 표제어(또는 그 활용형)
+- 한국어 해석에도 단어 뜻에 해당하는 부분이 *강조*되어 있음
 카드 키 = "번호-예문순서" (예: 1165-0). 새 예문은 반드시 끝에 추가할 것.
 """
 import hashlib
@@ -100,7 +101,11 @@ def main():
                     if not emphasis_ok(s, rw["w"], rw.get("irregular", "")):
                         errors.append(f"{etag}: 강조 '{s}' 가 표제어 '{rw['w']}' 와 맞지 않음")
                 if e.get("en", "").count("*") % 2:
-                    errors.append(f"{etag}: 별표(*) 짝이 맞지 않음")
+                    errors.append(f"{etag}: 영어 예문 별표(*) 짝이 맞지 않음")
+                if not STAR.search(e.get("ko", "")):
+                    errors.append(f"{etag}: 해석에 단어 뜻 부분 *강조*가 없습니다")
+                if e.get("ko", "").count("*") % 2:
+                    errors.append(f"{etag}: 해석 별표(*) 짝이 맞지 않음")
                 cards.append({
                     "k": f"{rw['n']}-{j}", "n": rw["n"], "w": rw["w"],
                     "c": 1 if rw["confusable"] else 0,

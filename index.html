@@ -107,7 +107,9 @@ button{touch-action:manipulation;cursor:pointer}
 .en{font-family:var(--serif);font-size:clamp(19px,4.6vw,23px);line-height:1.5;margin:0 0 8px}
 .en .hw{color:var(--green-text);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .ko{font-size:16px;line-height:1.65;color:var(--muted)}
-.field.veil{min-height:44px;cursor:pointer}
+.field{cursor:pointer;-webkit-user-select:none;user-select:none}
+.ko .hk{color:var(--text);font-weight:700;text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:4px}
+.field.veil{min-height:44px}
 .field.veil .mean,.field.veil .ko{display:none}
 .field.veil::after{content:attr(data-veil);display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;
   border:1.5px dashed var(--line);color:var(--muted);font-size:14px;background:repeating-linear-gradient(-45deg,transparent 0 8px,color-mix(in srgb,var(--line) 40%,transparent) 8px 9px)}
@@ -218,13 +220,14 @@ const LS = {
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const emph = s => esc(s).replace(/\*([^*]+)\*/g, '<b class="hw">$1</b>');
+const emphKo = s => esc(s).replace(/\*([^*]+)\*/g, '<b class="hk">$1</b>');
 
 /* ---------- 상태 ---------- */
 let marks = LS.get('marks', {});            // { "1165-0": {s:1,t:...} }
 let pos = LS.get('pos', {});                // { deckId: index }
 let view = LS.get('view', {screen:'home', deck:null});
 let hideM = LS.get('hideM', false), hideKo = LS.get('hideKo', false);
-const revealed = new Set();
+const flipped = new Set();   // 카드별로 탭해서 전체 설정과 반대로 바꾼 칸 ("키|m", "키|ko")
 const isUnk = k => !!(marks[k] && marks[k].s === 1);
 const allCards = [];
 DATA.forEach(d => d.cards.forEach(c => { c.day = d.day; allCards.push(c); }));
@@ -299,7 +302,7 @@ function openDeck(id){
   if (!deckExists(id)) id = DATA.length ? 'd' + DATA[0].day : 'unknown';
   deck = id; cards = deckCards(id);
   cur = Math.max(0, Math.min(pos[id] || 0, cards.length - 1));
-  revealed.clear();
+  flipped.clear();
   view = {screen:'study', deck:id}; LS.set('view', view);
   $('home').classList.add('hidden'); $('study').classList.remove('hidden');
   fillSelect(); renderList(); applyToggles();
@@ -334,7 +337,7 @@ function cardHTML(c, i){
     </div>
     <button type="button" class="field m" data-f="m" data-veil="뜻 — 탭해서 보기"><span class="mean">${esc(c.m)}</span></button>
     <p class="en" lang="en">${emph(c.en)}</p>
-    <button type="button" class="field ko-f" data-f="ko" data-veil="해석 — 탭해서 보기"><span class="ko">${esc(c.ko)}</span></button>
+    <button type="button" class="field ko-f" data-f="ko" data-veil="해석 — 탭해서 보기"><span class="ko">${emphKo(c.ko)}</span></button>
   </article>`;
 }
 
@@ -368,8 +371,8 @@ function applyToggles(){
 function applyVeils(){
   cardEls.forEach(card => {
     const k = card.dataset.k;
-    card.querySelector('[data-f="m"]').classList.toggle('veil', hideM && !revealed.has(k + '|m'));
-    card.querySelector('[data-f="ko"]').classList.toggle('veil', hideKo && !revealed.has(k + '|ko'));
+    card.querySelector('[data-f="m"]').classList.toggle('veil', hideM !== flipped.has(k + '|m'));
+    card.querySelector('[data-f="ko"]').classList.toggle('veil', hideKo !== flipped.has(k + '|ko'));
   });
 }
 
@@ -417,16 +420,17 @@ function toggleMark(i){
 $('homeBtn').addEventListener('click', goHome);
 $('unknownTile').addEventListener('click', () => openDeck('unknown'));
 $('deckSel').addEventListener('change', e => openDeck(e.target.value));
-$('tglM').addEventListener('click', () => { hideM = !hideM; LS.set('hideM', hideM); revealed.clear(); applyToggles(); });
-$('tglKo').addEventListener('click', () => { hideKo = !hideKo; LS.set('hideKo', hideKo); revealed.clear(); applyToggles(); });
+$('tglM').addEventListener('click', () => { hideM = !hideM; LS.set('hideM', hideM); flipped.clear(); applyToggles(); });
+$('tglKo').addEventListener('click', () => { hideKo = !hideKo; LS.set('hideKo', hideKo); flipped.clear(); applyToggles(); });
 $('list').addEventListener('click', e => {
   const m = e.target.closest('.mark');
   if (m){ toggleMark(+m.closest('.card').dataset.i); return; }
-  const f = e.target.closest('.field.veil');
+  // 뜻·해석 칸을 탭하면 그 카드의 그 칸만 가리기 ↔ 보이기
+  const f = e.target.closest('.field');
   if (!f) return;
-  const k = f.closest('.card').dataset.k;
-  revealed.add(k + '|' + f.dataset.f);
-  f.classList.remove('veil');
+  const id = f.closest('.card').dataset.k + '|' + f.dataset.f;
+  if (flipped.has(id)) flipped.delete(id); else flipped.add(id);
+  f.classList.toggle('veil');
 });
 let scrollRAF;
 $('list').addEventListener('scroll', () => {

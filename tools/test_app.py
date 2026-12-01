@@ -65,6 +65,8 @@ def flow(p, name, opts):
     page.wait_for_selector("#study:not(.hidden)")
     check(page.inner_text("#pos").startswith(f"1 / {total}"), f"DAY 진입 → 1 / {total}")
     check(page.locator("#list .card").count() == total, f"카드 {total}장이 세로 목록으로 모두 표시")
+    check(page.locator("#list .card").count() == page.locator("#list .card .ko .hk").count() or
+          page.locator("#list .card .ko .hk").count() >= total, "해석마다 단어 뜻 부분 강조")
     # 마우스 휠(손가락 스크롤)로 자유롭게 내리기
     page.mouse.move(195, 400)
     page.mouse.wheel(0, 900)
@@ -89,6 +91,13 @@ def flow(p, name, opts):
     vis.locator(".field.m").click()
     check(vis.locator(".field.m.veil").count() == 0 and page.locator('.card[data-i="3"] .field.m.veil').count() == 1,
           "가린 칸 탭 → 그 카드만 열림")
+    vis.locator(".field.m").click()
+    check(vis.locator(".field.m.veil").count() == 1, "다시 탭 → 다시 가려짐")
+    page.click("#tglKo")
+    vis.locator(".field.ko-f").click()
+    check(vis.locator(".field.ko-f.veil").count() == 1, "보이는 해석 탭 → 그 카드만 가려짐")
+    vis.locator(".field.ko-f").click()
+    page.click("#tglKo")
     page.click("#tglM")
     page.click("#tglKo")
     # 몰랐음 — 카드마다 있는 버튼
