@@ -94,21 +94,21 @@ button{touch-action:manipulation;cursor:pointer}
 .vs{text-align:center;color:var(--green-text);font-weight:700;margin:4px 0 6px;border-top:1px dashed var(--line);padding-top:6px}
 .meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;min-height:20px}
 .tag{padding:1px 8px;border-radius:999px;background:var(--green-soft);color:var(--green-text);font-weight:600;font-size:12px}
-.hw-title{font-family:var(--serif);font-size:clamp(26px,6.4vw,34px);font-weight:700;letter-spacing:-.01em;margin:2px 0 10px;color:var(--text);line-height:1.15;word-break:break-word}
+.hw-title{font-family:var(--serif);font-size:clamp(26px,6.4vw,34px);font-weight:700;letter-spacing:-.01em;margin:2px 0 4px;color:var(--text);line-height:1.15;word-break:break-word}
 .field{display:block;width:100%;text-align:left;border:0;background:none;padding:0;border-radius:12px;cursor:pointer;-webkit-user-select:none;user-select:none}
-.field.m{margin-bottom:6px}
+.field.m{flex:1;min-width:0}
 .mean{padding:8px 12px;border-radius:12px;background:var(--green-soft);color:var(--green-text);font-size:15px;line-height:1.55}
 .ml{display:flex;gap:8px}
 .ml + .ml{margin-top:3px}
 .pos{flex:none;font-weight:800;font-size:12px;line-height:1;padding:4px 6px;margin-top:2px;border-radius:6px;background:var(--green);color:#fff;height:fit-content}
 .ml span:last-child{font-weight:600}
-.irr{margin-top:4px;font-size:13px;color:var(--muted);font-family:var(--serif)}
+.irr{margin-left:10px;font-size:14px;font-weight:400;color:var(--muted);font-family:var(--serif);letter-spacing:0;white-space:nowrap}
 .exs{list-style:none;margin:0;padding:0}
-.ex{display:flex;gap:10px;align-items:flex-start;padding:12px 0 12px 10px;border-top:1px solid var(--line);margin-left:-10px;border-left:3px solid transparent}
+.ex{padding:12px 0 12px 10px;border-top:1px solid var(--line);margin-left:-10px;border-left:3px solid transparent}
 .exs .ex:first-child{border-top:0}
 .ex.unk{border-left-color:var(--orange);background:linear-gradient(90deg,var(--orange-soft),transparent 70%)}
 .ex.out{opacity:.5}
-.ex-body{flex:1;min-width:0}
+.ex-top{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px}
 .en{font-family:var(--serif);font-size:clamp(19px,4.6vw,22px);line-height:1.5;margin:0 0 6px}
 .en .hw{color:var(--green-text);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .ko{font-size:16px;line-height:1.6;color:var(--muted)}
@@ -214,11 +214,28 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
   </div>
 </dialog>
 
-<script src="data.js"></script>
+<script src="data.js?v=fd0da6ef33"></script>
 <script>
 (() => {
 'use strict';
 const DATA = window.VOCAB || [];
+// 화면 파일과 데이터 파일 버전이 어긋나거나 오류가 나면 빈 화면 대신 안내 + 새로고침 버튼
+function showFatal(msg){
+  if (document.getElementById('fatal')) return;
+  const d = document.createElement('div');
+  d.id = 'fatal';
+  d.style.cssText = 'position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:99;background:#fff;color:#16201b;border:2px solid #c2410c;border-radius:14px;padding:14px;font:15px/1.5 -apple-system,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.25)';
+  d.innerHTML = '<b>앱을 불러오다 문제가 생겼어요.</b><br><small style="color:#5f6d66"></small><br><button type="button" style="margin-top:10px;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:#0f5132;color:#fff;font-weight:700">새 버전으로 다시 불러오기</button>';
+  d.querySelector('small').textContent = String(msg).slice(0, 160);
+  d.querySelector('button').onclick = async () => {
+    try { for (const k of await caches.keys()) await caches.delete(k); } catch(e){}
+    try { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch(e){}
+    location.replace(location.pathname + '?r=' + Date.now());
+  };
+  document.body.appendChild(d);
+}
+window.addEventListener('error', e => showFatal(e.message || '알 수 없는 오류'));
+if (!Array.isArray(DATA) || DATA.some(d => !Array.isArray(d.boxes))){ showFatal('데이터 형식이 맞지 않습니다 (옛 버전 캐시)'); return; }
 const TOTAL_DAYS = window.VOCAB_TOTAL_DAYS || 50;
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem('vr.'+k); return v == null ? d : JSON.parse(v); }catch(e){ return d; } },
@@ -324,8 +341,12 @@ function openDeck(id){
   lockScroll = true;
   jumpTo(cur, false); updateUI();
   $('list').focus({preventScroll:true});
-  requestAnimationFrame(() => { jumpTo(cur, false); requestAnimationFrame(() => { lockScroll = false; }); });
+  // Safari는 글꼴·레이아웃이 늦게 잡힐 수 있어 잠깐 뒤 한 번 더 맞춘 다음 스크롤 감지를 켬
+  clearTimeout(openTimer);
+  requestAnimationFrame(() => jumpTo(cur, false));
+  openTimer = setTimeout(() => { jumpTo(cur, false); lockScroll = false; }, 300);
 }
+let openTimer;
 let lockScroll = false;
 
 function goHome(){
@@ -344,25 +365,25 @@ function meanHTML(mean){
   if (!parts.length) return `<div class="ml">${esc(mean)}</div>`;
   let h = '';
   for (let i = 0; i < parts.length; i += 2){
-    h += `<div class="ml"><span class="pos">${parts[i]}</span><span>${esc(parts[i+1].trim())}</span></div>`;
+    h += `<div class="ml"><span class="pos">${parts[i]}</span><span>${esc(parts[i+1].trim().replace(/\s*\/$/, ''))}</span></div>`;
   }
   return h;
 }
 function exHTML(e){
   const unk = isUnk(e.k), on = deck === 'unknown' ? !unk : unk;
   return `<li class="ex${unk ? ' unk' : ''}${deck === 'unknown' && !unk ? ' out' : ''}" data-k="${esc(e.k)}">
-    <div class="ex-body">
-      <p class="en" lang="en">${emph(e.en)}</p>
-      <button type="button" class="field ko-f" data-f="ko" data-v="${esc(e.k)}|ko" data-veil="해석 — 탭해서 보기"><span class="ko">${emphKo(e.ko)}</span></button>
+    <div class="ex-top">
+      <button type="button" class="field m" data-f="m" data-v="${esc(e.k)}|m" data-veil="뜻 — 탭해서 보기"><div class="mean">${meanHTML(e.m)}</div></button>
+      <button type="button" class="mark${deck === 'unknown' ? ' known' : ''}${on ? ' on' : ''}" aria-pressed="${unk}" aria-label="몰랐음 표시">${markLabel(unk)}</button>
     </div>
-    <button type="button" class="mark${deck === 'unknown' ? ' known' : ''}${on ? ' on' : ''}" aria-pressed="${unk}" aria-label="몰랐음 표시">${markLabel(unk)}</button>
+    <p class="en" lang="en">${emph(e.en)}</p>
+    <button type="button" class="field ko-f" data-f="ko" data-v="${esc(e.k)}|ko" data-veil="해석 — 탭해서 보기"><span class="ko">${emphKo(e.ko)}</span></button>
   </li>`;
 }
 function wordHTML(w, box){
   return `<section class="word">
     <div class="meta"><span>${esc(w.n)}</span>${box.day ? `<span>DAY ${String(box.day).padStart(2,'0')}</span>` : ''}${w.c ? '<span class="tag">혼동어휘·반의어</span>' : ''}</div>
-    <div class="hw-title" lang="en">${esc(w.w)}</div>
-    <button type="button" class="field m" data-f="m" data-v="${esc(w.n)}|m" data-veil="뜻 — 탭해서 보기"><div class="mean">${meanHTML(w.mean)}${w.irr ? `<div class="irr">${esc(w.irr)}</div>` : ''}</div></button>
+    <div class="hw-title" lang="en">${esc(w.w)}${w.irr ? `<span class="irr">${esc(w.irr)}</span>` : ''}</div>
     <ol class="exs">${w.ex.map(exHTML).join('')}</ol>
   </section>`;
 }

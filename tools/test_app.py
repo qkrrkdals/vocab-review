@@ -53,9 +53,9 @@ def pos_is(page, prefix):
     page.wait_for_function(f"document.getElementById('pos').textContent.startsWith('{prefix}')")
 
 
-def flow(p, name, opts):
-    print(f"[{name}] 기본 흐름")
-    b = p.chromium.launch()
+def flow(p, name, opts, engine="chromium"):
+    print(f"[{name}] 기본 흐름 ({engine})")
+    b = getattr(p, engine).launch()
     ctx = b.new_context(**opts)
     page = ctx.new_page()
     errs = []
@@ -72,8 +72,11 @@ def flow(p, name, opts):
     check(pairs.count() == 2 and pairs.first.locator(".word").count() == 2, "혼동어휘·반의어는 두 단어가 한 상자")
     nex = page.locator("#list .ex").count()
     check(page.locator("#list .ex .ko .hk").count() >= nex, f"해석마다 뜻 부분 강조 (예문 {nex}개)")
-    page.mouse.move(195, 400)
-    page.mouse.wheel(0, 900)
+    if engine == "webkit":   # 모바일 WebKit은 휠이 없어 스크롤 위치를 직접 바꿈
+        page.evaluate("document.getElementById('list').scrollBy(0, 900)")
+    else:
+        page.mouse.move(195, 400)
+        page.mouse.wheel(0, 900)
     page.wait_for_function("!document.getElementById('pos').textContent.startsWith('1 /')")
     check(True, "아래로 스크롤 → 위치 표시가 따라감")
     page.evaluate("l=document.getElementById('list'); c=l.querySelectorAll('.card')[4]; l.scrollTop=c.offsetTop-l.offsetTop-14")
@@ -83,16 +86,17 @@ def flow(p, name, opts):
     page.wait_for_timeout(600)
     check(True, "스크롤·키보드 → / ← 이동")
     box = page.locator('#list .card[data-i="4"]')   # survey: 예문 2개
-    check(box.locator(".ex").count() == 2 and box.locator(".mean .ml").count() == 2, "survey 상자: 뜻 전체(명·동) + 예문 2개")
+    check(box.locator(".ex").count() == 2 and box.locator(".ex .field.m").count() == 2 and box.locator(".ex").first.locator(".ml").count() == 2,
+          "survey 상자: 예문 2개, 예문마다 그 예문의 뜻(품사별)")
     page.click("#tglM"); page.click("#tglKo")
-    check(box.locator(".field.m.veil").count() == 1 and box.locator(".field.ko-f.veil").count() == 2, "뜻·해석 가리기")
+    check(box.locator(".field.m.veil").count() == 2 and box.locator(".field.ko-f.veil").count() == 2, "뜻·해석 가리기")
     page.wait_for_timeout(200)
     page.screenshot(path=str(SHOTS / f"{name}-2-veiled.png"))
-    box.locator(".field.m").click()
-    check(box.locator(".field.m.veil").count() == 0 and page.locator('#list .card[data-i="5"] .field.m.veil').count() == 1,
-          "가린 뜻 탭 → 그 상자만 보임")
-    box.locator(".field.m").click()
-    check(box.locator(".field.m.veil").count() == 1, "다시 탭 → 다시 가려짐")
+    box.locator(".field.m").first.click()
+    check(box.locator(".field.m.veil").count() == 1 and page.locator('#list .card[data-i="5"] .field.m.veil').count() >= 1,
+          "가린 뜻 탭 → 그 예문 뜻만 보임")
+    box.locator(".field.m").first.click()
+    check(box.locator(".field.m.veil").count() == 2, "다시 탭 → 다시 가려짐")
     box.locator(".ex").first.locator(".field.ko-f").click()
     check(box.locator(".field.ko-f.veil").count() == 1, "해석 탭 → 그 예문 해석만 보임")
     page.click("#tglM"); page.click("#tglKo")
@@ -213,6 +217,12 @@ def sync_test(p):
 with sync_playwright() as p:
     for n, o in DEVICES.items():
         flow(p, n, o)
+    try:
+        flow(p, "iphone", p.devices["iPhone 13"], "webkit")   # iPhone Safari와 같은 엔진
+    except Exception as e:
+        import traceback
+        line = [f for f in traceback.extract_tb(e.__traceback__) if f.filename.endswith("test_app.py")][-1].lineno
+        check(False, f"iPhone(WebKit) 실행 실패 (test_app.py:{line}): {str(e).splitlines()[0]}")
     sync_test(p)
 httpd.shutdown()
 print("\n결과:", "모두 통과" if not fails else f"실패 {len(fails)}건 — {fails}")

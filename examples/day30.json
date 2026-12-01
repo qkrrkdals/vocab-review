@@ -1,93 +1,93 @@
 {"day":30,"range":"1161–1200","words":[
 {"n":"1161","w":"pillar","confusable":false,"ex":[
- {"id":"a","en":"Trust is one of the main *pillars* of friendship.","ko":"신뢰는 우정의 주요 *기둥* 중 하나다."}]},
+ {"id": "a", "m": "[명] 기둥, 기념비 (=column); 기본적인 부분", "en": "Trust is one of the main *pillars* of friendship.", "ko": "신뢰는 우정의 주요 *기둥* 중 하나다."}]},
 {"n":"1162","w":"reward","confusable":false,"ex":[
- {"id":"a","en":"He *rewarded* the boy with a $100 *reward*.","ko":"그는 소년에게 100달러의 *사례금*으로 *보상했다*."}]},
+ {"id": "a", "m": "[명] 보상, 포상; 보상금, 사례금 / [동] 보상하다", "en": "He *rewarded* the boy with a $100 *reward*.", "ko": "그는 소년에게 100달러의 *사례금*으로 *보상했다*."}]},
 {"n":"1163","w":"propaganda","confusable":false,"ex":[
- {"id":"a","en":"The government spread war *propaganda* on TV.","ko":"정부는 TV로 전쟁 *선전*을 퍼뜨렸다."}]},
+ {"id": "a", "m": "[명] (허위·과장된) 선전", "en": "The government spread war *propaganda* on TV.", "ko": "정부는 TV로 전쟁 *선전*을 퍼뜨렸다."}]},
 {"n":"1164","w":"curriculum","confusable":false,"ex":[
- {"id":"a","en":"Coding is now part of our school *curriculum*.","ko":"코딩은 이제 우리 학교 *교육 과정*의 일부다."}]},
+ {"id": "a", "m": "[명] 교육 과정, 교과 과정, 커리큘럼", "en": "Coding is now part of our school *curriculum*.", "ko": "코딩은 이제 우리 학교 *교육 과정*의 일부다."}]},
 {"n":"1165","w":"survey","confusable":false,"ex":[
- {"id":"a","en":"We *surveyed* 200 students, and the *survey* surprised us.","ko":"우리는 학생 200명을 *조사했고*, 그 *조사* 결과는 놀라웠다."},
- {"id":"b","en":"Engineers *surveyed* the land before building the bridge.","ko":"기술자들은 다리를 짓기 전에 그 땅을 *측량했다*."}]},
+ {"id": "a", "m": "[명] (설문) 조사 / [동] 조사하다", "en": "We *surveyed* 200 students, and the *survey* surprised us.", "ko": "우리는 학생 200명을 *조사했고*, 그 *조사* 결과는 놀라웠다."},
+ {"id": "b", "m": "[명] 측량 / [동] 측량하다", "en": "Engineers *surveyed* the land before building the bridge.", "ko": "기술자들은 다리를 짓기 전에 그 땅을 *측량했다*."}]},
 {"n":"1166","w":"democratize","confusable":false,"ex":[
- {"id":"a","en":"The internet has helped *democratize* knowledge.","ko":"인터넷은 지식을 *민주화하는* 데 도움이 되었다."}]},
+ {"id": "a", "m": "[동] 민주화하다", "en": "The internet has helped *democratize* knowledge.", "ko": "인터넷은 지식을 *민주화하는* 데 도움이 되었다."}]},
 {"n":"1167","w":"dictate","confusable":false,"ex":[
- {"id":"a","en":"You can't *dictate* what I wear.","ko":"내가 무엇을 입을지 네가 *지시할* 수는 없어."},
- {"id":"b","en":"The weather will *dictate* our plans this weekend.","ko":"날씨가 이번 주말 우리 계획을 *좌우할* 것이다."},
- {"id":"c","en":"The teacher *dictated* ten words to the class.","ko":"선생님은 반 학생들에게 단어 열 개를 *받아쓰게 했다*."}]},
+ {"id": "a", "m": "[동] 지시[명령]하다", "en": "You can't *dictate* what I wear.", "ko": "내가 무엇을 입을지 네가 *지시할* 수는 없어."},
+ {"id": "b", "m": "[동] 좌우하다", "en": "The weather will *dictate* our plans this weekend.", "ko": "날씨가 이번 주말 우리 계획을 *좌우할* 것이다."},
+ {"id": "c", "m": "[동] 받아쓰게 하다", "en": "The teacher *dictated* ten words to the class.", "ko": "선생님은 반 학생들에게 단어 열 개를 *받아쓰게 했다*."}]},
 {"n":"1168","w":"boundary","confusable":false,"ex":[
- {"id":"a","en":"Science keeps pushing the *boundaries* of human knowledge.","ko":"과학은 인간 지식의 *한계*를 계속 넓혀 간다."}]},
+ {"id": "a", "m": "[명] 경계; 한계, 범위", "en": "Science keeps pushing the *boundaries* of human knowledge.", "ko": "과학은 인간 지식의 *한계*를 계속 넓혀 간다."}]},
 {"n":"1169","w":"regime","confusable":false,"ex":[
- {"id":"a","en":"The old *regime* fell after months of protests.","ko":"몇 달간의 시위 끝에 옛 *정권*이 무너졌다."}]},
+ {"id": "a", "m": "[명] 정권; 제도, 체제", "en": "The old *regime* fell after months of protests.", "ko": "몇 달간의 시위 끝에 옛 *정권*이 무너졌다."}]},
 {"n":"1170","w":"internalize","confusable":false,"ex":[
- {"id":"a","en":"Children *internalize* their parents' values.","ko":"아이들은 부모의 가치관을 *내면화한다*."}]},
+ {"id": "a", "m": "[동] (신념·가치 등을) 내면화하다, 내재화하다", "en": "Children *internalize* their parents' values.", "ko": "아이들은 부모의 가치관을 *내면화한다*."}]},
 {"n":"1171","w":"assure","confusable":false,"ex":[
- {"id":"a","en":"I *assure* you that your bag is safe here.","ko":"여기서 네 가방은 안전하다고 *장담해*."}]},
+ {"id": "a", "m": "[동] 장담하다, 보장하다 (=guarantee); 확실하게 하다", "en": "I *assure* you that your bag is safe here.", "ko": "여기서 네 가방은 안전하다고 *장담해*."}]},
 {"n":"1172","w":"strategy","confusable":false,"ex":[
- {"id":"a","en":"Our *strategy* was to defend first and attack later.","ko":"우리의 *전략*은 먼저 수비하고 나중에 공격하는 것이었다."}]},
+ {"id": "a", "m": "[명] 전략, 계획", "en": "Our *strategy* was to defend first and attack later.", "ko": "우리의 *전략*은 먼저 수비하고 나중에 공격하는 것이었다."}]},
 {"n":"1173","w":"tremble","confusable":false,"ex":[
- {"id":"a","en":"Her voice *trembled* as she said goodbye.","ko":"작별 인사를 할 때 그녀의 목소리가 *떨렸다*."}]},
+ {"id": "a", "m": "[동] 떨리다, 떨다; 흔들리다, 진동하다", "en": "Her voice *trembled* as she said goodbye.", "ko": "작별 인사를 할 때 그녀의 목소리가 *떨렸다*."}]},
 {"n":"1174","w":"pinpoint","confusable":false,"ex":[
- {"id":"a","en":"The mechanic *pinpointed* the problem with *pinpoint* accuracy.","ko":"정비사는 *정확한* 솜씨로 문제를 *정확히 찾아냈다*."},
- {"id":"b","en":"From the plane, the town was a *pinpoint* of light.","ko":"비행기에서 보니 그 마을은 빛의 *아주 작은 지점*이었다."}]},
+ {"id": "a", "m": "[동] 정확히 찾아내다 / [형] (한 치의 오차도 없이) 정확한", "en": "The mechanic *pinpointed* the problem with *pinpoint* accuracy.", "ko": "정비사는 *정확한* 솜씨로 문제를 *정확히 찾아냈다*."},
+ {"id": "b", "m": "[명] 아주 작은 지점", "en": "From the plane, the town was a *pinpoint* of light.", "ko": "비행기에서 보니 그 마을은 빛의 *아주 작은 지점*이었다."}]},
 {"n":"1175","w":"enclose","confusable":false,"ex":[
- {"id":"a","en":"I *enclosed* a family photo with the letter.","ko":"나는 편지에 가족사진을 *동봉했다*."},
- {"id":"b","en":"A tall fence *encloses* the school garden.","ko":"높은 울타리가 학교 정원을 *둘러싸고* 있다."}]},
+ {"id": "a", "m": "[동] 동봉하다", "en": "I *enclosed* a family photo with the letter.", "ko": "나는 편지에 가족사진을 *동봉했다*."},
+ {"id": "b", "m": "[동] 둘러싸다, 에워싸다", "en": "A tall fence *encloses* the school garden.", "ko": "높은 울타리가 학교 정원을 *둘러싸고* 있다."}]},
 {"n":"1176","w":"sibling","confusable":false,"ex":[
- {"id":"a","en":"I have two *siblings*, a brother and a sister.","ko":"나는 남동생 하나와 여동생 하나, 두 명의 *형제자매*가 있다."}]},
+ {"id": "a", "m": "[명] 형제자매", "en": "I have two *siblings*, a brother and a sister.", "ko": "나는 남동생 하나와 여동생 하나, 두 명의 *형제자매*가 있다."}]},
 {"n":"1177","w":"laden","confusable":false,"ex":[
- {"id":"a","en":"The trees were *laden* with ripe apples.","ko":"나무들은 잘 익은 사과로 *가득했다*."}]},
+ {"id": "a", "m": "[형] 잔뜩 실은, 가득한", "en": "The trees were *laden* with ripe apples.", "ko": "나무들은 잘 익은 사과로 *가득했다*."}]},
 {"n":"1178","w":"preoccupy","confusable":false,"ex":[
- {"id":"a","en":"She was too *preoccupied* with her phone to notice me.","ko":"그녀는 휴대폰에 너무 *몰두해서* 나를 알아채지 못했다."}]},
+ {"id": "a", "m": "[동] (생각·걱정이) 사로잡다, 몰두하게 하다", "en": "She was too *preoccupied* with her phone to notice me.", "ko": "그녀는 휴대폰에 너무 *몰두해서* 나를 알아채지 못했다."}]},
 {"n":"1179","w":"category","confusable":false,"ex":[
- {"id":"a","en":"Sort these words into three *categories*.","ko":"이 단어들을 세 가지 *범주*로 나누세요."}]},
+ {"id": "a", "m": "[명] 범주, 종류, 부류", "en": "Sort these words into three *categories*.", "ko": "이 단어들을 세 가지 *범주*로 나누세요."}]},
 {"n":"1180","w":"recreate","confusable":false,"ex":[
- {"id":"a","en":"The museum *recreated* a kitchen from the 1950s.","ko":"그 박물관은 1950년대의 부엌을 *재현했다*."}]},
+ {"id": "a", "m": "[동] 되살리다, 재현하다", "en": "The museum *recreated* a kitchen from the 1950s.", "ko": "그 박물관은 1950년대의 부엌을 *재현했다*."}]},
 {"n":"1181","w":"turmoil","confusable":false,"ex":[
- {"id":"a","en":"After the earthquake, the city was in *turmoil*.","ko":"지진 후에 그 도시는 *혼란*에 빠졌다."}]},
+ {"id": "a", "m": "[명] 혼란, 소란", "en": "After the earthquake, the city was in *turmoil*.", "ko": "지진 후에 그 도시는 *혼란*에 빠졌다."}]},
 {"n":"1182","w":"terrify","confusable":false,"ex":[
- {"id":"a","en":"Thunder *terrifies* my little dog.","ko":"천둥은 우리 강아지를 *겁나게 한다*."}]},
+ {"id": "a", "m": "[동] 무섭게 하다, 겁나게 하다", "en": "Thunder *terrifies* my little dog.", "ko": "천둥은 우리 강아지를 *겁나게 한다*."}]},
 {"n":"1183","w":"agriculture","confusable":false,"ex":[
- {"id":"a","en":"Most villagers make a living from *agriculture*.","ko":"대부분의 마을 사람들은 *농업*으로 생계를 꾸린다."}]},
+ {"id": "a", "m": "[명] 농업, 농사", "en": "Most villagers make a living from *agriculture*.", "ko": "대부분의 마을 사람들은 *농업*으로 생계를 꾸린다."}]},
 {"n":"1184","w":"combustion","confusable":false,"ex":[
- {"id":"a","en":"Car engines get power from the *combustion* of fuel.","ko":"자동차 엔진은 연료의 *연소*로 힘을 얻는다."}]},
+ {"id": "a", "m": "[명] 연소, 불이 탐", "en": "Car engines get power from the *combustion* of fuel.", "ko": "자동차 엔진은 연료의 *연소*로 힘을 얻는다."}]},
 {"n":"1185","w":"probe","confusable":false,"ex":[
- {"id":"a","en":"The reporter *probed* the mayor's past, and her *probe* found a secret.","ko":"기자는 시장의 과거를 *조사했고*, 그 *조사*로 비밀이 드러났다."},
- {"id":"b","en":"The space *probe* sent back photos of Mars.","ko":"그 우주 *탐사선*은 화성 사진을 보내왔다."}]},
+ {"id": "a", "m": "[동] 캐묻다, 조사하다; 탐색하다 / [명] 조사, 탐사", "en": "The reporter *probed* the mayor's past, and her *probe* found a secret.", "ko": "기자는 시장의 과거를 *조사했고*, 그 *조사*로 비밀이 드러났다."},
+ {"id": "b", "m": "[명] (우주) 탐사선", "en": "The space *probe* sent back photos of Mars.", "ko": "그 우주 *탐사선*은 화성 사진을 보내왔다."}]},
 {"n":"1186","w":"secure","confusable":false,"ex":[
- {"id":"a","en":"Our team *secured* a place in the final.","ko":"우리 팀은 결승 진출 자리를 *확보했다*."},
- {"id":"b","en":"We *secured* the doors so everyone felt *secure*.","ko":"우리는 모두가 *안전하다고* 느끼도록 문을 *안전하게 했다*."}]},
+ {"id": "a", "m": "[동] 확보하다", "en": "Our team *secured* a place in the final.", "ko": "우리 팀은 결승 진출 자리를 *확보했다*."},
+ {"id": "b", "m": "[동] 안전하게 하다 / [형] 안정된, 확실한 (↔insecure); 안전한", "en": "We *secured* the doors so everyone felt *secure*.", "ko": "우리는 모두가 *안전하다고* 느끼도록 문을 *안전하게 했다*."}]},
 {"n":"1187","w":"dispute","confusable":false,"ex":[
- {"id":"a","en":"The neighbors' *dispute* over the fence lasted for years.","ko":"울타리를 둘러싼 이웃들의 *분쟁*은 몇 년간 이어졌다."},
- {"id":"b","en":"No one *disputes* that exercise is good for you.","ko":"운동이 몸에 좋다는 것에 *이의를 제기하는* 사람은 없다."}]},
+ {"id": "a", "m": "[명] 논란, 분쟁", "en": "The neighbors' *dispute* over the fence lasted for years.", "ko": "울타리를 둘러싼 이웃들의 *분쟁*은 몇 년간 이어졌다."},
+ {"id": "b", "m": "[동] 반박하다, 이의를 제기하다", "en": "No one *disputes* that exercise is good for you.", "ko": "운동이 몸에 좋다는 것에 *이의를 제기하는* 사람은 없다."}]},
 {"n":"1188","w":"nonliterate","confusable":false,"ex":[
- {"id":"a","en":"*Nonliterate* societies passed down their history through songs.","ko":"*문자를 가지지 않은* 사회는 노래로 역사를 전했다."}]},
+ {"id": "a", "m": "[형] 문자를 가지지 않은, 읽고 쓸 줄 모르는 (↔literate)", "en": "*Nonliterate* societies passed down their history through songs.", "ko": "*문자를 가지지 않은* 사회는 노래로 역사를 전했다."}]},
 {"n":"1189","w":"consult","confusable":false,"ex":[
- {"id":"a","en":"*Consult* your doctor before taking this medicine.","ko":"이 약을 먹기 전에 의사와 *상담하세요*."}]},
+ {"id": "a", "m": "[동] 상담하다; 상의하다, 협의하다", "en": "*Consult* your doctor before taking this medicine.", "ko": "이 약을 먹기 전에 의사와 *상담하세요*."}]},
 {"n":"1190","w":"enroll","confusable":false,"ex":[
- {"id":"a","en":"She *enrolled* in a weekend art class.","ko":"그녀는 주말 미술 강좌에 *등록했다*."}]},
+ {"id": "a", "m": "[동] (강좌 등에) 등록하다, 등록시키다, 입학하다, 입학시키다", "en": "She *enrolled* in a weekend art class.", "ko": "그녀는 주말 미술 강좌에 *등록했다*."}]},
 {"n":"1191","w":"childish","confusable":false,"ex":[
- {"id":"a","en":"Stop being *childish* and apologize to your brother.","ko":"*유치하게* 굴지 말고 동생에게 사과해."}]},
+ {"id": "a", "m": "[형] 어린애 같은, 유치한 (=immature)", "en": "Stop being *childish* and apologize to your brother.", "ko": "*유치하게* 굴지 말고 동생에게 사과해."}]},
 {"n":"1192","w":"terrestrial","confusable":false,"ex":[
- {"id":"a","en":"Lions are *terrestrial*, but dolphins live in the sea.","ko":"사자는 *육지에 사는* 동물이지만, 돌고래는 바다에 산다."}]},
+ {"id": "a", "m": "[형] 육지에 사는, 지구상의 (↔extraterrestrial)", "en": "Lions are *terrestrial*, but dolphins live in the sea.", "ko": "사자는 *육지에 사는* 동물이지만, 돌고래는 바다에 산다."}]},
 {"n":"1193","w":"transform","confusable":false,"ex":[
- {"id":"a","en":"The old factory was *transformed* into a library.","ko":"낡은 공장이 도서관으로 *완전히 바뀌었다*."}]},
+ {"id": "a", "m": "[동] 변형시키다, 완전히 바꾸다", "en": "The old factory was *transformed* into a library.", "ko": "낡은 공장이 도서관으로 *완전히 바뀌었다*."}]},
 {"n":"1194","w":"parasitic","confusable":false,"ex":[
- {"id":"a","en":"Malaria is a *parasitic* disease spread by mosquitoes.","ko":"말라리아는 모기가 옮기는 *기생충에 의한* 질병이다."}]},
+ {"id": "a", "m": "[형] 기생하는; 기생충에 의한", "en": "Malaria is a *parasitic* disease spread by mosquitoes.", "ko": "말라리아는 모기가 옮기는 *기생충에 의한* 질병이다."}]},
 {"n":"1195","w":"pictogram","confusable":false,"ex":[
- {"id":"a","en":"The *pictogram* on the door means \"restroom.\"","ko":"문에 있는 *그림문자*는 '화장실'이라는 뜻이다."}]},
+ {"id": "a", "m": "[명] 그림문자, 그림 그래프", "en": "The *pictogram* on the door means \"restroom.\"", "ko": "문에 있는 *그림문자*는 '화장실'이라는 뜻이다."}]},
 {"n":"1196","w":"projection","confusable":false,"ex":[
- {"id":"a","en":"Sales *projections* for next year look good.","ko":"내년 매출 *예측*이 좋아 보인다."},
- {"id":"b","en":"The *projection* on the screen was blurry.","ko":"화면에 *투사*된 영상이 흐릿했다."}]},
+ {"id": "a", "m": "[명] (비용·규모의) 예상, 예측, 추정", "en": "Sales *projections* for next year look good.", "ko": "내년 매출 *예측*이 좋아 보인다."},
+ {"id": "b", "m": "[명] 투영, 투사", "en": "The *projection* on the screen was blurry.", "ko": "화면에 *투사*된 영상이 흐릿했다."}]},
 {"n":"1197","w":"literacy","confusable":true,"ex":[
- {"id":"a","en":"The library teaches *literacy* to adults who can't read.","ko":"그 도서관은 글을 못 읽는 어른들에게 *읽고 쓰는 능력*을 가르친다."}]},
+ {"id": "a", "m": "[명] 읽고 쓰는 능력 (↔illiteracy)", "en": "The library teaches *literacy* to adults who can't read.", "ko": "그 도서관은 글을 못 읽는 어른들에게 *읽고 쓰는 능력*을 가르친다."}]},
 {"n":"1198","w":"literature","confusable":true,"ex":[
- {"id":"a","en":"Once they could read, they began to enjoy *literature*.","ko":"글을 읽게 되자 그들은 *문학*을 즐기기 시작했다."},
- {"id":"b","en":"Scientists have published a lot of *literature* on sleep.","ko":"과학자들은 수면에 관한 *문헌*을 많이 발표했다."}]},
+ {"id": "a", "m": "[명] 문학", "en": "Once they could read, they began to enjoy *literature*.", "ko": "글을 읽게 되자 그들은 *문학*을 즐기기 시작했다."},
+ {"id": "b", "m": "[명] 문헌", "en": "Scientists have published a lot of *literature* on sleep.", "ko": "과학자들은 수면에 관한 *문헌*을 많이 발표했다."}]},
 {"n":"1199","w":"intelligent","confusable":true,"ex":[
- {"id":"a","en":"My grandpa is *intelligent* and fixes anything quickly.","ko":"할아버지는 *똑똑하셔서* 무엇이든 빨리 고치신다."},
- {"id":"b","en":"His *intelligent* speaker turns on the lights for him.","ko":"할아버지의 *지능적인* 스피커는 그를 위해 불을 켜 준다."}]},
+ {"id": "a", "m": "[형] 똑똑한, 총명한; 지능이 있는", "en": "My grandpa is *intelligent* and fixes anything quickly.", "ko": "할아버지는 *똑똑하셔서* 무엇이든 빨리 고치신다."},
+ {"id": "b", "m": "[형] (기계 등이) 지능적인", "en": "His *intelligent* speaker turns on the lights for him.", "ko": "할아버지의 *지능적인* 스피커는 그를 위해 불을 켜 준다."}]},
 {"n":"1200","w":"intellectual","confusable":true,"ex":[
- {"id":"a","en":"*Intellectuals* often visit him for *intellectual* talks about history.","ko":"*지식인*들이 역사에 관한 *지적인* 대화를 하러 종종 그를 찾아온다."}]}
+ {"id": "a", "m": "[형] 지적인, 지성의; 이지적인 / [명] 지식인", "en": "*Intellectuals* often visit him for *intellectual* talks about history.", "ko": "*지식인*들이 역사에 관한 *지적인* 대화를 하러 종종 그를 찾아온다."}]}
 ]}
