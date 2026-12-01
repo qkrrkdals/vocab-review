@@ -1,0 +1,106 @@
+{"day":36,"range":"1401–1440","words":[
+{"n":"1401","w":"elusive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 찾기 힘든", "en": "The *elusive* snow leopard is rarely seen in the wild.", "ko": "*찾기 힘든* 눈표범은 야생에서 좀처럼 보이지 않는다."},
+ {"id": "b", "m": "[형] 이해하기 힘든", "en": "The meaning of the poem remained *elusive* to me.", "ko": "그 시의 의미는 내게 *이해하기 힘든* 채로 남았다."}]},
+{"n":"1402","w":"reinforce","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 강화하다, 보강하다, 증강하다", "en": "Workers *reinforced* the old bridge with steel.", "ko": "인부들이 낡은 다리를 강철로 *보강했다*."}]},
+{"n":"1403","w":"eternal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 영원한; 끊임없는", "en": "They promised each other *eternal* love.", "ko": "그들은 서로에게 *영원한* 사랑을 약속했다."}]},
+{"n":"1404","w":"encompass","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 포함하다, 망라하다", "en": "The course *encompasses* both history and art.", "ko": "그 강좌는 역사와 미술을 모두 *망라한다*."},
+ {"id": "b", "m": "[동] 둘러싸다", "en": "A thick fog *encompassed* the small village.", "ko": "짙은 안개가 작은 마을을 *둘러쌌다*."}]},
+{"n":"1405","w":"prevail","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 만연하다, 팽배하다", "en": "A sense of fear *prevailed* in the town after the fire.", "ko": "화재 후 마을에는 두려움이 *팽배했다*."},
+ {"id": "b", "m": "[동] 이기다, 우세하다", "en": "In the end, justice *prevailed* over greed.", "ko": "결국 정의가 탐욕을 *이겼다*."}]},
+{"n":"1406","w":"exemplary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 모범적인, 본이 되는", "en": "He won an award for his *exemplary* behavior at school.", "ko": "그는 학교에서의 *모범적인* 행동으로 상을 받았다."}]},
+{"n":"1407","w":"parliament","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 의회, 국회", "en": "*Parliament* passed a new law to protect forests.", "ko": "*의회*는 숲을 보호하는 새 법을 통과시켰다."}]},
+{"n":"1408","w":"transfer","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 이동하다, 전근[전학]하다 / [명] 이동, 이적", "en": "He *transferred* to a new school, and the *transfer* was hard.", "ko": "그는 새 학교로 *전학했고*, 그 *이동*은 힘들었다."},
+ {"id": "b", "m": "[동] 환승하다 / [명] 환승", "en": "*Transfer* to line 2 at the next station; the *transfer* is free.", "ko": "다음 역에서 2호선으로 *환승하세요*. *환승*은 무료입니다."},
+ {"id": "c", "m": "[동] 전환[전송]하다", "en": "I *transferred* the photos from my phone to my laptop.", "ko": "나는 사진을 휴대폰에서 노트북으로 *전송했다*."}]},
+{"n":"1409","w":"restrain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 저지[제지]하다, 만류하다", "en": "Two men *restrained* the angry fan from running onto the field.", "ko": "두 남자가 화난 팬이 경기장으로 뛰어드는 것을 *제지했다*."},
+ {"id": "b", "m": "[동] (감정·행동 등을) 억누르다, 억제하다", "en": "She *restrained* her anger and spoke quietly.", "ko": "그녀는 화를 *억누르고* 조용히 말했다."}]},
+{"n":"1410","w":"exemplify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 전형적인 예시가 되다; 예를 들다", "en": "This old house *exemplifies* traditional Korean design.", "ko": "이 오래된 집은 한국 전통 설계의 *전형적인 예시가 된다*."}]},
+{"n":"1411","w":"generous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 관대한, 너그러운, 후한", "en": "My uncle is *generous* and always pays for dinner.", "ko": "삼촌은 *후해서* 늘 저녁값을 내신다."}]},
+{"n":"1412","w":"president","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 대통령", "en": "The *president* gave a speech to the nation.", "ko": "*대통령*이 국민에게 연설을 했다."},
+ {"id": "b", "m": "[명] 회장, 사장, 의장", "en": "She was elected *president* of the student council.", "ko": "그녀는 학생회 *회장*으로 선출되었다."}]},
+{"n":"1413","w":"intent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 강한 관심을 보이는, 몰두하는", "en": "He was so *intent* on his game that he forgot dinner.", "ko": "그는 게임에 너무 *몰두해서* 저녁 먹는 것도 잊었다."},
+ {"id": "b", "m": "[명] 의도", "en": "She had no *intent* to hurt anyone.", "ko": "그녀는 누구도 다치게 할 *의도*가 없었다."}]},
+{"n":"1414","w":"lament","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 애통해하다, 통탄하다, 한탄하다 / [명] 애도, 한탄", "en": "Fans *lamented* the singer's death with songs of *lament*.", "ko": "팬들은 *애도*의 노래로 그 가수의 죽음을 *애통해했다*."}]},
+{"n":"1415","w":"alien","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 낯선, 이질적인", "en": "City life felt *alien* to the boy from the farm.", "ko": "농장 출신 소년에게 도시 생활은 *낯설게* 느껴졌다."},
+ {"id": "b", "m": "[형] 외국의 / [명] 외국인", "en": "As an *alien*, he found the *alien* customs hard to follow.", "ko": "*외국인*인 그는 *외국의* 관습을 따르기가 어려웠다."},
+ {"id": "c", "m": "[형] 외계의 / [명] 외계인", "en": "The movie is about an *alien* from another planet.", "ko": "그 영화는 다른 행성에서 온 *외계인*에 관한 것이다."}]},
+{"n":"1416","w":"sacred","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 신성한, 성스러운, 종교적인; 매우 중요한, 신성시되는", "en": "Cows are *sacred* animals in Hinduism.", "ko": "힌두교에서 소는 *신성한* 동물이다."}]},
+{"n":"1417","w":"feat","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (눈부신) 위업, 공적", "en": "Climbing Everest without oxygen is an amazing *feat*.", "ko": "산소 없이 에베레스트에 오르는 것은 놀라운 *위업*이다."}]},
+{"n":"1418","w":"mount","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 증가하다", "en": "Debts *mounted* as the shop lost customers.", "ko": "가게가 손님을 잃으면서 빚이 *증가했다*."},
+ {"id": "b", "m": "[동] (계획적으로) 시작하다", "en": "Students *mounted* a campaign to save the old library.", "ko": "학생들은 오래된 도서관을 지키려는 운동을 *시작했다*."},
+ {"id": "c", "m": "[동] 올라가다, 올라타다", "en": "The knight *mounted* his horse and rode away.", "ko": "기사는 말에 *올라타* 떠났다."}]},
+{"n":"1419","w":"via","confusable":false,"ex":[
+ {"id": "a", "m": "[전] ~을 거쳐, ~을 경유하여; ~을 통하여, ~을 매개로", "en": "We flew to London *via* Dubai.", "ko": "우리는 두바이를 *경유하여* 런던으로 날아갔다."}]},
+{"n":"1420","w":"quote","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 인용하다 / [명] 인용문", "en": "He *quoted* Shakespeare, and the *quote* impressed everyone.", "ko": "그는 셰익스피어를 *인용했고*, 그 *인용문*은 모두를 감동시켰다."},
+ {"id": "b", "m": "[동] (실례 등을) 예로 들다", "en": "She *quoted* several cases to support her point.", "ko": "그녀는 자기주장을 뒷받침하려고 몇몇 사례를 *예로 들었다*."}]},
+{"n":"1421","w":"dismal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 음울한, 울적하게 하는", "en": "It was a cold, *dismal* day with gray skies.", "ko": "회색 하늘의 춥고 *음울한* 날이었다."},
+ {"id": "b", "m": "[형] 참담한, 형편없는", "en": "The team's *dismal* season ended with ten losses.", "ko": "그 팀의 *참담한* 시즌은 10연패로 끝났다."}]},
+{"n":"1422","w":"worship","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 숭배하다 / [명] 숭배", "en": "Ancient Egyptians *worshiped* the sun, and sun *worship* was common.", "ko": "고대 이집트인은 태양을 *숭배했고*, 태양 *숭배*는 흔했다."},
+ {"id": "b", "m": "[동] 예배하다 / [명] 예배", "en": "They *worship* at the small church every Sunday.", "ko": "그들은 일요일마다 작은 교회에서 *예배한다*."}]},
+{"n":"1423","w":"reputation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 평판, 명성", "en": "The restaurant has a good *reputation* for fresh food.", "ko": "그 식당은 신선한 음식으로 좋은 *평판*을 얻고 있다."}]},
+{"n":"1424","w":"eligible","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 적격의, 자격이 있는", "en": "You are *eligible* for the scholarship if your grades are high.", "ko": "성적이 높으면 장학금을 받을 *자격이 있다*."}]},
+{"n":"1425","w":"oblige","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 의무를 지우다, 강요하다", "en": "The law *obliges* drivers to wear seat belts.", "ko": "법은 운전자에게 안전벨트를 매도록 *의무를 지운다*."},
+ {"id": "b", "m": "[동] 요청을 들어주다", "en": "He asked for help, and she gladly *obliged*.", "ko": "그가 도움을 청하자 그녀는 기꺼이 *요청을 들어주었다*."}]},
+{"n":"1426","w":"possess","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 갖추다, 가지다; 소유하다", "en": "She *possesses* great skill as a pianist.", "ko": "그녀는 피아니스트로서 뛰어난 기량을 *갖추고* 있다."}]},
+{"n":"1427","w":"timber","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 목재, 재목", "en": "The old house was built of *timber*.", "ko": "그 오래된 집은 *목재*로 지어졌다."}]},
+{"n":"1428","w":"forge","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (관계 등을) 구축하다, 맺다", "en": "The two countries *forged* a strong friendship.", "ko": "두 나라는 굳건한 우호 관계를 *맺었다*."},
+ {"id": "b", "m": "[동] 위조하다", "en": "He was caught for *forging* his father's signature.", "ko": "그는 아버지의 서명을 *위조하다가* 붙잡혔다."}]},
+{"n":"1429","w":"steep","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 가파른, 비탈진", "en": "We climbed a *steep* hill to the castle.", "ko": "우리는 성까지 *가파른* 언덕을 올랐다."},
+ {"id": "b", "m": "[형] 급격한", "en": "There was a *steep* rise in food prices this year.", "ko": "올해 식료품 가격이 *급격한* 상승을 보였다."}]},
+{"n":"1430","w":"crack","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 깨지다, 깨다; 갈라지다, 금이 가다 / [명] (갈라진) 틈, 금", "en": "The cup *cracked*, and water leaked through the *crack*.", "ko": "컵에 *금이 가서* 그 *틈*으로 물이 샜다."},
+ {"id": "b", "m": "[동] 해결하다", "en": "The detective finally *cracked* the case.", "ko": "형사는 마침내 그 사건을 *해결했다*."},
+ {"id": "c", "m": "[명] 날카로운 소리", "en": "We heard the *crack* of a gun in the woods.", "ko": "우리는 숲에서 총의 *날카로운 소리*를 들었다."}]},
+{"n":"1431","w":"evaporate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 증발하다, 증발시키다", "en": "The sun *evaporated* the water in the puddle.", "ko": "햇볕이 웅덩이의 물을 *증발시켰다*."},
+ {"id": "b", "m": "[동] 사라지다", "en": "Her hope *evaporated* when she saw the result.", "ko": "결과를 보자 그녀의 희망은 *사라졌다*."}]},
+{"n":"1432","w":"undertake","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 떠맡다, 착수하다", "en": "The city *undertook* a huge project to clean the river.", "ko": "시는 강을 정화하는 거대한 사업에 *착수했다*."},
+ {"id": "b", "m": "[동] ((to)) 약속하다, 동의하다", "en": "He had *undertaken* to finish the work by Friday.", "ko": "그는 금요일까지 그 일을 끝내기로 *약속했었다*."}]},
+{"n":"1433","w":"rational","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 합리적인, 이성적인", "en": "Stay calm and make a *rational* decision.", "ko": "침착하게 *합리적인* 결정을 내려라."}]},
+{"n":"1434","w":"medieval","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 중세의, 중세풍의", "en": "We visited a *medieval* castle in France.", "ko": "우리는 프랑스의 *중세* 성을 방문했다."},
+ {"id": "b", "m": "[형] 구식의, 케케묵은", "en": "The school still uses *medieval* rules about hair.", "ko": "그 학교는 아직도 머리 모양에 관한 *케케묵은* 규칙을 쓴다."}]},
+{"n":"1435","w":"fragile","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 부서지기 쉬운", "en": "Be careful; these glass cups are *fragile*.", "ko": "조심해, 이 유리컵들은 *부서지기 쉬워*."},
+ {"id": "b", "m": "[형] 취약한, 허약한; 섬세한", "en": "After the war, peace in the region was *fragile*.", "ko": "전쟁 후 그 지역의 평화는 *취약했다*."}]},
+{"n":"1436","w":"provoke","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 화나게 하다", "en": "Don't *provoke* the dog by pulling its tail.", "ko": "꼬리를 잡아당겨서 개를 *화나게 하지* 마라."},
+ {"id": "b", "m": "[동] 유발하다, 도발하다", "en": "The new tax *provoked* strong protests.", "ko": "새 세금은 거센 항의를 *유발했다*."}]},
+{"n":"1437","w":"optimistic","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 낙관적인, 낙관하는", "en": "Before the exam, Mina was *optimistic* about passing.", "ko": "시험 전에 미나는 합격을 *낙관했다*."}]},
+{"n":"1438","w":"pessimistic","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 비관적인, 염세적인", "en": "But her friend was *pessimistic* and expected to fail.", "ko": "하지만 그녀의 친구는 *비관적이어서* 떨어질 거라 예상했다."}]},
+{"n":"1439","w":"hospitality","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 환대, 후한 대접, 접대", "en": "The villagers welcomed the travelers with warm *hospitality*.", "ko": "마을 사람들은 따뜻한 *환대*로 여행자들을 맞았다."}]},
+{"n":"1440","w":"hostility","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 적의, 적대감, 적개심", "en": "But the next village greeted them with open *hostility*.", "ko": "하지만 다음 마을은 노골적인 *적대감*으로 그들을 맞았다."}]}]}

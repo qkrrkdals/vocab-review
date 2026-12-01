@@ -1,0 +1,101 @@
+{"day":35,"range":"1361–1400","words":[
+{"n":"1361","w":"abuse","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 학대 / [동] 학대하다", "en": "The man who *abused* his dog was arrested for animal *abuse*.", "ko": "개를 *학대한* 남자가 동물 *학대*로 체포되었다."},
+ {"id": "b", "m": "[명] 오용, 남용 / [동] 오용하다, 남용하다", "en": "Some officials *abuse* their power, and that *abuse* hurts everyone.", "ko": "일부 공무원은 권력을 *남용하고*, 그 *남용*은 모두에게 해를 끼친다."}]},
+{"n":"1362","w":"defy","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 반항하다, 거역하다", "en": "The teenager *defied* his parents and stayed out late.", "ko": "그 십대는 부모에게 *반항하고* 늦게까지 밖에 있었다."},
+ {"id": "b", "m": "[동] (믿기·묘사하기 등이 거의) 불가능하다", "en": "The beauty of the sunset *defies* description.", "ko": "그 노을의 아름다움은 묘사하기가 *불가능하다*."}]},
+{"n":"1363","w":"trustworthy","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 신뢰할 만한, 믿을 만한", "en": "She is *trustworthy*, so I told her my secret.", "ko": "그녀는 *믿을 만해서* 나는 그녀에게 내 비밀을 말했다."}]},
+{"n":"1364","w":"laboratory","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 연구실, 실험실", "en": "The scientists tested the water in their *laboratory*.", "ko": "과학자들은 *실험실*에서 그 물을 검사했다."}]},
+{"n":"1365","w":"ban","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 금지하다 / [명] 금지", "en": "The city *banned* smoking in parks, and most people support the *ban*.", "ko": "시는 공원에서 흡연을 *금지했고*, 대부분의 사람들이 그 *금지*를 지지한다."}]},
+{"n":"1366","w":"compulsion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 충동, 강한 욕구", "en": "I felt a *compulsion* to check my phone every minute.", "ko": "나는 매분 휴대폰을 확인하고 싶은 *충동*을 느꼈다."},
+ {"id": "b", "m": "[명] 강제, 강요", "en": "He signed the paper under *compulsion*, not by choice.", "ko": "그는 스스로 선택한 게 아니라 *강요*에 못 이겨 서류에 서명했다."}]},
+{"n":"1367","w":"mediate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 중재하다, 조정하다", "en": "The teacher *mediated* between the two angry students.", "ko": "선생님이 화가 난 두 학생 사이를 *중재했다*."}]},
+{"n":"1368","w":"disrupt","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 지장을 주다, 방해하다", "en": "The heavy snow *disrupted* train services all day.", "ko": "폭설이 하루 종일 열차 운행에 *지장을 주었다*."}]},
+{"n":"1369","w":"cosmic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 우주의", "en": "Scientists study *cosmic* rays from distant stars.", "ko": "과학자들은 먼 별에서 오는 *우주의* 광선을 연구한다."},
+ {"id": "b", "m": "[형] 장대한, 어마어마한", "en": "Losing the final game felt like a *cosmic* disaster.", "ko": "결승전에서 진 것은 *어마어마한* 재앙처럼 느껴졌다."}]},
+{"n":"1370","w":"emit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (빛·열·가스 등을) 내다, 내뿜다", "en": "Cars *emit* harmful gases into the air.", "ko": "자동차는 공기 중으로 해로운 가스를 *내뿜는다*."}]},
+{"n":"1371","w":"exhibit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 전시하다 / [명] 전시품; 전시회", "en": "The museum *exhibited* old coins, and the *exhibit* drew crowds.", "ko": "박물관은 옛 동전을 *전시했고*, 그 *전시회*에는 사람들이 몰렸다."},
+ {"id": "b", "m": "[동] (감정·특질 등을) 드러내다", "en": "The patient *exhibited* signs of stress.", "ko": "그 환자는 스트레스 징후를 *드러냈다*."}]},
+{"n":"1372","w":"spouse","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 배우자", "en": "You may bring your *spouse* to the company party.", "ko": "회사 파티에 *배우자*를 데려와도 됩니다."}]},
+{"n":"1373","w":"cherish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 소중히 여기다; (마음속에) 간직하다", "en": "I still *cherish* the memories of my grandmother.", "ko": "나는 아직도 할머니에 대한 추억을 *간직하고* 있다."}]},
+{"n":"1374","w":"organ","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (신체의) 장기, 기관", "en": "The heart is the *organ* that pumps blood.", "ko": "심장은 피를 펌프질하는 *기관*이다."},
+ {"id": "b", "m": "[명] 오르간", "en": "She played the *organ* at the church on Sunday.", "ko": "그녀는 일요일에 교회에서 *오르간*을 연주했다."},
+ {"id": "c", "m": "[명] (공식적인) 기관", "en": "Parliament is the main *organ* of government in Britain.", "ko": "의회는 영국 정부의 주요 *기관*이다."}]},
+{"n":"1375","w":"bump","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 부딪치다 / [명] 쿵 하고 부딪힘, 쿵 소리", "en": "I *bumped* into the door with a loud *bump*.", "ko": "나는 *쿵 소리*를 내며 문에 *부딪쳤다*."},
+ {"id": "b", "m": "[동] 덜컹거리며 가다 / [명] (도로 등의) 턱, 융기, 돌기", "en": "The bus *bumped* along the road full of *bumps*.", "ko": "버스는 *턱*이 많은 길을 *덜컹거리며 갔다*."}]},
+{"n":"1376","w":"chaotic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 혼돈 상태인", "en": "The airport was *chaotic* after all flights were canceled.", "ko": "모든 항공편이 취소된 후 공항은 *혼돈 상태였다*."}]},
+{"n":"1377","w":"acute","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 격심한, 극심한, 심각한", "en": "The town faces an *acute* shortage of water.", "ko": "그 마을은 *극심한* 물 부족을 겪고 있다."},
+ {"id": "b", "m": "[형] (질병이) 급성의", "en": "He was rushed to the hospital with *acute* pain.", "ko": "그는 *급성* 통증으로 병원에 급히 실려 갔다."}]},
+{"n":"1378","w":"poison","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 독, 독약 / [동] 독을 넣다, 독살하다", "en": "The queen *poisoned* the apple with a deadly *poison*.", "ko": "여왕은 치명적인 *독약*으로 사과에 *독을 넣었다*."},
+ {"id": "b", "m": "[명] 독(이 되는 감정·사상), 해악", "en": "Jealousy is a *poison* that ruins friendships.", "ko": "질투는 우정을 망치는 *독*이다."}]},
+{"n":"1379","w":"headquarters","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 본사, 본부", "en": "The company's *headquarters* is in Seoul.", "ko": "그 회사의 *본사*는 서울에 있다."}]},
+{"n":"1380","w":"contemplate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 심사숙고하다; 생각하다, 고려하다", "en": "She is *contemplating* moving to another city.", "ko": "그녀는 다른 도시로 이사하는 것을 *고려하고* 있다."}]},
+{"n":"1381","w":"assault","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 폭행(죄) / [동] 폭행하다", "en": "He *assaulted* a stranger and was charged with *assault*.", "ko": "그는 낯선 사람을 *폭행해서* *폭행죄*로 기소되었다."},
+ {"id": "b", "m": "[명] (군사) 공격", "en": "The army began its *assault* on the city at dawn.", "ko": "군대는 새벽에 그 도시에 대한 *공격*을 시작했다."}]},
+{"n":"1382","w":"magnificent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 무척 아름다운, 감명 깊은, 훌륭한", "en": "We saw a *magnificent* view of the mountains.", "ko": "우리는 산의 *무척 아름다운* 경치를 보았다."}]},
+{"n":"1383","w":"diploma","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수료증; 졸업장, 학위증서", "en": "She received her high school *diploma* last week.", "ko": "그녀는 지난주에 고등학교 *졸업장*을 받았다."}]},
+{"n":"1384","w":"contend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 주장하다", "en": "Some scientists *contend* that sleep improves memory.", "ko": "일부 과학자들은 잠이 기억력을 높인다고 *주장한다*."},
+ {"id": "b", "m": "[동] 다투다, 겨루다", "en": "Five teams will *contend* for the trophy.", "ko": "다섯 팀이 우승컵을 놓고 *겨룰* 것이다."}]},
+{"n":"1385","w":"gender","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 성, 성별", "en": "Everyone gets equal pay regardless of *gender*.", "ko": "*성별*에 관계없이 모두가 같은 임금을 받는다."}]},
+{"n":"1386","w":"degrade","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (질적으로) 저하하다", "en": "Plastic waste *degrades* the quality of soil.", "ko": "플라스틱 쓰레기는 토양의 질을 *저하한다*."},
+ {"id": "b", "m": "[동] 비하하다", "en": "Don't *degrade* people because of their jobs.", "ko": "직업 때문에 사람들을 *비하하지* 마라."},
+ {"id": "c", "m": "[동] (화학적으로) 분해되다[하다]", "en": "Paper *degrades* much faster than plastic.", "ko": "종이는 플라스틱보다 훨씬 빨리 *분해된다*."}]},
+{"n":"1387","w":"conservatory","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 예술학교, 음악학교", "en": "She studied the violin at a famous *conservatory*.", "ko": "그녀는 유명한 *음악학교*에서 바이올린을 공부했다."},
+ {"id": "b", "m": "[명] 온실", "en": "We grow tomatoes in a glass *conservatory*.", "ko": "우리는 유리 *온실*에서 토마토를 기른다."}]},
+{"n":"1388","w":"administer","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 관리하다, 운영하다; 집행하다", "en": "A small team *administers* the school's money.", "ko": "작은 팀이 학교의 돈을 *관리한다*."}]},
+{"n":"1389","w":"persist","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 집요하게[고집스럽게] 계속하다", "en": "He *persisted* in asking until she said yes.", "ko": "그는 그녀가 승낙할 때까지 *집요하게 계속* 졸랐다."},
+ {"id": "b", "m": "[동] 지속하다", "en": "If the fever *persists*, see a doctor.", "ko": "열이 *지속되면* 의사에게 가 보세요."}]},
+{"n":"1390","w":"embrace","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 껴안다, 포옹하다 / [명] 포옹", "en": "She *embraced* her son with a warm *embrace*.", "ko": "그녀는 따뜻한 *포옹*으로 아들을 *껴안았다*."},
+ {"id": "b", "m": "[동] 수용하다, 받아들이다", "en": "Young people quickly *embrace* new technology.", "ko": "젊은이들은 새로운 기술을 빨리 *받아들인다*."}]},
+{"n":"1391","w":"conquer","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 정복하다, 극복하다; (적을) 이기다, 물리치다", "en": "He finally *conquered* his fear of flying.", "ko": "그는 마침내 비행 공포증을 *극복했다*."}]},
+{"n":"1392","w":"handle","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 다루다, 처리하다", "en": "She *handles* customer complaints very calmly.", "ko": "그녀는 고객 불만을 매우 침착하게 *처리한다*."},
+ {"id": "b", "m": "[명] 손잡이", "en": "The *handle* of my bag broke.", "ko": "내 가방의 *손잡이*가 부러졌다."}]},
+{"n":"1393","w":"district","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 지역, 구역", "en": "This *district* has many good restaurants.", "ko": "이 *지역*에는 좋은 식당이 많다."}]},
+{"n":"1394","w":"commemorate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 기리다, 기념하다", "en": "The statue *commemorates* soldiers who died in the war.", "ko": "그 동상은 전쟁에서 죽은 군인들을 *기린다*."}]},
+{"n":"1395","w":"moderate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 보통의, 중간의; 적당한", "en": "*Moderate* exercise is good for your heart.", "ko": "*적당한* 운동은 심장에 좋다."},
+ {"id": "b", "m": "[형] 중도의, 온건한", "en": "He holds *moderate* political views, not extreme ones.", "ko": "그는 극단적이지 않은 *온건한* 정치적 견해를 갖고 있다."},
+ {"id": "c", "m": "[동] 완화하다, 누그러뜨리다", "en": "She *moderated* her tone to calm the angry crowd.", "ko": "그녀는 화난 군중을 진정시키려 어조를 *누그러뜨렸다*."}]},
+{"n":"1396","w":"clutch","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 움켜잡다, 꽉 쥐다", "en": "The child *clutched* her mother's hand in the crowd.", "ko": "아이는 사람들 속에서 엄마 손을 *꽉 쥐었다*."}]},
+{"n":"1397","w":"alternative","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 대체 가능한, 대안의 / [명] 대안", "en": "Our town needed an *alternative* to coal and chose *alternative* energy.", "ko": "우리 마을은 석탄의 *대안*이 필요했고 *대체 가능한* 에너지를 택했다."}]},
+{"n":"1398","w":"alternate","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 번갈아 나오다[나오게 만들다] / [형] 번갈아 나오는", "en": "Now sun and wind power *alternate*, running on *alternate* days.", "ko": "이제 태양광과 풍력이 *번갈아 나오며*, *번갈아 나오는* 날에 가동된다."}]},
+{"n":"1399","w":"practical","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 실용적인, 유용한; 실제의, 현실적인", "en": "Her idea sounds nice, but it isn't *practical*.", "ko": "그녀의 생각은 좋아 보이지만 *현실적이지* 않다."}]},
+{"n":"1400","w":"practicable","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 실행 가능한, 실현 가능한", "en": "So we chose a smaller, more *practicable* plan.", "ko": "그래서 우리는 더 작고 더 *실행 가능한* 계획을 택했다."}]}]}
