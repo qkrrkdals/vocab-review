@@ -1,0 +1,101 @@
+{"day":41,"range":"1601–1640","words":[
+{"n":"1601","w":"patent","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 특허(권) / [동] 특허를 받다", "en": "Edison *patented* his light bulb and held the *patent* for years.", "ko": "에디슨은 전구로 *특허를 받았고* 수년간 그 *특허권*을 가졌다."}]},
+{"n":"1602","w":"magnify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 확대하다", "en": "A microscope *magnifies* tiny cells.", "ko": "현미경은 아주 작은 세포를 *확대한다*."},
+ {"id": "b", "m": "[동] 과장하다", "en": "The news *magnified* the danger to get more viewers.", "ko": "그 뉴스는 시청자를 더 모으려고 위험을 *과장했다*."}]},
+{"n":"1603","w":"nasty","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (행동이) 못된, 고약한", "en": "It was *nasty* of him to laugh at her mistake.", "ko": "그녀의 실수를 비웃다니 그는 *못됐다*."},
+ {"id": "b", "m": "[형] 불쾌한, 형편없는; (상황이) 끔찍한, 심각한", "en": "She had a *nasty* fall and broke her arm.", "ko": "그녀는 *심각하게* 넘어져 팔이 부러졌다."}]},
+{"n":"1604","w":"insert","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 삽입하다, 넣다; (문서 등에) 끼워 넣다", "en": "*Insert* a coin into the machine to buy a drink.", "ko": "음료를 사려면 기계에 동전을 *넣어라*."},
+ {"id": "b", "m": "[명] 삽입 광고", "en": "The newspaper came with a colorful *insert* for a sale.", "ko": "신문에 세일을 알리는 화려한 *삽입 광고*가 끼어 왔다."}]},
+{"n":"1605","w":"stir","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 젓다, 섞다 / [명] (휘)젓기", "en": "*Stir* the soup well and give it one more *stir*.", "ko": "수프를 잘 *젓고* 한 번 더 *젓기*를 해라."},
+ {"id": "b", "m": "[동] (약간) 움직이다", "en": "The baby *stirred* in her sleep.", "ko": "아기가 자면서 *약간 움직였다*."},
+ {"id": "c", "m": "[동] (감정을) 불러일으키다 / [명] 동요, 흥분", "en": "His speech *stirred* anger and caused a *stir* online.", "ko": "그의 연설은 분노를 *불러일으켰고* 온라인에서 *동요*를 일으켰다."}]},
+{"n":"1606","w":"fixation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (~에 대한) 집착", "en": "He has a strange *fixation* on clean shoes.", "ko": "그는 깨끗한 신발에 이상한 *집착*을 가지고 있다."}]},
+{"n":"1607","w":"troop","confusable":false,"ex":[
+ {"id": "a", "m": "[명] ((~s)) 군대, 병력", "en": "The government sent *troops* to the border.", "ko": "정부는 국경에 *병력*을 보냈다."},
+ {"id": "b", "m": "[명] 무리, 떼 / [동] 무리를 지어 걸어가다", "en": "A *troop* of children *trooped* into the museum.", "ko": "아이들 한 *무리*가 박물관으로 *무리를 지어 걸어갔다*."}]},
+{"n":"1608","w":"province","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 주(州), 도(道); 지방", "en": "Jeju is the southernmost *province* in Korea.", "ko": "제주는 한국에서 가장 남쪽에 있는 *도*다."}]},
+{"n":"1609","w":"inexcusable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 변명의 여지가 없는, 용납할 수 없는", "en": "Hitting a smaller child is *inexcusable*.", "ko": "더 작은 아이를 때리는 것은 *용납할 수 없다*."}]},
+{"n":"1610","w":"gaze","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 응시하다, 바라보다 / [명] 응시", "en": "She *gazed* at the stars, her *gaze* full of wonder.", "ko": "그녀는 놀라움이 가득한 *응시*로 별을 *바라보았다*."}]},
+{"n":"1611","w":"harsh","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 가혹한, 혹독한", "en": "Few plants survive the *harsh* winters of Siberia.", "ko": "시베리아의 *혹독한* 겨울을 견디는 식물은 거의 없다."}]},
+{"n":"1612","w":"orbit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 궤도를 돌다 / [명] 궤도", "en": "The Earth *orbits* the sun, and one *orbit* takes a year.", "ko": "지구는 태양 주위의 *궤도를 돌며*, 한 번 *궤도*를 도는 데 1년이 걸린다."},
+ {"id": "b", "m": "[명] 영향권, 세력권", "en": "Small nations fell into the *orbit* of the empire.", "ko": "작은 나라들이 그 제국의 *영향권*에 들어갔다."}]},
+{"n":"1613","w":"dispel","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (생각·소문 등을) 떨쳐버리다, 없애다", "en": "The actor's photo *dispelled* rumors about his illness.", "ko": "그 배우의 사진이 그의 병에 관한 소문을 *없앴다*."}]},
+{"n":"1614","w":"reform","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 개혁하다, 개선하다 / [명] 개혁, 개선", "en": "The new leader *reformed* the tax system; the *reform* was popular.", "ko": "새 지도자는 세금 제도를 *개혁했고*, 그 *개혁*은 인기가 있었다."},
+ {"id": "b", "m": "[동] 교화시키다, 교화되다", "en": "The program helps *reform* young prisoners.", "ko": "그 프로그램은 젊은 죄수들을 *교화시키는* 데 도움이 된다."}]},
+{"n":"1615","w":"warrior","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (특히 과거의) 전사(戰士), 병사", "en": "The Vikings were known as fierce *warriors*.", "ko": "바이킹은 사나운 *전사*로 알려졌다."}]},
+{"n":"1616","w":"disobedient","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 반항하는, 거역하는", "en": "The *disobedient* dog ran away when I called it.", "ko": "*반항하는* 그 개는 내가 부르자 달아났다."}]},
+{"n":"1617","w":"resign","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 사임하다, 사퇴하다, 그만두다", "en": "The minister *resigned* after the scandal.", "ko": "장관은 스캔들 후 *사임했다*."}]},
+{"n":"1618","w":"urge","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (강력히) 권고하다, 촉구하다; 재촉하다", "en": "Doctors *urge* people to get more sleep.", "ko": "의사들은 사람들에게 잠을 더 자라고 *권고한다*."},
+ {"id": "b", "m": "[명] (강한) 욕구, 충동", "en": "I had a sudden *urge* to eat chocolate.", "ko": "나는 갑자기 초콜릿을 먹고 싶은 *충동*이 들었다."}]},
+{"n":"1619","w":"noble","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 고결한, 고상한", "en": "Helping the poor is a *noble* goal.", "ko": "가난한 사람을 돕는 것은 *고결한* 목표다."},
+ {"id": "b", "m": "[형] 귀족의, 신분이 높은 / [명] 귀족 출신의 사람", "en": "The *nobles* lived in castles with their *noble* families.", "ko": "*귀족 출신의 사람*들은 *귀족의* 가문과 함께 성에서 살았다."}]},
+{"n":"1620","w":"indubitable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 의심할 여지 없는, 명백한", "en": "Her talent for music is *indubitable*.", "ko": "그녀의 음악적 재능은 *의심할 여지 없다*."}]},
+{"n":"1621","w":"shield","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 보호하다, 가리다 / [명] 방패; 보호장치", "en": "The knight *shielded* himself with his *shield*.", "ko": "기사는 *방패*로 자기 몸을 *보호했다*."}]},
+{"n":"1622","w":"celebrity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 명사(名士), (유명) 연예인", "en": "Fans waited for hours to see the *celebrity*.", "ko": "팬들은 그 *연예인*을 보려고 몇 시간을 기다렸다."},
+ {"id": "b", "m": "[명] 명성", "en": "Her *celebrity* grew after the movie.", "ko": "그 영화 이후 그녀의 *명성*은 커졌다."}]},
+{"n":"1623","w":"municipal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 자치 도시의, 시의", "en": "The *municipal* library is free for all citizens.", "ko": "*시의* 도서관은 모든 시민에게 무료다."}]},
+{"n":"1624","w":"delegate","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 대표자", "en": "Each country sent two *delegates* to the meeting.", "ko": "각 나라는 회의에 *대표자* 두 명을 보냈다."},
+ {"id": "b", "m": "[동] 위임하다", "en": "A good leader *delegates* tasks to team members.", "ko": "좋은 리더는 팀원들에게 일을 *위임한다*."}]},
+{"n":"1625","w":"hence","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 이런 이유로, 따라서", "en": "The road was icy; *hence* the accident.", "ko": "길이 얼어 있었다. *따라서* 사고가 났다."}]},
+{"n":"1626","w":"await","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 기다리다", "en": "We anxiously *awaited* the test results.", "ko": "우리는 초조하게 시험 결과를 *기다렸다*."},
+ {"id": "b", "m": "[동] (어떤 일이) 준비되어 있다, 기다리다", "en": "A warm welcome *awaits* you at the hotel.", "ko": "호텔에서 따뜻한 환영이 당신을 *기다리고* 있다."}]},
+{"n":"1627","w":"glorify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 미화하다", "en": "Some movies *glorify* violence.", "ko": "어떤 영화들은 폭력을 *미화한다*."},
+ {"id": "b", "m": "[동] 찬미하다", "en": "The song *glorifies* God.", "ko": "그 노래는 신을 *찬미한다*."}]},
+{"n":"1628","w":"scrub","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 문질러 씻다", "en": "She *scrubbed* the dirty floor with a brush.", "ko": "그녀는 솔로 더러운 바닥을 *문질러 씻었다*."},
+ {"id": "b", "m": "[동] 취소하다", "en": "The rocket launch was *scrubbed* because of bad weather.", "ko": "악천후로 로켓 발사가 *취소되었다*."}]},
+{"n":"1629","w":"spill","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 엎지르다, 흘리다 / [명] 흘린 액체", "en": "I *spilt* milk on the table and wiped up the *spill*.", "ko": "나는 식탁에 우유를 *엎질렀고* *흘린 액체*를 닦았다."},
+ {"id": "b", "m": "[명] 유출", "en": "The oil *spill* killed thousands of seabirds.", "ko": "그 기름 *유출*로 수천 마리의 바닷새가 죽었다."}]},
+{"n":"1630","w":"rot","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 썩다, 썩히다 / [명] 부식, 부패", "en": "The apples *rotted*, and the *rot* spread to the whole box.", "ko": "사과가 *썩었고*, 그 *부패*가 상자 전체로 퍼졌다."}]},
+{"n":"1631","w":"foretell","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 예언하다, 예지하다", "en": "The old woman *foretold* that the king would die.", "ko": "그 노파는 왕이 죽을 것이라고 *예언했다*."}]},
+{"n":"1632","w":"hire","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 고용하다, 채용하다", "en": "The cafe *hired* two new workers this week.", "ko": "그 카페는 이번 주에 새 직원 두 명을 *고용했다*."},
+ {"id": "b", "m": "[동] (단기간) 빌리다 / [명] (단기간) 빌림, 대여", "en": "We *hired* a boat for an hour; the *hire* cost $20.", "ko": "우리는 한 시간 동안 보트를 *빌렸고*, 그 *대여*료는 20달러였다."}]},
+{"n":"1633","w":"stain","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 얼룩, 자국 / [동] 얼룩지게 하다, 더럽히다, 더러워지다", "en": "Coffee *stained* my shirt, and the *stain* won't come out.", "ko": "커피가 내 셔츠를 *얼룩지게 했고*, 그 *얼룩*은 빠지지 않는다."},
+ {"id": "b", "m": "[명] 착색제", "en": "He painted the wooden table with a dark *stain*.", "ko": "그는 나무 탁자에 짙은 *착색제*를 칠했다."}]},
+{"n":"1634","w":"facade","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 표면, 허울", "en": "Behind her cheerful *facade*, she was very lonely.", "ko": "쾌활한 *허울* 뒤에서 그녀는 무척 외로웠다."},
+ {"id": "b", "m": "[명] (건물의) 정면, 앞면", "en": "The church's *facade* is decorated with statues.", "ko": "그 교회의 *정면*은 조각상들로 장식되어 있다."}]},
+{"n":"1635","w":"install","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 설치하다, 장착하다", "en": "We *installed* solar panels on the roof.", "ko": "우리는 지붕에 태양 전지판을 *설치했다*."},
+ {"id": "b", "m": "[동] 임명하다", "en": "He was *installed* as the new principal.", "ko": "그는 새 교장으로 *임명되었다*."}]},
+{"n":"1636","w":"dwindling","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (점차) 줄어드는, 작아지는", "en": "The village has a *dwindling* number of young people.", "ko": "그 마을은 젊은이의 수가 *점차 줄어드는* 중이다."}]},
+{"n":"1637","w":"simultaneous","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 동시의, 동시에 일어나는", "en": "The two runners crossed the line in a *simultaneous* finish.", "ko": "두 주자는 *동시에* 결승선을 통과했다."}]},
+{"n":"1638","w":"spontaneous","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 자발적인; 즉흥적인", "en": "The crowd broke into *spontaneous* cheers.", "ko": "관중은 *자발적인* 환호를 터뜨렸다."}]},
+{"n":"1639","w":"invaluable","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 매우 유용한, 매우 귀중한", "en": "Grandpa's old letters are *invaluable* to our family.", "ko": "할아버지의 옛 편지들은 우리 가족에게 *매우 귀중하다*."}]},
+{"n":"1640","w":"valueless","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 무가치한, 하찮은, 시시한", "en": "To a stranger, though, they would be *valueless*.", "ko": "하지만 낯선 사람에게는 그것들이 *무가치할* 것이다."}]}]}
