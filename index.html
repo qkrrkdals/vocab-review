@@ -72,7 +72,7 @@ button{touch-action:manipulation;cursor:pointer}
 .note{color:var(--muted);font-size:13px;line-height:1.6;margin:14px 2px 0}
 
 /* ---------- 학습 ---------- */
-#study{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr auto;background:var(--surface)}
+#study{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr;background:var(--surface)}
 .topbar{padding:calc(var(--sat) + 8px) calc(var(--sar) + 12px) 8px calc(var(--sal) + 12px);background:var(--bg);border-bottom:1px solid var(--line)}
 .row{display:flex;align-items:center;gap:8px;max-width:900px;margin:0 auto}
 .row + .row{margin-top:8px}
@@ -81,43 +81,41 @@ button{touch-action:manipulation;cursor:pointer}
 #deckSel{flex:1;min-width:0;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 12px;font-weight:600;
   -webkit-appearance:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
   background-position:calc(100% - 18px) 19px,calc(100% - 13px) 19px;background-size:5px 5px;background-repeat:no-repeat;padding-right:30px}
-#pos{flex:none;min-width:64px;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px}
+#pos{flex:none;min-width:64px;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px}
 .chip{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:15px;font-weight:600}
 .chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
 
-#track{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
-#track::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;width:100%;scroll-snap-align:center;scroll-snap-stop:always;overflow-y:auto;
-  padding:18px calc(var(--sar) + 16px) 18px calc(var(--sal) + 16px);display:flex}
-.card{margin:auto;width:100%;max-width:680px;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);
-  padding:24px 22px 26px;position:relative}
-.card.unk{border-color:var(--orange);box-shadow:0 0 0 2px color-mix(in srgb,var(--orange) 25%,transparent),var(--shadow)}
-.meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;min-height:24px}
-.tag{padding:2px 8px;border-radius:999px;background:var(--green-soft);color:var(--green-text);font-weight:600}
-.badge{margin-left:auto;padding:3px 10px;border-radius:999px;background:var(--orange);color:#fff;font-weight:700}
-.badge.out{background:var(--surface);color:var(--muted);border:1px solid var(--line)}
-.hw-title{font-family:var(--serif);font-size:clamp(34px,8vw,48px);font-weight:700;letter-spacing:-.01em;margin:10px 0 14px;color:var(--text);line-height:1.1;word-break:break-word}
+#list{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;
+  padding:14px calc(var(--sar) + 12px) calc(var(--sab) + 40vh) calc(var(--sal) + 12px)}
+.card{margin:0 auto 14px;width:100%;max-width:720px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
+  padding:16px 18px 18px;position:relative;scroll-margin-top:14px}
+.card.unk{border-color:var(--orange);box-shadow:0 0 0 2px color-mix(in srgb,var(--orange) 22%,transparent),var(--shadow)}
+.card.out{opacity:.55}
+.head{display:flex;align-items:flex-start;gap:10px}
+.head .ttl{flex:1;min-width:0}
+.meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;min-height:20px}
+.tag{padding:1px 8px;border-radius:999px;background:var(--green-soft);color:var(--green-text);font-weight:600;font-size:12px}
+.hw-title{font-family:var(--serif);font-size:clamp(26px,6.4vw,34px);font-weight:700;letter-spacing:-.01em;margin:2px 0 10px;color:var(--text);line-height:1.15;word-break:break-word}
+.mark{flex:none;min-width:88px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--orange);background:var(--card);
+  color:var(--orange);font-weight:700;font-size:15px;white-space:nowrap}
+.mark.on{background:var(--orange);color:#fff}
+.mark.known{border-color:var(--green);color:var(--green-text)}
+.mark.known.on{background:var(--green);color:#fff}
 .field{display:block;width:100%;text-align:left;border:0;background:none;padding:0;border-radius:12px}
-.field.m{margin-bottom:18px}
-.mean{display:inline-block;padding:8px 12px;border-radius:12px;background:var(--green-soft);color:var(--green-text);font-weight:600;font-size:16px;line-height:1.5}
-.en{font-family:var(--serif);font-size:clamp(21px,4.6vw,27px);line-height:1.55;margin:0 0 14px}
+.field.m{margin-bottom:12px}
+.mean{display:inline-block;padding:6px 11px;border-radius:10px;background:var(--green-soft);color:var(--green-text);font-weight:600;font-size:15px;line-height:1.5}
+.en{font-family:var(--serif);font-size:clamp(19px,4.6vw,23px);line-height:1.5;margin:0 0 8px}
 .en .hw{color:var(--green-text);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.ko{font-size:17px;line-height:1.7;color:var(--muted)}
+.ko{font-size:16px;line-height:1.65;color:var(--muted)}
 .field.veil{min-height:44px;cursor:pointer}
 .field.veil .mean,.field.veil .ko{display:none}
-.field.veil::after{content:attr(data-veil);display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;
+.field.veil::after{content:attr(data-veil);display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;
   border:1.5px dashed var(--line);color:var(--muted);font-size:14px;background:repeating-linear-gradient(-45deg,transparent 0 8px,color-mix(in srgb,var(--line) 40%,transparent) 8px 9px)}
-.empty{margin:auto;text-align:center;color:var(--muted);padding:30px;line-height:1.7}
+.word-sep{max-width:720px;margin:22px auto 8px;padding:0 6px;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.empty{max-width:720px;margin:40px auto;text-align:center;color:var(--muted);padding:30px;line-height:1.7}
 .empty b{display:block;color:var(--text);font-size:18px;margin-bottom:6px}
-
-.bottombar{padding:10px calc(var(--sar) + 12px) calc(var(--sab) + 10px) calc(var(--sal) + 12px);background:var(--bg);border-top:1px solid var(--line)}
-.bottombar .row{gap:10px}
-.nav{width:64px;min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-size:22px;flex:none}
-.nav:disabled{opacity:.35}
-#markBtn{flex:1;min-height:52px;border-radius:14px;border:1.5px solid var(--orange);background:var(--card);color:var(--orange);font-weight:700;font-size:16px}
-#markBtn.on{background:var(--orange);color:#fff}
-#markBtn.known{border-color:var(--green);color:var(--green-text)}
-#markBtn.known.on{background:var(--green);color:#fff}
+.list-end{max-width:720px;margin:24px auto 0;text-align:center;color:var(--muted);font-size:14px}
+#pos .u{color:var(--orange);font-weight:700;margin-left:6px}
 
 /* ---------- 설정 ---------- */
 dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--bg);color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.3)}
@@ -136,8 +134,8 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 .close-x{position:absolute;top:10px;right:10px}
 
 @media (min-width:768px){
-  .card{padding:34px 40px 36px}
-  .ko{font-size:18px}
+  .card{padding:22px 28px 24px}
+  .ko{font-size:17px}
 }
 @media (min-width:900px) and (orientation:landscape){
   .topbar .row.toggles{max-width:900px}
@@ -178,14 +176,7 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
       <button class="chip" id="tglKo" type="button" aria-pressed="false">해석 가리기</button>
     </div>
   </header>
-  <div id="track" tabindex="-1"></div>
-  <footer class="bottombar">
-    <div class="row">
-      <button class="nav" id="prevBtn" type="button" aria-label="이전 카드">‹</button>
-      <button id="markBtn" type="button">몰랐음</button>
-      <button class="nav" id="nextBtn" type="button" aria-label="다음 카드">›</button>
-    </div>
-  </footer>
+  <div id="list" tabindex="-1"></div>
 </section>
 
 <dialog id="settings">
@@ -311,10 +302,11 @@ function openDeck(id){
   revealed.clear();
   view = {screen:'study', deck:id}; LS.set('view', view);
   $('home').classList.add('hidden'); $('study').classList.remove('hidden');
-  fillSelect(); renderTrack(); applyToggles();
+  fillSelect(); renderList(); applyToggles();
   lockScroll = true;
-  jump(cur, false); updateUI();
-  requestAnimationFrame(() => { jump(cur, false); requestAnimationFrame(() => { lockScroll = false; }); });
+  jumpTo(cur, false); updateUI();
+  $('list').focus({preventScroll:true});
+  requestAnimationFrame(() => { jumpTo(cur, false); requestAnimationFrame(() => { lockScroll = false; }); });
 }
 let lockScroll = false;
 
@@ -324,35 +316,48 @@ function goHome(){
   renderHome(); window.scrollTo(0,0);
 }
 
+function markLabel(unk){
+  if (deck === 'unknown') return unk ? '이제 앎 · 빼기' : '되돌리기';
+  return unk ? '✓ 몰랐음' : '몰랐음';
+}
 function cardHTML(c, i){
   const unk = isUnk(c.k);
   const out = deck === 'unknown' && !unk;
-  return `<div class="slide" data-i="${i}"><article class="card${unk ? ' unk' : ''}" data-k="${esc(c.k)}">
-    <div class="meta"><span>${esc(c.n)}</span>${deck === 'unknown' ? `<span>DAY ${String(c.day).padStart(2,'0')}</span>` : ''}${c.c ? '<span class="tag">혼동어휘</span>' : ''}
-      ${unk ? '<span class="badge">몰랐음</span>' : out ? '<span class="badge out">목록에서 뺌</span>' : ''}</div>
-    <div class="hw-title" lang="en">${esc(c.w)}</div>
+  const on = deck === 'unknown' ? !unk : unk;
+  return `<article class="card${unk ? ' unk' : ''}${out ? ' out' : ''}" data-i="${i}" data-k="${esc(c.k)}">
+    <div class="head">
+      <div class="ttl">
+        <div class="meta"><span>${esc(c.n)}</span>${deck === 'unknown' ? `<span>DAY ${String(c.day).padStart(2,'0')}</span>` : ''}${c.c ? '<span class="tag">혼동어휘</span>' : ''}</div>
+        <div class="hw-title" lang="en">${esc(c.w)}</div>
+      </div>
+      <button type="button" class="mark${deck === 'unknown' ? ' known' : ''}${on ? ' on' : ''}" aria-pressed="${unk}">${markLabel(unk)}</button>
+    </div>
     <button type="button" class="field m" data-f="m" data-veil="뜻 — 탭해서 보기"><span class="mean">${esc(c.m)}</span></button>
     <p class="en" lang="en">${emph(c.en)}</p>
     <button type="button" class="field ko-f" data-f="ko" data-veil="해석 — 탭해서 보기"><span class="ko">${esc(c.ko)}</span></button>
-  </article></div>`;
+  </article>`;
 }
 
-function renderTrack(){
-  const t = $('track');
+let cardEls = [];
+function renderList(){
+  const l = $('list');
   if (!cards.length){
-    t.innerHTML = `<div class="slide"><div class="empty"><b>${deck === 'unknown' ? '몰랐던 예문이 없습니다' : '예문이 없습니다'}</b>${deck === 'unknown' ? 'DAY를 공부하면서 모르는 뜻에 "몰랐음"을 누르면 여기에 모입니다.' : ''}</div></div>`;
-    return;
+    l.innerHTML = `<div class="empty"><b>${deck === 'unknown' ? '몰랐던 예문이 없습니다' : '예문이 없습니다'}</b>${deck === 'unknown' ? 'DAY를 공부하면서 모르는 뜻에 "몰랐음"을 누르면 여기에 모입니다.' : ''}</div>`;
+    cardEls = []; return;
   }
-  t.innerHTML = cards.map(cardHTML).join('');
+  l.innerHTML = cards.map(cardHTML).join('') + `<div class="list-end">— ${esc(deckName(deck))} 끝 —</div>`;
+  cardEls = Array.from(l.querySelectorAll('.card'));
 }
 
-function refreshCard(i){
-  const slide = $('track').querySelector(`.slide[data-i="${i}"]`);
-  if (!slide) return;
-  const tmp = document.createElement('div');
-  tmp.innerHTML = cardHTML(cards[i], i);
-  slide.replaceWith(tmp.firstElementChild);
-  applyVeils();
+function updateCard(i){
+  const el = cardEls[i]; if (!el) return;
+  const unk = isUnk(cards[i].k);
+  el.classList.toggle('unk', unk);
+  el.classList.toggle('out', deck === 'unknown' && !unk);
+  const b = el.querySelector('.mark');
+  b.classList.toggle('on', deck === 'unknown' ? !unk : unk);
+  b.setAttribute('aria-pressed', unk);
+  b.textContent = markLabel(unk);
 }
 
 function applyToggles(){
@@ -361,69 +366,62 @@ function applyToggles(){
   applyVeils();
 }
 function applyVeils(){
-  $('track').querySelectorAll('.card').forEach(card => {
+  cardEls.forEach(card => {
     const k = card.dataset.k;
     card.querySelector('[data-f="m"]').classList.toggle('veil', hideM && !revealed.has(k + '|m'));
     card.querySelector('[data-f="ko"]').classList.toggle('veil', hideKo && !revealed.has(k + '|ko'));
   });
 }
 
-function slideW(){ return $('track').clientWidth || 1; }
-function jump(i, smooth){
-  const t = $('track');
-  t.scrollTo({left: i * slideW(), behavior: smooth ? 'smooth' : 'auto'});
+const PADTOP = 14;
+function cardTop(i){ return cardEls[i] ? cardEls[i].offsetTop - $('list').offsetTop - PADTOP : 0; }
+function jumpTo(i, smooth){
+  $('list').scrollTo({top: Math.max(0, cardTop(i)), behavior: smooth ? 'smooth' : 'auto'});
 }
 function go(d){
   if (!cards.length) return;
   const n = Math.max(0, Math.min(cards.length - 1, cur + d));
   if (n === cur) return;
-  cur = n; savePos(); updateUI();
-  // 버튼·키보드로 넘길 때는 부드러운 스크롤이 끝날 때까지 중간 위치로 cur가 되돌아가지 않게 함
-  target = n; clearTimeout(targetTimer); targetTimer = setTimeout(() => { target = null; syncIndex(); }, 900);
-  jump(cur, true);
+  cur = n; savePos(); updateUI(); jumpTo(n, true);
 }
-let target = null, targetTimer;
 let posTimer;
 function savePos(){ clearTimeout(posTimer); posTimer = setTimeout(() => { pos[deck] = cur; LS.set('pos', pos); }, 200); }
 
-function updateUI(){
-  const n = cards.length;
-  $('pos').textContent = n ? `${cur + 1} / ${n}` : '0 / 0';
-  $('prevBtn').disabled = !n || cur === 0;
-  $('nextBtn').disabled = !n || cur >= n - 1;
-  const mb = $('markBtn');
-  mb.disabled = !n;
-  if (!n){ mb.className = ''; mb.textContent = '몰랐음'; return; }
-  const k = cards[cur].k, unk = isUnk(k);
-  if (deck === 'unknown'){
-    mb.className = 'known' + (unk ? '' : ' on');
-    mb.textContent = unk ? '이제 앎 — 목록에서 빼기' : '뺌 · 되돌리기';
-  } else {
-    mb.className = unk ? 'on' : '';
-    mb.textContent = unk ? '✓ 몰랐음' : '몰랐음';
+// 화면 위쪽(상단 40px 안)에 걸린 마지막 카드 = 지금 보고 있는 카드
+function syncIndex(){
+  if (!cardEls.length) return;
+  const y = $('list').scrollTop + 40;
+  let lo = 0, hi = cardEls.length - 1;
+  while (lo < hi){
+    const mid = (lo + hi + 1) >> 1;
+    if (cardTop(mid) <= y) lo = mid; else hi = mid - 1;
   }
-  mb.setAttribute('aria-pressed', unk);
+  if (lo !== cur){ cur = lo; savePos(); updateUI(); }
 }
 
-function toggleMark(){
-  if (!cards.length) return;
-  const k = cards[cur].k;
-  setMark(k, isUnk(k) ? 0 : 1);
-  refreshCard(cur); updateUI();
+function updateUI(){
+  const n = cards.length;
+  const u = deck === 'unknown' ? 0 : cards.filter(c => isUnk(c.k)).length;
+  $('pos').innerHTML = (n ? `${cur + 1} / ${n}` : '0 / 0') + (u ? `<span class="u">✓${u}</span>` : '');
   const o = $('deckSel').querySelector('option[value="unknown"]');
   if (o) o.textContent = `몰랐던 것 (${unknownCount()})`;
+}
+
+function toggleMark(i){
+  const k = cards[i].k;
+  setMark(k, isUnk(k) ? 0 : 1);
+  updateCard(i); updateUI();
 }
 
 /* ---------- 이벤트 ---------- */
 $('homeBtn').addEventListener('click', goHome);
 $('unknownTile').addEventListener('click', () => openDeck('unknown'));
 $('deckSel').addEventListener('change', e => openDeck(e.target.value));
-$('prevBtn').addEventListener('click', () => go(-1));
-$('nextBtn').addEventListener('click', () => go(1));
-$('markBtn').addEventListener('click', toggleMark);
 $('tglM').addEventListener('click', () => { hideM = !hideM; LS.set('hideM', hideM); revealed.clear(); applyToggles(); });
 $('tglKo').addEventListener('click', () => { hideKo = !hideKo; LS.set('hideKo', hideKo); revealed.clear(); applyToggles(); });
-$('track').addEventListener('click', e => {
+$('list').addEventListener('click', e => {
+  const m = e.target.closest('.mark');
+  if (m){ toggleMark(+m.closest('.card').dataset.i); return; }
   const f = e.target.closest('.field.veil');
   if (!f) return;
   const k = f.closest('.card').dataset.k;
@@ -431,25 +429,19 @@ $('track').addEventListener('click', e => {
   f.classList.remove('veil');
 });
 let scrollRAF;
-$('track').addEventListener('scroll', () => {
+$('list').addEventListener('scroll', () => {
   cancelAnimationFrame(scrollRAF);
-  scrollRAF = requestAnimationFrame(() => {
-    if (lockScroll) return;
-    if (target !== null){
-      if (Math.abs($('track').scrollLeft - target * slideW()) < 2){ target = null; clearTimeout(targetTimer); }
-      return;
-    }
-    syncIndex();
-  });
+  scrollRAF = requestAnimationFrame(() => { if (!lockScroll) syncIndex(); });
 }, {passive:true});
-function syncIndex(){
-  const i = Math.round($('track').scrollLeft / slideW());
-  if (i !== cur && i >= 0 && i < cards.length){ cur = i; savePos(); updateUI(); }
-}
-['touchstart','pointerdown','wheel'].forEach(ev => $('track').addEventListener(ev, () => {
-  if (target !== null){ target = null; clearTimeout(targetTimer); }
-}, {passive:true}));
-new ResizeObserver(() => { if (!$('study').classList.contains('hidden')) jump(cur, false); }).observe($('track'));
+let lastW = 0;
+new ResizeObserver(() => {
+  const w = $('list').clientWidth;
+  if (w === lastW) return;           // 주소창 높이 변화는 무시, 회전 등 폭이 바뀔 때만 보던 카드 유지
+  lastW = w;
+  if ($('study').classList.contains('hidden')) return;
+  lockScroll = true; jumpTo(cur, false);
+  requestAnimationFrame(() => { lockScroll = false; });
+}).observe($('list'));
 document.addEventListener('keydown', e => {
   if ($('study').classList.contains('hidden') || $('settings').open) return;
   if (e.target.tagName === 'SELECT' || e.target.tagName === 'INPUT') return;
@@ -547,11 +539,8 @@ async function sync(){
 function scheduleSync(ms){ clearTimeout(syncTimer); syncTimer = setTimeout(sync, ms); }
 function onMarksChanged(){
   if (!$('study').classList.contains('hidden')){
-    if (deck !== 'unknown'){ $('track').querySelectorAll('.slide[data-i]').forEach(s => refreshCard(+s.dataset.i)); }
-    else { cards.forEach((_, i) => refreshCard(i)); }
+    cards.forEach((_, i) => updateCard(i));
     updateUI();
-    const o = $('deckSel').querySelector('option[value="unknown"]');
-    if (o) o.textContent = `몰랐던 것 (${unknownCount()})`;
   } else renderHome();
 }
 document.addEventListener('visibilitychange', () => {
