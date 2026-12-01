@@ -1,0 +1,95 @@
+{"day":43,"range":"1681–1720","words":[
+{"n":"1681","w":"censorship","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 검열", "en": "Under strict *censorship*, newspapers could not criticize the government.", "ko": "엄격한 *검열* 아래서 신문들은 정부를 비판할 수 없었다."}]},
+{"n":"1682","w":"frontal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 앞의, 정면의; (머리) 앞부분의", "en": "The car was damaged in a *frontal* crash.", "ko": "그 차는 *정면* 충돌로 부서졌다."}]},
+{"n":"1683","w":"solidarity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 연대, 결속", "en": "Workers showed *solidarity* by striking together.", "ko": "노동자들은 함께 파업하며 *연대*를 보여 주었다."}]},
+{"n":"1684","w":"explicit","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 분명한, 명쾌한", "en": "The teacher gave *explicit* instructions for the test.", "ko": "선생님은 시험에 대해 *분명한* 지시를 내렸다."},
+ {"id": "b", "m": "[형] 노골적인", "en": "This movie contains *explicit* violence.", "ko": "이 영화에는 *노골적인* 폭력이 담겨 있다."}]},
+{"n":"1685","w":"rectangular","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 직사각형의", "en": "Most books are *rectangular* in shape.", "ko": "대부분의 책은 모양이 *직사각형이다*."}]},
+{"n":"1686","w":"deterrent","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 제지하는 것, 억제책 / [형] 제지하는", "en": "High fines act as a *deterrent* to speeding.", "ko": "높은 벌금은 과속을 *제지하는 것*으로 작용한다."}]},
+{"n":"1687","w":"foreseeable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 예측할 수 있는", "en": "Prices will keep rising in the *foreseeable* future.", "ko": "*예측할 수 있는* 미래에는 물가가 계속 오를 것이다."}]},
+{"n":"1688","w":"apt","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 잘 ~하는, ~하는 경향이 있는", "en": "Children are *apt* to forget things when they're tired.", "ko": "아이들은 피곤하면 물건을 *잘 잊어버린다*."},
+ {"id": "b", "m": "[형] 적절한, 적당한", "en": "\"Busy as a bee\" is an *apt* description of her.", "ko": "\"벌처럼 바쁜\"은 그녀에 대한 *적절한* 묘사다."}]},
+{"n":"1689","w":"fraught","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (문제·위험이) 가득 찬, 내포한", "en": "The journey across the desert was *fraught* with danger.", "ko": "사막을 건너는 여정은 위험으로 *가득 차* 있었다."},
+ {"id": "b", "m": "[형] 난처한, 걱정스러운", "en": "Everyone was quiet during the *fraught* meeting.", "ko": "*걱정스러운* 회의 내내 모두가 조용했다."}]},
+{"n":"1690","w":"exterior","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 외부, 외면 / [형] 외부의", "en": "They painted the house's *exterior* walls, so the *exterior* looks new.", "ko": "그들이 집의 *외부* 벽을 칠해서 *외면*이 새것 같다."},
+ {"id": "b", "m": "[명] (사람의) 겉모습", "en": "Under his tough *exterior*, he is very kind.", "ko": "거친 *겉모습* 아래에서 그는 무척 다정하다."}]},
+{"n":"1691","w":"distort","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 일그러지게 하다, 비틀다", "en": "The curved mirror *distorted* my face.", "ko": "굽은 거울이 내 얼굴을 *일그러지게 했다*."},
+ {"id": "b", "m": "[동] (사실 등을) 왜곡하다", "en": "The article *distorted* the facts to blame the mayor.", "ko": "그 기사는 시장을 비난하려고 사실을 *왜곡했다*."}]},
+{"n":"1692","w":"breathtaking","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (너무 아름답거나 놀라워서) 숨이 막히는", "en": "The view of the Grand Canyon was *breathtaking*.", "ko": "그랜드 캐니언의 경치는 *숨이 막힐* 정도였다."}]},
+{"n":"1693","w":"bewildered","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 당황한, 당혹스러운", "en": "The *bewildered* tourist couldn't find his hotel.", "ko": "*당황한* 관광객은 호텔을 찾지 못했다."}]},
+{"n":"1694","w":"legislate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 법률을 제정하다", "en": "The government *legislated* against smoking in public places.", "ko": "정부는 공공장소 흡연을 막는 *법률을 제정했다*."}]},
+{"n":"1695","w":"transgenic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 이식 유전자를 가진", "en": "Scientists created *transgenic* corn that resists insects.", "ko": "과학자들은 해충에 강한 *이식 유전자를 가진* 옥수수를 만들었다."}]},
+{"n":"1696","w":"aggravate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 악화시키다", "en": "Scratching will only *aggravate* the rash.", "ko": "긁으면 발진을 *악화시킬* 뿐이다."},
+ {"id": "b", "m": "[동] 화나게 하다", "en": "His constant jokes *aggravated* the teacher.", "ko": "그의 끊임없는 농담이 선생님을 *화나게 했다*."}]},
+{"n":"1697","w":"crispy","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (음식이) 바삭바삭한, 아삭아삭한", "en": "I love *crispy* fried chicken.", "ko": "나는 *바삭바삭한* 프라이드치킨을 아주 좋아한다."}]},
+{"n":"1698","w":"phase","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 단계, 국면; 양상", "en": "Being a teenager is just a *phase* of life.", "ko": "십대 시절은 인생의 한 *단계*일 뿐이다."},
+ {"id": "b", "m": "[동] 단계적으로 실행하다", "en": "The city will *phase* in the new bus system.", "ko": "시는 새 버스 체계를 *단계적으로 실행할* 것이다."}]},
+{"n":"1699","w":"versatile","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 다재다능한", "en": "She is a *versatile* actor who can sing and dance.", "ko": "그녀는 노래와 춤도 되는 *다재다능한* 배우다."},
+ {"id": "b", "m": "[형] 다용도의", "en": "A knife is a *versatile* tool for camping.", "ko": "칼은 캠핑에 *다용도의* 도구다."}]},
+{"n":"1700","w":"fortify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 요새화하다", "en": "The king *fortified* the city with high walls.", "ko": "왕은 높은 성벽으로 도시를 *요새화했다*."},
+ {"id": "b", "m": "[동] 강화하다; 기운을 돋우다", "en": "Hot soup *fortified* us against the cold.", "ko": "뜨거운 수프가 추위를 이길 *기운을 돋워* 주었다."}]},
+{"n":"1701","w":"irrigation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 관개(灌漑), 물 대기", "en": "Farmers in dry areas depend on *irrigation*.", "ko": "건조한 지역의 농부들은 *관개*에 의존한다."}]},
+{"n":"1702","w":"fictive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 상상의, 허구의; 창작상의", "en": "The novel is set in a *fictive* town.", "ko": "그 소설은 *허구의* 마을을 배경으로 한다."}]},
+{"n":"1703","w":"futile","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 쓸데없는, 헛된, 소용없는", "en": "It's *futile* to argue with him; he never listens.", "ko": "그와 논쟁하는 것은 *소용없다*. 그는 절대 듣지 않는다."}]},
+{"n":"1704","w":"vow","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 맹세, 서약 / [동] 맹세하다", "en": "He *vowed* to quit smoking and kept his *vow*.", "ko": "그는 담배를 끊겠다고 *맹세했고* 그 *맹세*를 지켰다."}]},
+{"n":"1705","w":"domestic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 가정 내의", "en": "Many women still do most of the *domestic* work.", "ko": "많은 여성이 여전히 *가정 내의* 일 대부분을 한다."},
+ {"id": "b", "m": "[형] 국내의", "en": "This airline flies only *domestic* routes.", "ko": "이 항공사는 *국내* 노선만 운항한다."},
+ {"id": "c", "m": "[형] (동물이) 길든", "en": "Cats and dogs are *domestic* animals.", "ko": "고양이와 개는 *길든* 동물이다."}]},
+{"n":"1706","w":"agony","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (극심한) 고통, 괴로움", "en": "He screamed in *agony* after breaking his leg.", "ko": "그는 다리가 부러진 뒤 *극심한 고통*으로 비명을 질렀다."}]},
+{"n":"1707","w":"fabulous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 아주 멋진", "en": "We had a *fabulous* time at the party.", "ko": "우리는 파티에서 *아주 멋진* 시간을 보냈다."},
+ {"id": "b", "m": "[형] 엄청난, 막대한", "en": "He made a *fabulous* fortune from his business.", "ko": "그는 사업으로 *막대한* 재산을 모았다."}]},
+{"n":"1708","w":"earthquake","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 지진", "en": "The *earthquake* shook buildings across the city.", "ko": "*지진*이 도시 곳곳의 건물을 흔들었다."}]},
+{"n":"1709","w":"mature","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 성숙한 / [동] 성숙하다", "en": "She *matured* a lot and is now very *mature* for her age.", "ko": "그녀는 많이 *성숙해서* 지금은 나이에 비해 매우 *성숙하다*."},
+ {"id": "b", "m": "[형] (동식물 등이) 다 자란 / [동] 다 자라다", "en": "It takes years for an oak tree to *mature*.", "ko": "참나무가 *다 자라려면* 몇 년이 걸린다."}]},
+{"n":"1710","w":"deceive","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 속이다, 기만하다", "en": "The salesman *deceived* us about the car's age.", "ko": "판매원은 차의 연식에 대해 우리를 *속였다*."}]},
+{"n":"1711","w":"eradicate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 근절하다, 박멸하다", "en": "Smallpox was *eradicated* worldwide in 1980.", "ko": "천연두는 1980년에 전 세계에서 *근절되었다*."}]},
+{"n":"1712","w":"enormous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 막대한, 거대한, 엄청난", "en": "Blue whales are *enormous* animals.", "ko": "대왕고래는 *거대한* 동물이다."}]},
+{"n":"1713","w":"commonality","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 공통점, 공유", "en": "The two friends found a *commonality*: both loved jazz.", "ko": "두 친구는 *공통점*을 찾았다. 둘 다 재즈를 아주 좋아했다."}]},
+{"n":"1714","w":"dangle","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 매달리다, 매달다, 달랑거리다", "en": "Keys *dangled* from his belt as he walked.", "ko": "그가 걸을 때 열쇠들이 허리띠에서 *달랑거렸다*."}]},
+{"n":"1715","w":"flow","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 흐름 / [동] 흐르다, 흘러가다, 흘러들다", "en": "The river *flows* into the sea, and its *flow* is strong.", "ko": "그 강은 바다로 *흘러드는데*, 그 *흐름*이 강하다."}]},
+{"n":"1716","w":"blunder","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (어리석은) 실수 / [동] 실수하다", "en": "He *blundered* badly; forgetting her name was a big *blunder*.", "ko": "그는 크게 *실수했다*. 그녀의 이름을 잊은 건 큰 *실수*였다."},
+ {"id": "b", "m": "[동] 허둥거리다, 머뭇머뭇 걷다", "en": "He *blundered* around the dark room looking for the switch.", "ko": "그는 스위치를 찾느라 어두운 방을 *허둥거렸다*."}]},
+{"n":"1717","w":"observance","confusable":true,"ex":[
+ {"id": "a", "m": "[명] (법률·규칙 등의) 준수; (전통·종교) 의식", "en": "Strict *observance* of the rules kept the lab safe.", "ko": "규칙의 엄격한 *준수*가 실험실을 안전하게 지켰다."}]},
+{"n":"1718","w":"observation","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 관찰, 주시, 감시; (관찰에 따른) 논평, 견해", "en": "Careful *observation* of the samples also prevented mistakes.", "ko": "시료에 대한 꼼꼼한 *관찰*도 실수를 막았다."}]},
+{"n":"1719","w":"comprehensive","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 포괄적인, 종합적인", "en": "The book is a *comprehensive* guide to world history.", "ko": "그 책은 세계사에 대한 *포괄적인* 안내서다."}]},
+{"n":"1720","w":"comprehensible","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 이해할 수 있는, 알기 쉬운", "en": "Yet its simple language makes it *comprehensible* to children.", "ko": "그런데도 쉬운 문장 덕분에 아이들도 *이해할 수 있다*."}]}]}
