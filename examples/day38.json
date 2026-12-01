@@ -1,0 +1,101 @@
+{"day":38,"range":"1481–1520","words":[
+{"n":"1481","w":"rack","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 선반, (물건을 거는) ~걸이", "en": "Hang your coat on the *rack* by the door.", "ko": "문 옆 옷*걸이*에 코트를 걸어라."},
+ {"id": "b", "m": "[동] 괴롭게 하다", "en": "He was *racked* with guilt after lying to his mom.", "ko": "그는 엄마에게 거짓말한 뒤 죄책감으로 *괴로웠다*."}]},
+{"n":"1482","w":"obsess","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (생각·걱정 등이 마음을) 사로잡다, ~에 집착하게 하다", "en": "He is *obsessed* with his weight and checks it daily.", "ko": "그는 몸무게에 *집착해서* 매일 확인한다."}]},
+{"n":"1483","w":"reap","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 거두다, 수확하다", "en": "Farmers *reap* rice in the fall.", "ko": "농부들은 가을에 벼를 *수확한다*."}]},
+{"n":"1484","w":"dormitory","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기숙사", "en": "First-year students live in the school *dormitory*.", "ko": "1학년 학생들은 학교 *기숙사*에서 산다."}]},
+{"n":"1485","w":"facilitate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 촉진하다, 용이하게[가능하게] 하다", "en": "Good lighting *facilitates* reading.", "ko": "좋은 조명은 독서를 *용이하게 한다*."}]},
+{"n":"1486","w":"reflex","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 반사 운동, 반사 작용", "en": "Blinking when something flies at you is a *reflex*.", "ko": "무언가 날아올 때 눈을 깜빡이는 것은 *반사 작용*이다."}]},
+{"n":"1487","w":"drastic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 과감한, 극단적인", "en": "The company took *drastic* steps to cut costs.", "ko": "회사는 비용을 줄이려고 *과감한* 조치를 취했다."},
+ {"id": "b", "m": "[형] 급격한", "en": "There was a *drastic* drop in temperature overnight.", "ko": "밤사이 기온이 *급격한* 하락을 보였다."}]},
+{"n":"1488","w":"prompt","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 촉발[촉구]하다, 부추기다", "en": "The accident *prompted* the city to fix the road.", "ko": "그 사고는 시가 도로를 고치도록 *촉구했다*."},
+ {"id": "b", "m": "[형] 즉각적인; 시간을 엄수하는", "en": "Thank you for your *prompt* reply.", "ko": "*즉각적인* 답장에 감사드립니다."}]},
+{"n":"1489","w":"compassion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 연민, 동정심", "en": "The nurse treated every patient with *compassion*.", "ko": "그 간호사는 모든 환자를 *연민*을 갖고 대했다."}]},
+{"n":"1490","w":"rehabilitate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 재활 치료를 하다", "en": "Doctors *rehabilitated* the injured player for months.", "ko": "의사들은 부상당한 선수에게 몇 달간 *재활 치료를 했다*."},
+ {"id": "b", "m": "[동] 명예를 회복시키다", "en": "The court *rehabilitated* the man after proving him innocent.", "ko": "법원은 그의 무죄를 입증한 뒤 그의 *명예를 회복시켰다*."},
+ {"id": "c", "m": "[동] 복원시키다", "en": "The city *rehabilitated* the old river into a park.", "ko": "시는 오래된 강을 공원으로 *복원시켰다*."}]},
+{"n":"1491","w":"deteriorate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 악화되다, 더 나빠지다", "en": "His health *deteriorated* quickly after the winter.", "ko": "겨울이 지나자 그의 건강이 빠르게 *악화되었다*."}]},
+{"n":"1492","w":"expense","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 돈, 비용", "en": "We fixed the roof at great *expense*.", "ko": "우리는 큰 *비용*을 들여 지붕을 고쳤다."},
+ {"id": "b", "m": "[명] ((~s)) 소요 경비", "en": "The company pays my travel *expenses*.", "ko": "회사가 내 출장 *소요 경비*를 지불한다."}]},
+{"n":"1493","w":"decode","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (암호 등을) 해독하다", "en": "During the war, experts *decoded* secret enemy messages.", "ko": "전쟁 중에 전문가들이 적의 비밀 메시지를 *해독했다*."},
+ {"id": "b", "m": "[동] (외국어를) 이해하다", "en": "I could barely *decode* the menu in French.", "ko": "나는 프랑스어 메뉴를 겨우 *이해할* 수 있었다."}]},
+{"n":"1494","w":"shipment","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수송; 수송품", "en": "A *shipment* of fresh fruit arrived this morning.", "ko": "오늘 아침 신선한 과일 *수송품*이 도착했다."}]},
+{"n":"1495","w":"endorse","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (공개적으로) 지지하다", "en": "Many teachers *endorsed* the new reading program.", "ko": "많은 교사들이 새 독서 프로그램을 *지지했다*."},
+ {"id": "b", "m": "[동] (상품 등을) 보증하다, 홍보하다", "en": "A famous player *endorses* these running shoes.", "ko": "유명한 선수가 이 운동화를 *홍보한다*."}]},
+{"n":"1496","w":"abound","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 풍부하다, 많이 있다", "en": "Fish *abound* in this clean river.", "ko": "이 깨끗한 강에는 물고기가 *많이 있다*."}]},
+{"n":"1497","w":"reservoir","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 저수지, 급수장", "en": "The city gets its water from a large *reservoir*.", "ko": "그 도시는 큰 *저수지*에서 물을 얻는다."},
+ {"id": "b", "m": "[명] 축적, 비축, 저장", "en": "Children have a huge *reservoir* of energy.", "ko": "아이들은 엄청난 에너지를 *비축*하고 있다."}]},
+{"n":"1498","w":"beneficiary","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수혜자; (유산) 수령인", "en": "Poor students are the main *beneficiaries* of the program.", "ko": "가난한 학생들이 그 프로그램의 주된 *수혜자*다."}]},
+{"n":"1499","w":"resolve","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 결심하다, 결정하다 / [명] 결심, 결의", "en": "She *resolved* to quit sugar, and her *resolve* never weakened.", "ko": "그녀는 설탕을 끊기로 *결심했고*, 그 *결심*은 약해지지 않았다."},
+ {"id": "b", "m": "[동] 해결하다", "en": "The two sides *resolved* their conflict through talks.", "ko": "양측은 대화를 통해 갈등을 *해결했다*."}]},
+{"n":"1500","w":"multitude","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 아주 많은 수, 다수; (수많은) 군중", "en": "The museum has a *multitude* of old paintings.", "ko": "그 박물관에는 *아주 많은 수*의 옛 그림이 있다."}]},
+{"n":"1501","w":"punctual","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 시간을 엄수하는, ~에 늦지 않는", "en": "She is always *punctual* and never late for class.", "ko": "그녀는 항상 *시간을 엄수해서* 수업에 늦는 법이 없다."}]},
+{"n":"1502","w":"baseline","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기준치", "en": "We measured his heart rate first as a *baseline*.", "ko": "우리는 *기준치*로 그의 심박수를 먼저 측정했다."},
+ {"id": "b", "m": "[명] (야구·테니스의) 베이스 라인", "en": "The tennis player served from behind the *baseline*.", "ko": "그 테니스 선수는 *베이스 라인* 뒤에서 서브를 넣었다."}]},
+{"n":"1503","w":"phrase","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 구(句), 구절, 어구 / [동] 표현하다", "en": "He *phrased* his idea with a simple *phrase*.", "ko": "그는 간단한 *어구*로 자기 생각을 *표현했다*."}]},
+{"n":"1504","w":"purify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 정화하다; 정제하다", "en": "This filter *purifies* water for drinking.", "ko": "이 필터는 마실 물을 *정화한다*."}]},
+{"n":"1505","w":"brag","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (심하게) 자랑하다, 뽐내다", "en": "He always *brags* about his expensive car.", "ko": "그는 늘 자기 비싼 차를 *자랑한다*."}]},
+{"n":"1506","w":"elaborate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 정교한, 복잡한; 정성을 들인", "en": "The bird builds an *elaborate* nest of grass.", "ko": "그 새는 풀로 *정교한* 둥지를 짓는다."},
+ {"id": "b", "m": "[동] 자세히 설명하다", "en": "Could you *elaborate* on your plan?", "ko": "계획을 *자세히 설명해* 주시겠어요?"}]},
+{"n":"1507","w":"eclipse","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (일식·월식의) 식", "en": "During a solar *eclipse*, the moon blocks the sun.", "ko": "일*식* 동안 달이 태양을 가린다."},
+ {"id": "b", "m": "[명] 빛을 잃음, 퇴색 / [동] 빛을 잃게 만들다", "en": "Her fame was *eclipsed* by her younger sister's.", "ko": "그녀의 명성은 여동생의 명성 때문에 *빛을 잃었다*."}]},
+{"n":"1508","w":"scrutiny","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 정밀한 조사, 자세한 검토", "en": "The new drug is under close *scrutiny* by scientists.", "ko": "그 신약은 과학자들의 *정밀한 조사*를 받고 있다."}]},
+{"n":"1509","w":"digest","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 소화하다, 소화되다", "en": "Meat takes longer to *digest* than fruit.", "ko": "고기는 과일보다 *소화되는* 데 더 오래 걸린다."},
+ {"id": "b", "m": "[동] 이해하다", "en": "It took time to *digest* the shocking news.", "ko": "충격적인 소식을 *이해하는* 데 시간이 걸렸다."}]},
+{"n":"1510","w":"famine","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기근; (물자의) 대부족", "en": "About a million people died in the Irish *famine* of the 1840s.", "ko": "1840년대 아일랜드 *기근*으로 약 100만 명이 죽었다."}]},
+{"n":"1511","w":"recur","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 재발하다, 되풀이되다, 반복되다", "en": "The pain *recurred* a week after the surgery.", "ko": "수술 일주일 후 통증이 *재발했다*."}]},
+{"n":"1512","w":"ambivalent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 상반된 감정이 병존하는, 애증이 엇갈리는", "en": "I feel *ambivalent* about moving: excited but sad.", "ko": "나는 이사에 대해 *상반된 감정이 병존한다*. 설레지만 슬프다."}]},
+{"n":"1513","w":"grasp","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 꽉 쥐다 / [명] 꽉 쥐기", "en": "She *grasped* the rope and never loosened her *grasp*.", "ko": "그녀는 밧줄을 *꽉 쥐었고* 끝까지 *꽉 쥐기*를 늦추지 않았다."},
+ {"id": "b", "m": "[동] 완전히 이해하다 / [명] 이해", "en": "He *grasped* the idea quickly; his *grasp* of math is good.", "ko": "그는 그 개념을 빨리 *완전히 이해했다*. 그의 수학 *이해*는 뛰어나다."},
+ {"id": "c", "m": "[동] (기회를) 잡다", "en": "*Grasp* the chance while you can.", "ko": "할 수 있을 때 그 기회를 *잡아라*."}]},
+{"n":"1514","w":"niche","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 꼭 맞는 자리; 적합한 환경", "en": "She finally found her *niche* as a teacher.", "ko": "그녀는 마침내 교사로서 자신에게 *꼭 맞는 자리*를 찾았다."},
+ {"id": "b", "m": "[명] (시장의) 틈새", "en": "The small company found a *niche* in pet food.", "ko": "그 작은 회사는 반려동물 사료에서 *틈새*를 찾았다."}]},
+{"n":"1515","w":"sheer","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 순전한", "en": "He won the race by *sheer* luck.", "ko": "그는 *순전한* 운으로 경주에서 이겼다."},
+ {"id": "b", "m": "[형] 가파른", "en": "The climbers faced a *sheer* cliff.", "ko": "등반가들은 *가파른* 절벽을 마주했다."},
+ {"id": "c", "m": "[형] 얇은", "en": "She wore a *sheer* scarf over her shoulders.", "ko": "그녀는 어깨에 *얇은* 스카프를 둘렀다."}]},
+{"n":"1516","w":"deploy","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 배치하다", "en": "The army *deployed* troops along the border.", "ko": "군대는 국경을 따라 병력을 *배치했다*."},
+ {"id": "b", "m": "[동] 효율적으로 사용하다", "en": "Good managers *deploy* their staff's skills well.", "ko": "좋은 관리자는 직원들의 기술을 *효율적으로 사용한다*."}]},
+{"n":"1517","w":"meditation","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 명상, 묵상", "en": "Daily *meditation* helped her calm her mind.", "ko": "매일 하는 *명상*이 그녀의 마음을 진정시키는 데 도움이 되었다."}]},
+{"n":"1518","w":"medication","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 약, 약물", "en": "Her doctor said she needed *medication* too, not just rest.", "ko": "의사는 그녀에게 휴식뿐 아니라 *약*도 필요하다고 했다."}]},
+{"n":"1519","w":"emerge","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 나오다, 출현하다; 드러나다, 알려지다", "en": "A butterfly *emerged* from each cocoon.", "ko": "고치마다 나비가 한 마리씩 *나왔다*."}]},
+{"n":"1520","w":"merge","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 합병하다, 통합하다; 융합되다, 섞이다", "en": "Soon the butterflies *merged* into one colorful cloud.", "ko": "곧 나비들은 하나의 알록달록한 구름으로 *섞였다*."}]}]}

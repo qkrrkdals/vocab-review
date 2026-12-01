@@ -1,0 +1,100 @@
+{"day":37,"range":"1441–1480","words":[
+{"n":"1441","w":"glimpse","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 힐끗 봄 / [동] 힐끗 보다", "en": "I *glimpsed* the star, but it was only a *glimpse*.", "ko": "나는 그 스타를 *힐끗 보았지만*, 그저 *힐끗 봄*에 불과했다."},
+ {"id": "b", "m": "[명] 짧은 경험", "en": "The trip gave us a *glimpse* of life in the desert.", "ko": "그 여행은 우리에게 사막 생활의 *짧은 경험*을 주었다."}]},
+{"n":"1442","w":"profess","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 공언하다, 주장하다", "en": "He *professes* to know nothing about the missing money.", "ko": "그는 사라진 돈에 대해 아무것도 모른다고 *주장한다*."},
+ {"id": "b", "m": "[동] 고백하다", "en": "He finally *professed* his love for her.", "ko": "그는 마침내 그녀에게 사랑을 *고백했다*."}]},
+{"n":"1443","w":"criminal","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 범죄자, 범인 / [형] 범죄의", "en": "The police caught the *criminal* and checked his *criminal* record.", "ko": "경찰은 *범인*을 잡고 그의 *범죄* 기록을 확인했다."}]},
+{"n":"1444","w":"delay","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 지연, 지체 / [동] 지연시키다", "en": "The storm *delayed* our flight, and the *delay* lasted five hours.", "ko": "폭풍이 우리 비행기를 *지연시켰고*, 그 *지연*은 다섯 시간이나 됐다."},
+ {"id": "b", "m": "[동] 미루다, 연기하다", "en": "Don't *delay* seeing a doctor if you feel sick.", "ko": "아프면 병원 가는 것을 *미루지* 마라."}]},
+{"n":"1445","w":"upcycling","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 재활용품으로 기존제품보다 더 나은 새 제품을 만드는 과정", "en": "Through *upcycling*, old jeans became stylish bags.", "ko": "*재활용품으로 더 나은 새 제품을 만드는 과정*을 통해 낡은 청바지가 멋진 가방이 되었다."}]},
+{"n":"1446","w":"nasal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 코의", "en": "This spray clears your *nasal* passages.", "ko": "이 스프레이는 *코의* 통로를 뚫어 준다."},
+ {"id": "b", "m": "[형] 콧소리의", "en": "He spoke in a *nasal* voice because of his cold.", "ko": "그는 감기 때문에 *콧소리의* 목소리로 말했다."}]},
+{"n":"1447","w":"regain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 회복하다, 되찾다", "en": "After the accident, she slowly *regained* her strength.", "ko": "사고 후 그녀는 서서히 체력을 *회복했다*."}]},
+{"n":"1448","w":"bulletin","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 뉴스 단신", "en": "A news *bulletin* reported the earthquake.", "ko": "*뉴스 단신*이 그 지진을 보도했다."},
+ {"id": "b", "m": "[명] 공시, 게시", "en": "Check the school *bulletin* board for the exam dates.", "ko": "시험 날짜는 학교 *게시*판을 확인해라."}]},
+{"n":"1449","w":"pragmatic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 실용적인, 현실적인", "en": "We need a *pragmatic* solution, not a perfect one.", "ko": "우리는 완벽한 해결책이 아니라 *현실적인* 해결책이 필요하다."}]},
+{"n":"1450","w":"presuppose","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 예상하다; 상정하다, 추정하다", "en": "The plan *presupposes* that prices will stay the same.", "ko": "그 계획은 물가가 그대로일 거라고 *상정한다*."}]},
+{"n":"1451","w":"suffer","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (고통을) 겪다, (병을) 앓다", "en": "My grandfather *suffers* from back pain.", "ko": "할아버지는 허리 통증을 *앓고* 계신다."},
+ {"id": "b", "m": "[동] (나쁜 일을) 경험하다", "en": "The company *suffered* huge losses last year.", "ko": "그 회사는 작년에 큰 손실을 *경험했다*."}]},
+{"n":"1452","w":"fate","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (피할 수 없는) 운명, 숙명", "en": "It was *fate* that brought them together again.", "ko": "그들을 다시 만나게 한 것은 *운명*이었다."}]},
+{"n":"1453","w":"litter","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 어지럽히다, (쓰레기 등을) 버리다 / [명] 쓰레기", "en": "Picnickers *littered* the beach, leaving *litter* everywhere.", "ko": "소풍객들이 해변을 *어지럽혀* 곳곳에 *쓰레기*를 남겼다."}]},
+{"n":"1454","w":"destroy","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 부수다, 파괴하다", "en": "The earthquake *destroyed* hundreds of homes.", "ko": "지진이 수백 채의 집을 *파괴했다*."},
+ {"id": "b", "m": "[동] (사람 등을) 망치다, 파멸시키다", "en": "Gambling *destroyed* his life and family.", "ko": "도박이 그의 삶과 가족을 *망쳤다*."}]},
+{"n":"1455","w":"factual","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 사실에 기반을 둔, 사실을 담은", "en": "The report gives a *factual* account of the accident.", "ko": "그 보고서는 사고에 대한 *사실에 기반을 둔* 설명을 제공한다."}]},
+{"n":"1456","w":"latitude","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 위도", "en": "Seoul lies at a *latitude* of about 37 degrees north.", "ko": "서울은 북쪽으로 약 37도의 *위도*에 있다."},
+ {"id": "b", "m": "[명] ((~s)) (위도상으로 본) 지역", "en": "Penguins live in cold southern *latitudes*.", "ko": "펭귄은 추운 남쪽 *지역*에 산다."}]},
+{"n":"1457","w":"meanwhile","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 그동안에, 그사이에; 한편", "en": "I cooked dinner; *meanwhile*, my brother set the table.", "ko": "나는 저녁을 지었고, *그동안에* 동생은 상을 차렸다."}]},
+{"n":"1458","w":"distribute","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 나누어 주다, 분배하다", "en": "Volunteers *distributed* food to the flood victims.", "ko": "자원봉사자들이 수재민들에게 음식을 *나누어 주었다*."},
+ {"id": "b", "m": "[동] 유통하다", "en": "This company *distributes* fresh milk to local stores.", "ko": "이 회사는 지역 가게에 신선한 우유를 *유통한다*."},
+ {"id": "c", "m": "[동] 분산시키다", "en": "Spread your weight to *distribute* it evenly on the ice.", "ko": "얼음 위에서는 몸무게를 고르게 *분산시켜라*."}]},
+{"n":"1459","w":"dare","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~할 용기가 있다, 감히[과감히] ~하다", "en": "Nobody *dared* to tell the boss the bad news.", "ko": "아무도 사장에게 나쁜 소식을 *감히* 전하지 못했다."},
+ {"id": "b", "m": "[동] ~해보라고 부추기다", "en": "My friends *dared* me to jump into the cold lake.", "ko": "친구들이 차가운 호수에 뛰어들어 *보라고 부추겼다*."}]},
+{"n":"1460","w":"perpetual","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 끊임없이 계속되는, 반복되는", "en": "I'm tired of their *perpetual* arguments.", "ko": "나는 그들의 *끊임없이 계속되는* 말다툼에 지쳤다."}]},
+{"n":"1461","w":"temper","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (화를 내는) 성미, 성질; 기분", "en": "He has a bad *temper* and gets angry easily.", "ko": "그는 *성질*이 나빠서 쉽게 화를 낸다."},
+ {"id": "b", "m": "[동] 누그러뜨리다", "en": "She *tempered* her criticism with a kind smile.", "ko": "그녀는 다정한 미소로 비판을 *누그러뜨렸다*."}]},
+{"n":"1462","w":"improvise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (연주·연설 등을) 즉흥적으로 하다", "en": "She forgot her notes, so she *improvised* the speech.", "ko": "그녀는 메모를 잊어서 연설을 *즉흥적으로 했다*."},
+ {"id": "b", "m": "[동] 임시방편으로 만들다", "en": "We *improvised* a tent from a sheet and sticks.", "ko": "우리는 천과 막대로 텐트를 *임시방편으로 만들었다*."}]},
+{"n":"1463","w":"prone","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (안 좋은 일을) 당하기 쉬운, ~의 경향이 있는", "en": "Old people are more *prone* to falls.", "ko": "노인들은 넘어지는 일을 *당하기 더 쉽다*."},
+ {"id": "b", "m": "[형] 엎드린", "en": "He lay *prone* on the floor to look under the bed.", "ko": "그는 침대 밑을 보려고 바닥에 *엎드려* 누웠다."}]},
+{"n":"1464","w":"tuition","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수업료", "en": "College *tuition* has risen sharply this year.", "ko": "올해 대학 *수업료*가 급격히 올랐다."},
+ {"id": "b", "m": "[명] 수업, 교습", "en": "She gets private *tuition* in math after school.", "ko": "그녀는 방과 후에 수학 개인 *교습*을 받는다."}]},
+{"n":"1465","w":"accumulate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 축적하다, 모으다, 모이다", "en": "Dust *accumulated* on the old piano.", "ko": "낡은 피아노 위에 먼지가 *모였다*."}]},
+{"n":"1466","w":"biosphere","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 생물권", "en": "Pollution threatens every part of the Earth's *biosphere*.", "ko": "오염은 지구 *생물권*의 모든 부분을 위협한다."}]},
+{"n":"1467","w":"omit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 빠뜨리다; 생략하다", "en": "You *omitted* your name on the form.", "ko": "너는 서식에 이름을 *빠뜨렸다*."}]},
+{"n":"1468","w":"seize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (갑자기 꽉) 잡다, 쥐다", "en": "He *seized* my arm before I fell.", "ko": "내가 넘어지기 전에 그가 내 팔을 *꽉 잡았다*."},
+ {"id": "b", "m": "[동] 점거하다, 장악하다", "en": "Soldiers *seized* control of the TV station.", "ko": "군인들이 방송국을 *장악했다*."}]},
+{"n":"1469","w":"disaster","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 참사, 재난, 재해, 재앙", "en": "The flood was the worst natural *disaster* in years.", "ko": "그 홍수는 수년 만의 최악의 자연 *재해*였다."},
+ {"id": "b", "m": "[명] (대)실패, 실패작", "en": "Our first try at baking was a total *disaster*.", "ko": "우리의 첫 빵 굽기 시도는 완전 *실패작*이었다."}]},
+{"n":"1470","w":"influential","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 영향력 있는, 영향력이 큰", "en": "She is one of the most *influential* writers today.", "ko": "그녀는 오늘날 가장 *영향력 있는* 작가 중 한 명이다."}]},
+{"n":"1471","w":"nuisance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 성가신 사람, 골칫거리; 소란 행위", "en": "The barking dog next door is a real *nuisance*.", "ko": "옆집의 짖는 개는 정말 *골칫거리*다."}]},
+{"n":"1472","w":"component","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (구성) 요소, 부품, 성분", "en": "This factory makes car *components* like brakes.", "ko": "이 공장은 브레이크 같은 자동차 *부품*을 만든다."}]},
+{"n":"1473","w":"deserted","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 버림받은", "en": "The *deserted* puppy was found in a box.", "ko": "*버림받은* 강아지가 상자 안에서 발견되었다."},
+ {"id": "b", "m": "[형] 사람이 없는, 텅 빈", "en": "At midnight, the streets were *deserted*.", "ko": "자정이 되자 거리는 *텅 비었다*."}]},
+{"n":"1474","w":"mob","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 군중, 무리, 떼 / [동] 떼 지어 몰려들다", "en": "A *mob* of fans *mobbed* the singer at the airport.", "ko": "팬들 *무리*가 공항에서 그 가수에게 *떼 지어 몰려들었다*."},
+ {"id": "b", "m": "[동] 떼 지어 공격하다", "en": "Small birds *mobbed* the hawk to drive it away.", "ko": "작은 새들이 매를 쫓아내려고 *떼 지어 공격했다*."}]},
+{"n":"1475","w":"deserve","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~할 가치가 있다, ~을 받을 만하다", "en": "You worked hard, so you *deserve* a rest.", "ko": "너는 열심히 일했으니 쉴 *만하다*."}]},
+{"n":"1476","w":"longevity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수명, 생명; 장수", "en": "A healthy diet is one secret of *longevity*.", "ko": "건강한 식단은 *장수*의 비결 중 하나다."}]},
+{"n":"1477","w":"extrovert","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 외향적인 사람", "en": "My sister, an *extrovert*, loves big parties.", "ko": "*외향적인 사람*인 언니는 큰 파티를 아주 좋아한다."}]},
+{"n":"1478","w":"introvert","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 내성[내향]적인 사람", "en": "I'm an *introvert*, so I'd rather read at home.", "ko": "나는 *내향적인 사람*이라서 차라리 집에서 책을 읽겠다."}]},
+{"n":"1479","w":"ancestor","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 조상, 선조; 시조(始祖); (사물의) 원형, 전신", "en": "Our *ancestors* sent letters by horse.", "ko": "우리 *조상*들은 말로 편지를 보냈다."}]},
+{"n":"1480","w":"descendant","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 자손, 후예; 유래한 것, 파생물", "en": "Their *descendants* send messages by phone in seconds.", "ko": "그들의 *자손*들은 몇 초 만에 휴대폰으로 메시지를 보낸다."}]}]}
