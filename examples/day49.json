@@ -1,0 +1,99 @@
+{"day":49,"range":"1921–1960","words":[
+{"n":"1921","w":"compile","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (자료를) 엮다, 편집하다, 편찬하다", "en": "She *compiled* a list of the best books for teens.", "ko": "그녀는 십대를 위한 최고의 책 목록을 *엮었다*."}]},
+{"n":"1922","w":"pungent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (맛·냄새가) 톡 쏘는 듯한, 자극적인", "en": "The *pungent* smell of garlic filled the kitchen.", "ko": "마늘의 *톡 쏘는 듯한* 냄새가 부엌을 가득 채웠다."},
+ {"id": "b", "m": "[형] 날카로운, 신랄한", "en": "The critic wrote a *pungent* review of the movie.", "ko": "그 평론가는 영화에 대해 *신랄한* 평을 썼다."}]},
+{"n":"1923","w":"suicide","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 자살", "en": "The campaign aims to lower the *suicide* rate among teens.", "ko": "그 캠페인은 십대 *자살*률을 낮추는 것을 목표로 한다."}]},
+{"n":"1924","w":"spoil","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 망치다, 못 쓰게 만들다", "en": "The rain *spoilt* our picnic.", "ko": "비가 우리의 소풍을 *망쳤다*."},
+ {"id": "b", "m": "[동] 상하다", "en": "Milk *spoils* quickly in hot weather.", "ko": "우유는 더운 날씨에 빨리 *상한다*."},
+ {"id": "c", "m": "[동] 버릇없게 만들다", "en": "Giving kids everything they want will *spoil* them.", "ko": "아이들이 원하는 것을 다 주면 *버릇없게 만든다*."}]},
+{"n":"1925","w":"lease","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 임대하다, 임차하다 / [명] 임대차 (계약)", "en": "We *leased* the apartment and signed a two-year *lease*.", "ko": "우리는 그 아파트를 *임차하고* 2년 *임대차 계약*에 서명했다."}]},
+{"n":"1926","w":"perplex","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 당황하게 하다, 난처하게 하다", "en": "The strange question *perplexed* the teacher.", "ko": "그 이상한 질문이 선생님을 *당황하게 했다*."}]},
+{"n":"1927","w":"supernatural","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 초자연적인", "en": "Many old stories feature ghosts and *supernatural* powers.", "ko": "많은 옛이야기에는 유령과 *초자연적인* 힘이 등장한다."}]},
+{"n":"1928","w":"probable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 있음 직한, 충분히 가능한, 그럴싸한", "en": "Heavy traffic is the *probable* cause of his delay.", "ko": "교통 체증이 그가 늦은 *있음 직한* 원인이다."}]},
+{"n":"1929","w":"predecessor","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 전임자", "en": "The new coach is much stricter than his *predecessor*.", "ko": "새 감독은 *전임자*보다 훨씬 엄격하다."},
+ {"id": "b", "m": "[명] 이전의 것, 전신(前身)", "en": "This phone is lighter than its *predecessor*.", "ko": "이 휴대폰은 *이전의 것*보다 가볍다."}]},
+{"n":"1930","w":"editorial","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 편집의 / [명] 사설", "en": "The *editorial* team wrote an *editorial* about school safety.", "ko": "*편집* 팀이 학교 안전에 관한 *사설*을 썼다."}]},
+{"n":"1931","w":"nonetheless","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 그럼에도 불구하고, 그렇더라도", "en": "The test was hard; *nonetheless*, she passed it.", "ko": "시험은 어려웠다. *그럼에도 불구하고* 그녀는 합격했다."}]},
+{"n":"1932","w":"attorney","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 변호사; (법적) 대리인", "en": "He hired an *attorney* to defend him in court.", "ko": "그는 법정에서 자신을 변호할 *변호사*를 고용했다."}]},
+{"n":"1933","w":"outgoing","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 외향적인, 사교적인", "en": "She is *outgoing* and makes friends easily.", "ko": "그녀는 *사교적이어서* 친구를 쉽게 사귄다."},
+ {"id": "b", "m": "[형] 떠나가는", "en": "The *outgoing* president gave a farewell speech.", "ko": "*떠나가는* 대통령이 고별 연설을 했다."}]},
+{"n":"1934","w":"bloom","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 꽃 / [동] 꽃이 피다", "en": "Roses *bloom* in May, and their *blooms* smell sweet.", "ko": "장미는 5월에 *꽃이 피고*, 그 *꽃*은 향기롭다."},
+ {"id": "b", "m": "[명] (건강한) 혈색 / [동] 혈색이 돌다", "en": "After the trip, her cheeks had a healthy *bloom*.", "ko": "여행 후 그녀의 뺨에는 건강한 *혈색*이 돌았다."}]},
+{"n":"1935","w":"lump","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 덩어리, 응어리; 혹", "en": "Add two *lumps* of sugar to my tea.", "ko": "내 차에 각설탕 두 *덩어리*를 넣어 줘."},
+ {"id": "b", "m": "[동] 함께 묶다", "en": "Don't *lump* all teenagers together as lazy.", "ko": "모든 십대를 게으르다고 *함께 묶지* 마라."}]},
+{"n":"1936","w":"metropolis","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 대도시, 주요 도시", "en": "Tokyo is a huge *metropolis* with millions of people.", "ko": "도쿄는 수백만 명이 사는 거대한 *대도시*다."}]},
+{"n":"1937","w":"divine","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 신의, 신성한", "en": "Ancient Greeks believed storms were *divine* punishment.", "ko": "고대 그리스인들은 폭풍이 *신의* 벌이라고 믿었다."}]},
+{"n":"1938","w":"harbor","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 항구; 피난처", "en": "Fishing boats returned to the *harbor* before the storm.", "ko": "어선들이 폭풍 전에 *항구*로 돌아왔다."},
+ {"id": "b", "m": "[동] (죄인 등을) 숨겨주다; (계획 등을) 품다", "en": "She *harbored* a secret dream of becoming a singer.", "ko": "그녀는 가수가 되겠다는 비밀스러운 꿈을 *품었다*."}]},
+{"n":"1939","w":"wreck","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 망치다, 파탄 내다", "en": "The scandal *wrecked* his career.", "ko": "그 스캔들이 그의 경력을 *망쳤다*."},
+ {"id": "b", "m": "[동] (배를) 난파시키다 / [명] 사고; 난파(선)", "en": "A storm *wrecked* the ship, and divers found the *wreck* later.", "ko": "폭풍이 그 배를 *난파시켰고*, 잠수부들이 나중에 그 *난파선*을 찾았다."}]},
+{"n":"1940","w":"posterity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 후세, 후대", "en": "We must protect nature for *posterity*.", "ko": "우리는 *후세*를 위해 자연을 보호해야 한다."}]},
+{"n":"1941","w":"jury","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 배심원단", "en": "The *jury* found the man guilty.", "ko": "*배심원단*은 그 남자가 유죄라고 판단했다."},
+ {"id": "b", "m": "[명] 심사위원", "en": "The *jury* gave first prize to a young painter.", "ko": "*심사위원*들은 젊은 화가에게 1등 상을 주었다."}]},
+{"n":"1942","w":"divisive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 분열을 초래하는, 의견을 갈리게 하는", "en": "Immigration is a *divisive* issue in many countries.", "ko": "이민은 많은 나라에서 *의견을 갈리게 하는* 문제다."}]},
+{"n":"1943","w":"redeem","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (명예 등을) 회복하다, 만회하다; (결점을) 보완하다", "en": "He *redeemed* himself by scoring the winning goal.", "ko": "그는 결승골을 넣어 자신의 명예를 *회복했다*."},
+ {"id": "b", "m": "[동] (빚을) 상환하다", "en": "It took him ten years to *redeem* his debts.", "ko": "그가 빚을 *상환하는* 데 10년이 걸렸다."}]},
+{"n":"1944","w":"swear","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 맹세하다", "en": "She *swore* that she would never lie again.", "ko": "그녀는 다시는 거짓말하지 않겠다고 *맹세했다*."},
+ {"id": "b", "m": "[동] 욕을 하다", "en": "Don't *swear* in front of the children.", "ko": "아이들 앞에서 *욕을 하지* 마라."}]},
+{"n":"1945","w":"remark","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 말, 발언, 논평 / [동] (의견을) 말하다", "en": "He *remarked* on my hair, and his *remark* hurt me.", "ko": "그는 내 머리 모양에 대해 *말했고*, 그 *발언*은 내게 상처가 됐다."}]},
+{"n":"1946","w":"tenant","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 세입자", "en": "The *tenant* pays rent on the first of every month.", "ko": "그 *세입자*는 매달 1일에 월세를 낸다."}]},
+{"n":"1947","w":"pledge","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 약속, 맹세, 서약 / [동] 약속하다, 맹세하다, 서약하다", "en": "Leaders *pledged* to cut pollution, but kept few *pledges*.", "ko": "지도자들은 오염을 줄이겠다고 *약속했지만* 그 *약속*을 거의 지키지 않았다."}]},
+{"n":"1948","w":"fertile","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 비옥한, 기름진; 풍부한", "en": "The Nile River made the land *fertile* for farming.", "ko": "나일강은 그 땅을 농사짓기에 *비옥하게* 만들었다."},
+ {"id": "b", "m": "[형] 가임의", "en": "Female pandas are *fertile* for only a few days a year.", "ko": "암컷 판다는 1년에 며칠만 *가임* 상태다."}]},
+{"n":"1949","w":"outline","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 개요 / [동] 개요를 서술하다", "en": "First, *outline* your essay; a clear *outline* helps.", "ko": "먼저 에세이의 *개요를 서술해라*. 명확한 *개요*가 도움이 된다."},
+ {"id": "b", "m": "[명] 윤곽, 외형 / [동] 윤곽을 나타내다", "en": "I could see the *outline* of a mountain in the dark.", "ko": "나는 어둠 속에서 산의 *윤곽*을 볼 수 있었다."}]},
+{"n":"1950","w":"temperate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (기후·지역이) 온난한", "en": "Korea has a *temperate* climate with four seasons.", "ko": "한국은 사계절이 있는 *온난한* 기후다."},
+ {"id": "b", "m": "[형] 절제하는", "en": "He is *temperate* in his eating and drinking.", "ko": "그는 먹고 마시는 데 *절제한다*."}]},
+{"n":"1951","w":"plead","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 간청하다, 애원하다", "en": "The boy *pleaded* with his mom for a puppy.", "ko": "소년은 강아지를 사 달라고 엄마에게 *애원했다*."},
+ {"id": "b", "m": "[동] 핑계를 대다", "en": "She *pled* illness and left the party early.", "ko": "그녀는 아프다는 *핑계를 대고* 파티에서 일찍 떠났다."}]},
+{"n":"1952","w":"revise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 수정하다, 변경하다; (책 등을) 개정하다", "en": "I *revised* my essay after the teacher's comments.", "ko": "나는 선생님의 의견을 듣고 에세이를 *수정했다*."}]},
+{"n":"1953","w":"sensory","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 감각의", "en": "Eyes and ears are *sensory* organs.", "ko": "눈과 귀는 *감각* 기관이다."}]},
+{"n":"1954","w":"pedestrian","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 보행자 / [형] 보행자의", "en": "*Pedestrians* must use the *pedestrian* bridge here.", "ko": "*보행자*는 여기서 *보행자* 다리를 이용해야 한다."},
+ {"id": "b", "m": "[형] (문체가) 평범한, 시시한", "en": "The story was good, but the writing was *pedestrian*.", "ko": "이야기는 좋았지만 문체가 *평범했다*."}]},
+{"n":"1955","w":"heir","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 상속인; 후계자", "en": "The prince is the *heir* to the throne.", "ko": "그 왕자는 왕위 *후계자*다."}]},
+{"n":"1956","w":"pastoral","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 전원(생활)의, 시골의", "en": "The painting shows a *pastoral* scene with sheep.", "ko": "그 그림은 양이 있는 *전원의* 풍경을 보여 준다."},
+ {"id": "b", "m": "[형] 목회자의", "en": "The priest has many *pastoral* duties in the town.", "ko": "그 신부는 마을에서 *목회자의* 일이 많다."}]},
+{"n":"1957","w":"evolve","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 진화하다, 진화시키다; 발전하다, 발전시키다", "en": "Over time, the small club *evolved* into a big company.", "ko": "시간이 흐르며 그 작은 동아리는 큰 회사로 *발전했다*."}]},
+{"n":"1958","w":"involve","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 수반하다, 포함하다; 관련시키다; 참여시키다", "en": "Growing that big *involved* a lot of hard work.", "ko": "그렇게 크게 성장하는 데는 많은 노력이 *수반됐다*."}]},
+{"n":"1959","w":"optical","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 시각적인; 시력을 보완하는; 광학(光學)의", "en": "The science museum has a room full of *optical* illusions.", "ko": "그 과학관에는 *시각적인* 착시로 가득한 방이 있다."}]},
+{"n":"1960","w":"optional","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 선택적인, 임의의", "en": "Visiting that room is *optional* and costs extra.", "ko": "그 방 관람은 *선택적이며* 돈이 더 든다."}]}]}
