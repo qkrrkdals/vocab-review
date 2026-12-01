@@ -1,0 +1,100 @@
+{"day":40,"range":"1561–1600","words":[
+{"n":"1561","w":"verdict","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (배심원의) 평결", "en": "The jury reached a *verdict* of not guilty.", "ko": "배심원단은 무죄 *평결*을 내렸다."},
+ {"id": "b", "m": "[명] 판정, 판단", "en": "What's your *verdict* on the new pizza place?", "ko": "새로 생긴 피자 가게에 대한 네 *판단*은 어때?"}]},
+{"n":"1562","w":"designate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 지명하다, 지정하다 / [형] 임명된, 지명된", "en": "The forest was *designated* a national park in 1990.", "ko": "그 숲은 1990년에 국립공원으로 *지정되었다*."},
+ {"id": "b", "m": "[동] (기호로) 표시하다", "en": "Red lines on the map *designate* bike paths.", "ko": "지도의 빨간 선은 자전거 도로를 *표시한다*."}]},
+{"n":"1563","w":"warfare","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 전쟁, 전투, 교전; 무력 충돌, 싸움", "en": "Modern *warfare* often uses drones.", "ko": "현대 *전쟁*은 흔히 드론을 사용한다."}]},
+{"n":"1564","w":"furnish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (가구를) 비치하다", "en": "The room is *furnished* with a bed and a desk.", "ko": "그 방에는 침대와 책상이 *비치되어* 있다."},
+ {"id": "b", "m": "[동] 공급하다, 제공하다", "en": "The school *furnished* each student with a laptop.", "ko": "학교는 학생마다 노트북을 *제공했다*."}]},
+{"n":"1565","w":"classify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 분류하다, 구분하다; 등급으로 나누다", "en": "Scientists *classify* whales as mammals, not fish.", "ko": "과학자들은 고래를 어류가 아니라 포유류로 *분류한다*."}]},
+{"n":"1566","w":"adrift","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 표류하는", "en": "The small boat was *adrift* at sea for days.", "ko": "그 작은 배는 며칠 동안 바다에서 *표류했다*."},
+ {"id": "b", "m": "[형] 방황하는", "en": "After quitting school, he felt *adrift* in life.", "ko": "학교를 그만둔 뒤 그는 삶에서 *방황하는* 느낌이었다."}]},
+{"n":"1567","w":"grip","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 꽉 잡다 / [명] 꽉 붙잡음", "en": "He *gripped* the rope and never loosened his *grip*.", "ko": "그는 밧줄을 *꽉 잡았고* *꽉 붙잡음*을 끝까지 늦추지 않았다."},
+ {"id": "b", "m": "[동] (마음·주의를) 끌다, 사로잡다", "en": "The thriller *gripped* me from the first page.", "ko": "그 스릴러는 첫 페이지부터 나를 *사로잡았다*."},
+ {"id": "c", "m": "[명] 이해, 파악", "en": "She has a good *grip* on English grammar.", "ko": "그녀는 영어 문법을 잘 *이해*하고 있다."}]},
+{"n":"1568","w":"fund","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기금, 자금 / [동] 자금을 대다", "en": "A rich man *funded* the school with a large *fund*.", "ko": "한 부자가 큰 *기금*으로 그 학교에 *자금을 댔다*."}]},
+{"n":"1569","w":"youngster","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 젊은이, 어린이", "en": "The coach teaches *youngsters* how to swim.", "ko": "그 코치는 *어린이*들에게 수영하는 법을 가르친다."}]},
+{"n":"1570","w":"amend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (법 등을) 개정하다, 수정하다", "en": "The government *amended* the law to protect workers.", "ko": "정부는 노동자를 보호하려고 그 법을 *개정했다*."}]},
+{"n":"1571","w":"estate","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 재산, 자산", "en": "He left his entire *estate* to his daughter.", "ko": "그는 *재산* 전부를 딸에게 남겼다."},
+ {"id": "b", "m": "[명] 사유지", "en": "The family lives on a large country *estate*.", "ko": "그 가족은 넓은 시골 *사유지*에 산다."}]},
+{"n":"1572","w":"broadcast","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 방송[방영]하다 / [명] 방송; 방송 프로그램", "en": "The final was *broadcast* live, and millions watched the *broadcast*.", "ko": "결승전이 생중계로 *방영되었고*, 수백만 명이 그 *방송*을 봤다."},
+ {"id": "b", "m": "[동] 널리 알리다", "en": "Don't *broadcast* my secret to everyone.", "ko": "내 비밀을 모두에게 *널리 알리지* 마."}]},
+{"n":"1573","w":"currency","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 통화, 화폐", "en": "The euro is the *currency* of many European countries.", "ko": "유로는 많은 유럽 국가의 *통화*다."},
+ {"id": "b", "m": "[명] 통용, 보급", "en": "The new word quickly gained *currency* among teens.", "ko": "그 신조어는 십대들 사이에서 빠르게 *통용*되었다."}]},
+{"n":"1574","w":"detract","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (가치·중요성 등이) 떨어지다, 떨어뜨리다", "en": "The ugly sign *detracts* from the beauty of the old building.", "ko": "흉한 간판이 오래된 건물의 아름다움을 *떨어뜨린다*."}]},
+{"n":"1575","w":"imperial","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 황실의, 제국의, 황제의", "en": "The *imperial* palace in Beijing is now a museum.", "ko": "베이징의 *황실* 궁전은 지금 박물관이다."}]},
+{"n":"1576","w":"bankruptcy","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 파산, 파탄", "en": "The company went into *bankruptcy* after years of losses.", "ko": "그 회사는 수년간의 손실 끝에 *파산*했다."}]},
+{"n":"1577","w":"barbarous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 미개한, 야만스러운; 잔혹한, 악랄한", "en": "Treating prisoners that way is *barbarous*.", "ko": "포로들을 그렇게 대하는 것은 *야만스럽다*."}]},
+{"n":"1578","w":"thrifty","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 절약하는, 검약하는", "en": "My *thrifty* grandma never wastes food.", "ko": "우리 *검약하는* 할머니는 음식을 절대 낭비하지 않으신다."}]},
+{"n":"1579","w":"furthermore","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 뿐만 아니라, 더욱이", "en": "The hotel was cheap; *furthermore*, it was near the beach.", "ko": "그 호텔은 쌌다. *더욱이* 해변과도 가까웠다."}]},
+{"n":"1580","w":"vibrate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 떨다, 진동하다, 흔들리다", "en": "My phone *vibrated* in my pocket during class.", "ko": "수업 중에 주머니 속 휴대폰이 *진동했다*."}]},
+{"n":"1581","w":"torment","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 괴롭히다 / [명] 고통, 고뇌", "en": "Guilt *tormented* him, and his *torment* lasted for years.", "ko": "죄책감이 그를 *괴롭혔고*, 그의 *고통*은 수년간 계속됐다."}]},
+{"n":"1582","w":"crawl","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 기다, 기어가다 / [명] 기어가기", "en": "The baby *crawled* across the floor to her toy.", "ko": "아기는 장난감을 향해 바닥을 *기어갔다*."},
+ {"id": "b", "m": "[동] 몹시 느리게 가다 / [명] 서행", "en": "Traffic *crawled* along the highway in the snow.", "ko": "눈 속에서 차들이 고속도로를 *몹시 느리게 갔다*."}]},
+{"n":"1583","w":"enterprise","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기업(체), 회사; 사업", "en": "Small *enterprises* create many jobs in the town.", "ko": "소규모 *기업*들이 그 마을에 많은 일자리를 만든다."}]},
+{"n":"1584","w":"trim","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 다듬다, 정돈하다 / [명] 다듬기", "en": "The barber *trimmed* my hair; it just needed a *trim*.", "ko": "이발사가 내 머리를 *다듬었다*. 그냥 *다듬기*만 하면 됐다."},
+ {"id": "b", "m": "[동] 삭감하다", "en": "The company *trimmed* its budget by ten percent.", "ko": "회사는 예산을 10퍼센트 *삭감했다*."},
+ {"id": "c", "m": "[형] 날씬한; 잘 손질된", "en": "Regular exercise keeps him *trim*.", "ko": "꾸준한 운동이 그를 *날씬하게* 유지해 준다."}]},
+{"n":"1585","w":"tolerate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 용인하다, 참다, 견디다", "en": "Our teacher won't *tolerate* cheating on tests.", "ko": "우리 선생님은 시험 부정행위를 *용인하지* 않으신다."}]},
+{"n":"1586","w":"accelerate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 가속하다, 가속화되다; (자동차 등이) 속도를 높이다", "en": "The driver *accelerated* to pass the truck.", "ko": "운전자는 트럭을 앞지르려고 *속도를 높였다*."}]},
+{"n":"1587","w":"immigrate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (타국에서) 이민을 오다", "en": "Her parents *immigrated* to Canada from Korea.", "ko": "그녀의 부모님은 한국에서 캐나다로 *이민을 왔다*."}]},
+{"n":"1588","w":"besiege","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 포위하다", "en": "The army *besieged* the castle for six months.", "ko": "군대는 여섯 달 동안 성을 *포위했다*."},
+ {"id": "b", "m": "[동] 둘러싸다, 몰려들다; (질문 등을) 퍼붓다", "en": "Reporters *besieged* the actor with questions.", "ko": "기자들이 그 배우에게 질문을 *퍼부었다*."}]},
+{"n":"1589","w":"funeral","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 장례식", "en": "Many friends came to his grandfather's *funeral*.", "ko": "많은 친구들이 그의 할아버지 *장례식*에 왔다."}]},
+{"n":"1590","w":"intrigue","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 흥미를 끌다, 호기심을 돋우다 / [명] 호기심, 흥미로움", "en": "The strange old map *intrigued* the children.", "ko": "이상한 옛 지도가 아이들의 *흥미를 끌었다*."},
+ {"id": "b", "m": "[동] 음모를 꾸미다 / [명] 음모", "en": "The palace was full of *intrigue* against the king.", "ko": "궁궐은 왕에 대한 *음모*로 가득했다."}]},
+{"n":"1591","w":"withstand","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 견뎌내다, 이겨내다, 버티다", "en": "The old house *withstood* the strong earthquake.", "ko": "그 오래된 집은 강한 지진을 *견뎌냈다*."}]},
+{"n":"1592","w":"corrupt","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 부패한, 타락한 / [동] 부패시키다, 타락시키다", "en": "Power *corrupted* the mayor, and he became *corrupt*.", "ko": "권력이 시장을 *타락시켰고*, 그는 *부패한* 사람이 되었다."}]},
+{"n":"1593","w":"constitute","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~으로 간주하다", "en": "Copying a friend's essay *constitutes* cheating.", "ko": "친구의 에세이를 베끼는 것은 *부정행위로 간주된다*."},
+ {"id": "b", "m": "[동] 구성하다, 형성하다", "en": "Women *constitute* half of the team.", "ko": "여성이 그 팀의 절반을 *구성한다*."},
+ {"id": "c", "m": "[동] 설립하다, 설치하다", "en": "A committee was *constituted* to study the problem.", "ko": "그 문제를 연구하려고 위원회가 *설치되었다*."}]},
+{"n":"1594","w":"terminology","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 전문 용어", "en": "Medical *terminology* is hard for most people.", "ko": "의학 *전문 용어*는 대부분의 사람에게 어렵다."}]},
+{"n":"1595","w":"burrow","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 굴을 파다 / [명] (토끼 등의) 굴", "en": "Rabbits *burrow* underground and sleep in their *burrows*.", "ko": "토끼는 땅속에 *굴을 파고* 그 *굴* 속에서 잔다."},
+ {"id": "b", "m": "[동] (~ 속으로) 파고들다", "en": "The cat *burrowed* under the blanket to stay warm.", "ko": "고양이는 따뜻하려고 담요 속으로 *파고들었다*."}]},
+{"n":"1596","w":"twilight","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 황혼, 땅거미, 해질녘", "en": "Bats come out at *twilight* to hunt.", "ko": "박쥐는 *해질녘*에 사냥하러 나온다."},
+ {"id": "b", "m": "[명] 황혼기, 쇠퇴기", "en": "In the *twilight* of his career, he coached young players.", "ko": "경력의 *황혼기*에 그는 젊은 선수들을 지도했다."}]},
+{"n":"1597","w":"hesitancy","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 주저, 망설임", "en": "After some *hesitancy*, he finally jumped into the pool.", "ko": "약간의 *망설임* 끝에 그는 마침내 수영장에 뛰어들었다."}]},
+{"n":"1598","w":"consistency","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 일관성, 한결같음", "en": "After that, he swam daily with great *consistency*.", "ko": "그 후 그는 대단한 *한결같음*으로 매일 수영했다."},
+ {"id": "b", "m": "[명] (액체의) 농도", "en": "Stir the paint until it has a smooth *consistency*.", "ko": "페인트가 매끄러운 *농도*가 될 때까지 저어라."}]},
+{"n":"1599","w":"inherent","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 내재하는, 고유의", "en": "Risk is *inherent* in every new business.", "ko": "위험은 모든 새 사업에 *내재한다*."}]},
+{"n":"1600","w":"inheritance","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 상속 재산, 유산; 유전적 성질", "en": "He spent his whole *inheritance* on a risky business.", "ko": "그는 *유산* 전부를 위험한 사업에 썼다."}]}]}
