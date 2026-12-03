@@ -1,0 +1,98 @@
+{"day":2,"range":"0041–0080","words":[
+{"n":"0041","w":"innate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 타고난, 선천적인 (=inborn)", "en": "Babies have an *innate* fear of falling; no one teaches it.", "ko": "아기들은 떨어지는 것에 대한 *타고난* 두려움이 있다. 누가 가르치지 않는다."}]},
+{"n":"0042","w":"advance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 진보, 발전 / [동] 진보하다", "en": "Medicine has *advanced* a lot; new *advances* save lives.", "ko": "의학은 많이 *진보했다*. 새로운 *발전*이 생명을 구한다."},
+ {"id": "b", "m": "[동] 전진하다 / [명] 전진", "en": "The army *advanced* toward the city at night.", "ko": "군대는 밤에 도시를 향해 *전진했다*."},
+ {"id": "c", "m": "[동] (의견을) 제기하다", "en": "She *advanced* a new idea at the meeting.", "ko": "그녀는 회의에서 새로운 의견을 *제기했다*."}]},
+{"n":"0043","w":"limb","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (하나의) 팔다리; (큰) 나뭇가지", "en": "He broke a *limb*, his left arm, in the fall.", "ko": "그는 넘어져서 *팔다리* 하나, 왼팔이 부러졌다."}]},
+{"n":"0044","w":"breed","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 새끼를 낳다, 번식시키다 / [명] 종(種), 품종", "en": "Farmers *bred* this *breed* of cow for its milk.", "ko": "농부들은 우유 때문에 이 *품종*의 소를 *번식시켰다*."},
+ {"id": "b", "m": "[동] (문제 등을) 일으키다", "en": "Unfair rules *breed* anger among workers.", "ko": "불공평한 규칙은 노동자들 사이에 분노를 *일으킨다*."}]},
+{"n":"0045","w":"found","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 세우다, 설립하다 (=establish)", "en": "Harvard University was *founded* in 1636.", "ko": "하버드 대학교는 1636년에 *설립되었다*."},
+ {"id": "b", "m": "[동] ((on/upon)) ~에 기반을 두다", "en": "The movie is *founded* on a true story.", "ko": "그 영화는 실화*에 기반을 두고* 있다."}]},
+{"n":"0046","w":"pervade","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 만연하다, ~ 전체에 퍼지다", "en": "The smell of bread *pervaded* the whole house.", "ko": "빵 냄새가 집 *전체에 퍼졌다*."}]},
+{"n":"0047","w":"deadline","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기한, 마감 시간", "en": "The *deadline* for the essay is Friday at noon.", "ko": "에세이 *마감 시간*은 금요일 정오다."}]},
+{"n":"0048","w":"regard","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 간주하다, 여기다", "en": "Many people *regard* him as the best player ever.", "ko": "많은 사람들이 그를 역대 최고의 선수로 *여긴다*."},
+ {"id": "b", "m": "[명] 고려, 관심; 존경", "en": "He drove fast with no *regard* for safety.", "ko": "그는 안전에 대한 *고려* 없이 빨리 달렸다."}]},
+{"n":"0049","w":"pressure","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 압박, 압력 / [동] 압력을 가하다", "en": "Parents *pressured* him to study, and he felt the *pressure*.", "ko": "부모님이 공부하라고 *압력을 가해서* 그는 *압박*을 느꼈다."},
+ {"id": "b", "m": "[명] 기압", "en": "Low air *pressure* often brings rain.", "ko": "낮은 *기압*은 종종 비를 몰고 온다."}]},
+{"n":"0050","w":"rehearse","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 리허설하다, 예행연습하다", "en": "The actors *rehearsed* the play every night before opening.", "ko": "배우들은 개막 전 매일 밤 연극을 *예행연습했다*."}]},
+{"n":"0051","w":"nutrition","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 영양; 영양학", "en": "Good *nutrition* helps children grow strong.", "ko": "좋은 *영양*은 아이들이 튼튼하게 자라도록 돕는다."}]},
+{"n":"0052","w":"community","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 지역 사회, 지역 주민; (공통 관심사 등을 공유하는) 공동체", "en": "The whole *community* helped clean the town after the flood.", "ko": "홍수 뒤 *지역 주민* 모두가 마을 청소를 도왔다."}]},
+{"n":"0053","w":"statement","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 진술, 서술; 성명(서)", "en": "The witness gave a *statement* to the police.", "ko": "목격자는 경찰에 *진술*을 했다."}]},
+{"n":"0054","w":"efficacy","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (약이나 치료의) 효험, 효능 (=effectiveness)", "en": "Tests proved the *efficacy* of the new drug against flu.", "ko": "실험은 그 신약의 독감에 대한 *효능*을 입증했다."}]},
+{"n":"0055","w":"continuous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (끊임없이) 계속되는, 지속적인, 연속적인", "en": "The *continuous* noise from the road kept me awake.", "ko": "도로에서 *끊임없이 계속되는* 소음 때문에 나는 잠들지 못했다."}]},
+{"n":"0056","w":"facility","confusable":false,"ex":[
+ {"id": "a", "m": "[명] ((~s)) 시설, 설비", "en": "The school has great sports *facilities*, like a pool.", "ko": "그 학교는 수영장 같은 훌륭한 운동 *시설*을 갖추고 있다."},
+ {"id": "b", "m": "[명] (기계 등의) 기능, 특징; 재능 (=talent)", "en": "She has a *facility* for languages and speaks four.", "ko": "그녀는 언어에 *재능*이 있어서 4개 국어를 한다."}]},
+{"n":"0057","w":"startled","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 깜짝 놀란", "en": "The *startled* cat jumped when the door slammed.", "ko": "문이 쾅 닫히자 *깜짝 놀란* 고양이가 펄쩍 뛰었다."}]},
+{"n":"0058","w":"convince","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 납득시키다, 확신시키다; 설득하다 (=persuade)", "en": "She *convinced* me that the plan would work.", "ko": "그녀는 그 계획이 성공할 거라고 나를 *납득시켰다*."}]},
+{"n":"0059","w":"challenge","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 도전, 난제 / [동] 도전하다, (경쟁을) 걸다", "en": "He *challenged* me to a race, and I accepted the *challenge*.", "ko": "그가 나에게 달리기 경쟁을 *걸었고*, 나는 그 *도전*을 받아들였다."},
+ {"id": "b", "m": "[명] (권위 등에 대한) 이의, 도전 / [동] ~에 이의를 제기하다", "en": "The student *challenged* the teacher's answer.", "ko": "그 학생은 선생님의 답에 *이의를 제기했다*."}]},
+{"n":"0060","w":"reasonable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 타당한, 합리적인 (↔unreasonable)", "en": "It's *reasonable* to ask for a break after six hours.", "ko": "여섯 시간 뒤 휴식을 요청하는 것은 *타당하다*."},
+ {"id": "b", "m": "[형] 적당한, 비싸지 않은; 꽤 괜찮은", "en": "The food is good, and the prices are *reasonable*.", "ko": "음식이 맛있고 가격도 *비싸지 않다*."}]},
+{"n":"0061","w":"defect","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 결함, 결점", "en": "The company recalled the cars because of a brake *defect*.", "ko": "그 회사는 브레이크 *결함* 때문에 차들을 회수했다."}]},
+{"n":"0062","w":"evidence","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 증거, 근거 (=proof)", "en": "Fingerprints were the key *evidence* in the case.", "ko": "지문이 그 사건의 핵심 *증거*였다."}]},
+{"n":"0063","w":"particular","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 특정한; 특별한", "en": "Is there a *particular* book you're looking for?", "ko": "찾고 있는 *특정한* 책이 있나요?"}]},
+{"n":"0064","w":"implicit","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 암묵적인, 암시된, 내포된", "en": "There was an *implicit* rule: no phones at dinner.", "ko": "저녁 식사 때 휴대폰 금지라는 *암묵적인* 규칙이 있었다."},
+ {"id": "b", "m": "[형] (신뢰 등이) 절대적인, 무조건적인", "en": "The dog has *implicit* trust in its owner.", "ko": "그 개는 주인을 *절대적으로* 신뢰한다."}]},
+{"n":"0065","w":"efficient","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 효율적인, 능률적인 (↔inefficient); 유능한", "en": "LED bulbs are more *efficient* and use less power.", "ko": "LED 전구는 더 *효율적이라* 전기를 덜 쓴다."}]},
+{"n":"0066","w":"effect","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 영향, 효과, 결과", "en": "The medicine had a quick *effect* on my headache.", "ko": "그 약은 내 두통에 빠른 *효과*가 있었다."}]},
+{"n":"0067","w":"willing","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 기꺼이 ~하는 (↔unwilling); 자진해서 하는, 자발적인", "en": "I'm *willing* to help you move this weekend.", "ko": "이번 주말에 네 이사를 *기꺼이* 도울게."}]},
+{"n":"0068","w":"attentive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 주의를 기울이는 (↔inattentive)", "en": "The *attentive* students took notes during the lecture.", "ko": "*주의를 기울이는* 학생들은 강의 중에 필기를 했다."},
+ {"id": "b", "m": "[형] ((to)) 배려하는, 신경을 쓰는", "en": "The nurse is always *attentive* to her patients' needs.", "ko": "그 간호사는 늘 환자들의 필요를 *배려한다*."}]},
+{"n":"0069","w":"fiction","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 소설; 지어낸 일, 허구 (↔nonfiction)", "en": "Harry Potter is *fiction*, not a true story.", "ko": "해리 포터는 실화가 아니라 *소설*이다."}]},
+{"n":"0070","w":"intensify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 심해지다, 강화하다 (=heighten)", "en": "The storm *intensified* as it neared the coast.", "ko": "폭풍은 해안에 가까워지며 *심해졌다*."}]},
+{"n":"0071","w":"navigate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 길을 찾다; 항해하다, 비행하다", "en": "Sailors used the stars to *navigate* at sea.", "ko": "선원들은 바다에서 *길을 찾으려고* 별을 이용했다."},
+ {"id": "b", "m": "[동] (힘든 일을) 처리하다", "en": "She helped me *navigate* the hard first year at school.", "ko": "그녀는 내가 학교의 힘든 첫해를 *처리하도록* 도와주었다."}]},
+{"n":"0072","w":"stock","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 재고(품); 비축물, 저장량 / [동] (상품의 재고를) 갖추다", "en": "The store *stocks* milk, but it's out of *stock* today.", "ko": "그 가게는 우유를 *갖추고* 있지만 오늘은 *재고*가 없다."},
+ {"id": "b", "m": "[명] 주식", "en": "He bought *stock* in a tech company.", "ko": "그는 기술 회사의 *주식*을 샀다."},
+ {"id": "c", "m": "[명] 가축", "en": "The farmer feeds his *stock* of cows and sheep.", "ko": "농부는 소와 양 같은 *가축*에게 먹이를 준다."}]},
+{"n":"0073","w":"focus","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 집중하다 / [명] 집중(력), 전념; 초점, 중점", "en": "Turn off the TV and *focus* on your homework.", "ko": "TV를 끄고 숙제에 *집중해라*."},
+ {"id": "b", "m": "[동] 초점을 맞추다 / [명] 초점", "en": "He *focused* the camera, but the photo was out of *focus*.", "ko": "그는 카메라 *초점을 맞췄지만* 사진은 *초점*이 안 맞았다."}]},
+{"n":"0074","w":"consequence","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 결과", "en": "Climate change is a *consequence* of burning fuel.", "ko": "기후 변화는 연료를 태운 *결과*다."}]},
+{"n":"0075","w":"contaminate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 오염시키다; 악영향을 미치다", "en": "Waste from the factory *contaminated* the river.", "ko": "공장 폐기물이 강을 *오염시켰다*."}]},
+{"n":"0076","w":"collective","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 집단의, 공동의 / [명] 공동 사업체", "en": "Farmers formed a *collective* to sell their rice together.", "ko": "농부들은 쌀을 함께 팔려고 *공동 사업체*를 만들었다."}]},
+{"n":"0077","w":"ascent","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 오르기, 등반 (↔descent); 오르막(길); 상승, 향상", "en": "The *ascent* of the mountain took us six hours.", "ko": "그 산의 *등반*은 여섯 시간이 걸렸다."}]},
+{"n":"0078","w":"assent","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 승인, 찬성 (↔dissent) / [동] 동의하다, 찬성하다", "en": "The leader *assented*, and with his *assent*, we went up.", "ko": "대장이 *찬성했고*, 그 *승인*을 받아 우리는 올라갔다."}]},
+{"n":"0079","w":"surrender","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 항복하다, 굴복하다 / [명] 항복, 굴복", "en": "The enemy *surrendered*, and the war ended with their *surrender*.", "ko": "적이 *항복했고*, 그들의 *항복*으로 전쟁이 끝났다."},
+ {"id": "b", "m": "[동] 넘겨주다 / [명] 양도", "en": "The thief *surrendered* the gun to the police.", "ko": "도둑은 경찰에게 총을 *넘겨주었다*."}]},
+{"n":"0080","w":"resist","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 반대하다, 저항하다", "en": "But some soldiers *resisted* and kept fighting.", "ko": "하지만 일부 병사들은 *저항하며* 계속 싸웠다."},
+ {"id": "b", "m": "[동] 잘 견디다", "en": "This watch *resists* water up to 50 meters.", "ko": "이 시계는 50미터까지 물에 *잘 견딘다*."}]}]}

@@ -1,0 +1,98 @@
+{"day":1,"range":"0001–0040","words":[
+{"n":"0001","w":"additional","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 추가적인, 부가의 (=extra)", "en": "Breakfast is not included; it costs an *additional* $10.", "ko": "아침 식사는 포함되지 않아 *추가적인* 10달러가 든다."}]},
+{"n":"0002","w":"adhere","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 들러붙다, 부착되다", "en": "Wet leaves *adhered* to my shoes like glue.", "ko": "젖은 나뭇잎이 풀처럼 내 신발에 *들러붙었다*."},
+ {"id": "b", "m": "[동] ((to)) 고수하다, 충실히 지키다", "en": "Players must *adhere* to the rules of the game.", "ko": "선수들은 경기 규칙을 *충실히 지켜야* 한다."}]},
+{"n":"0003","w":"ambitious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 야심 찬, 야망을 품은; (계획 등이) 야심적인", "en": "The *ambitious* girl dreams of becoming president.", "ko": "그 *야망을 품은* 소녀는 대통령이 되기를 꿈꾼다."}]},
+{"n":"0004","w":"identify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (신원 등을) 확인하다, 알아보다", "en": "The police *identified* the thief from a video.", "ko": "경찰은 영상으로 도둑의 *신원을 확인했다*."},
+ {"id": "b", "m": "[동] ((with)) 동일시하다", "en": "Readers often *identify* with the hero of a story.", "ko": "독자들은 종종 이야기의 주인공과 자신을 *동일시한다*."}]},
+{"n":"0005","w":"aesthetic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 심미적인, 미학적인, 미적인 / [명] 미학", "en": "The chair is useful, but it has no *aesthetic* value.", "ko": "그 의자는 쓸모 있지만 *미적인* 가치는 없다."}]},
+{"n":"0006","w":"animate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 생기를 불어넣다", "en": "Her jokes *animated* the boring meeting.", "ko": "그녀의 농담이 지루한 회의에 *생기를 불어넣었다*."},
+ {"id": "b", "m": "[동] 만화영화로 만들다", "en": "Disney *animated* the old fairy tale.", "ko": "디즈니는 그 옛 동화를 *만화영화로 만들었다*."},
+ {"id": "c", "m": "[형] 살아 있는, 생물인", "en": "Is a virus an *animate* thing or not?", "ko": "바이러스는 *살아 있는* 것일까, 아닐까?"}]},
+{"n":"0007","w":"accomplish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 성취하다, 해내다 (=achieve)", "en": "She *accomplished* her goal of running a marathon.", "ko": "그녀는 마라톤을 뛰겠다는 목표를 *성취했다*."}]},
+{"n":"0008","w":"exhausted","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 기진맥진한, 지친 (=worn out)", "en": "After the long hike, we were *exhausted*.", "ko": "긴 등산 후에 우리는 *기진맥진했다*."},
+ {"id": "b", "m": "[형] 다 써 버린, 고갈된", "en": "The oil in this field is almost *exhausted*.", "ko": "이 유전의 석유는 거의 *고갈되었다*."}]},
+{"n":"0009","w":"marginalize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 하찮은 존재로 만들다, 소외시키다", "en": "Poor people are often *marginalized* and ignored by society.", "ko": "가난한 사람들은 흔히 사회에서 *소외되고* 무시당한다."}]},
+{"n":"0010","w":"fossil","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 화석", "en": "We found a *fossil* of a fish inside the rock.", "ko": "우리는 바위 속에서 물고기 *화석*을 찾았다."}]},
+{"n":"0011","w":"process","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 과정, 절차 / [동] 처리하다", "en": "The bank *processed* my loan, but the *process* took weeks.", "ko": "은행은 내 대출을 *처리했지만* 그 *절차*는 몇 주가 걸렸다."}]},
+{"n":"0012","w":"distance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 거리, 간격; 먼 곳", "en": "The *distance* from here to the station is 2 km.", "ko": "여기서 역까지의 *거리*는 2km다."},
+ {"id": "b", "m": "[명] (사람 사이의) 거리감 / [동] 거리를 두다", "en": "After the fight, he *distanced* himself, and I felt the *distance*.", "ko": "다툰 뒤 그는 *거리를 두었고*, 나는 *거리감*을 느꼈다."}]},
+{"n":"0013","w":"notable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 주목할 만한, 중요한, 유명한", "en": "The city is *notable* for its old temples.", "ko": "그 도시는 오래된 절들로 *유명하다*."}]},
+{"n":"0014","w":"performance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수행, 이행; 성과, 실적", "en": "Her *performance* at work earned her a bonus.", "ko": "직장에서의 *성과*로 그녀는 보너스를 받았다."},
+ {"id": "b", "m": "[명] 공연, 연주", "en": "The band's live *performance* was amazing.", "ko": "그 밴드의 라이브 *공연*은 굉장했다."}]},
+{"n":"0015","w":"biological","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 생물학의, 생물학적인; 생물체의", "en": "Sleep is a *biological* need, like eating.", "ko": "잠은 먹는 것처럼 *생물학적인* 욕구다."}]},
+{"n":"0016","w":"unionism","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 노동조합주의", "en": "*Unionism* grew as workers joined together for better pay.", "ko": "노동자들이 더 나은 임금을 위해 뭉치면서 *노동조합주의*가 성장했다."}]},
+{"n":"0017","w":"cognitive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 인식의, 인지적인, 인지에 관한", "en": "Reading improves children's *cognitive* skills like memory.", "ko": "독서는 기억력 같은 아이들의 *인지적인* 능력을 높인다."}]},
+{"n":"0018","w":"limit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 제한하다, 한정하다 / [명] 한도, 제한", "en": "Parents *limit* screen time to a *limit* of two hours.", "ko": "부모들은 화면 보는 시간을 두 시간 *한도*로 *제한한다*."},
+ {"id": "b", "m": "[명] 한계, 극한", "en": "The runners pushed their bodies to the *limit*.", "ko": "주자들은 몸을 *한계*까지 밀어붙였다."}]},
+{"n":"0019","w":"incline","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (마음이) 기울게 하다, 기울다", "en": "I'm *inclined* to agree with you on this.", "ko": "이 점에서는 너에게 동의하는 쪽으로 마음이 *기운다*."},
+ {"id": "b", "m": "[동] 경사지다 / [명] 경사, 비탈", "en": "The road *inclines* sharply, so bikes slow down on the *incline*.", "ko": "도로가 급하게 *경사져서* 자전거들은 *비탈*에서 속도를 줄인다."}]},
+{"n":"0020","w":"appliance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 가정용 기기, 가전제품", "en": "Fridges and washing machines are home *appliances*.", "ko": "냉장고와 세탁기는 *가전제품*이다."}]},
+{"n":"0021","w":"organism","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 생물, 미생물, 유기체; 유기적 조직체", "en": "Tiny *organisms* like bacteria live in our bodies.", "ko": "박테리아 같은 작은 *생물*이 우리 몸에 산다."}]},
+{"n":"0022","w":"certify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 증명하다, 보증하다", "en": "This paper *certifies* that the ring is real gold.", "ko": "이 서류는 그 반지가 진짜 금임을 *증명한다*."}]},
+{"n":"0023","w":"ambiguous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 애매한, 모호한 (=vague, unclear ↔unambiguous)", "en": "His answer was *ambiguous*, so we didn't know if he agreed.", "ko": "그의 대답은 *애매해서* 우리는 그가 동의했는지 알 수 없었다."}]},
+{"n":"0024","w":"commerce","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 상업, 무역, 상거래 (=trade)", "en": "Online *commerce* lets people buy goods from home.", "ko": "온라인 *상거래*로 사람들은 집에서 물건을 산다."}]},
+{"n":"0025","w":"individual","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 개인 / [형] 개개의, 개인의", "en": "Each *individual* gets an *individual* locker.", "ko": "*개인*마다 *개인의* 사물함을 받는다."},
+ {"id": "b", "m": "[형] 개성적인, 독특한 (=distinctive)", "en": "She has a very *individual* style of dressing.", "ko": "그녀는 옷 입는 방식이 아주 *독특하다*."}]},
+{"n":"0026","w":"innovate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 혁신하다; 도입하다", "en": "Companies must *innovate* or fall behind.", "ko": "기업은 *혁신하지* 않으면 뒤처진다."}]},
+{"n":"0027","w":"infinite","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 무한한, 한계가 없는 (↔finite); 막대한, 매우 큰", "en": "The universe seems *infinite*, with no end.", "ko": "우주는 끝이 없이 *무한해* 보인다."}]},
+{"n":"0028","w":"distinguish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ((from)) 구별하다, 식별하다, 분간하다 (=differentiate)", "en": "Can you *distinguish* a crow from a raven?", "ko": "까마귀와 큰까마귀를 *구별할* 수 있니?"}]},
+{"n":"0029","w":"concern","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 걱정 / [동] 걱정하게 만들다", "en": "His cough *concerns* me; it's my biggest *concern*.", "ko": "그의 기침이 나를 *걱정하게 만든다*. 그게 내 가장 큰 *걱정*이다."},
+ {"id": "b", "m": "[동] ~에 관한 것이다, 관련되다; 관심을 가지다 / [명] 중요한 것, 관심사", "en": "This story *concerns* a boy and his dog.", "ko": "이 이야기는 한 소년과 그의 개*에 관한 것이다*."}]},
+{"n":"0030","w":"ceremony","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 의식, 식; 격식, 형식", "en": "The wedding *ceremony* was held in a garden.", "ko": "결혼*식*은 정원에서 열렸다."}]},
+{"n":"0031","w":"fertilizer","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 비료", "en": "Farmers spread *fertilizer* to help crops grow.", "ko": "농부들은 작물이 잘 자라도록 *비료*를 뿌린다."}]},
+{"n":"0032","w":"term","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 용어", "en": "\"Photosynthesis\" is a *term* used in biology.", "ko": "'광합성'은 생물학에서 쓰는 *용어*다."},
+ {"id": "b", "m": "[명] 기간; 학기", "en": "The president serves a five-year *term*.", "ko": "대통령은 5년의 *기간* 동안 일한다."},
+ {"id": "c", "m": "[명] ((~s)) 조건", "en": "Read the *terms* of the contract before you sign.", "ko": "서명하기 전에 계약 *조건*을 읽어라."}]},
+{"n":"0033","w":"occasion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (어떤 일이 일어나는) 때, 경우; 행사", "en": "A wedding is a special *occasion* for a family.", "ko": "결혼식은 가족에게 특별한 *행사*다."},
+ {"id": "b", "m": "[명] 원인, 이유", "en": "There's no *occasion* to worry; everything is fine.", "ko": "걱정할 *이유*가 없다. 다 괜찮다."}]},
+{"n":"0034","w":"subconscious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 잠재의식의 / [명] 잠재의식", "en": "Dreams may show the hidden *subconscious* mind.", "ko": "꿈은 숨겨진 *잠재의식의* 마음을 보여 줄지도 모른다."}]},
+{"n":"0035","w":"material","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 재료, 물질 (=substance)", "en": "Wood is a common building *material*.", "ko": "나무는 흔한 건축 *재료*다."},
+ {"id": "b", "m": "[명] (활동용) 자료; 소재", "en": "The teacher handed out reading *materials*.", "ko": "선생님은 읽기 *자료*를 나눠 주셨다."},
+ {"id": "c", "m": "[형] 물질적인, 물질의 (↔spiritual)", "en": "Money and cars are only *material* things.", "ko": "돈과 차는 그저 *물질적인* 것일 뿐이다."}]},
+{"n":"0036","w":"retrieval","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 회수, 복구; 검색", "en": "Data *retrieval* from the broken laptop took days.", "ko": "고장 난 노트북의 데이터 *복구*는 며칠이 걸렸다."}]},
+{"n":"0037","w":"quantity","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 양, 수량; 다량", "en": "The bakery made a large *quantity* of cheap bread.", "ko": "그 빵집은 싼 빵을 많은 *양*으로 만들었다."}]},
+{"n":"0038","w":"quality","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 질; 양질, 우수함 / [형] 양질의, 고급의", "en": "But customers wanted *quality* bread, so it focused on *quality*.", "ko": "하지만 손님들은 *양질의* 빵을 원해서 가게는 *질*에 집중했다."},
+ {"id": "b", "m": "[명] 자질, 특성", "en": "Patience is an important *quality* for a baker.", "ko": "인내는 제빵사에게 중요한 *자질*이다."}]},
+{"n":"0039","w":"fluctuate","confusable":true,"ex":[
+ {"id": "a", "m": "[동] (가격·양 등이) 변동하다, 오르내리다 (=vary)", "en": "Vegetable prices *fluctuate* with the weather.", "ko": "채소 가격은 날씨에 따라 *변동한다*."}]},
+{"n":"0040","w":"stabilize","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 안정되다, 안정시키다", "en": "The government stored rice to *stabilize* the prices.", "ko": "정부는 가격을 *안정시키려고* 쌀을 비축했다."}]}]}

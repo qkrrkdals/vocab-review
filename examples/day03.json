@@ -1,0 +1,93 @@
+{"day":3,"range":"0081–0120","words":[
+{"n":"0081","w":"ultimate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 최종의, 궁극적인 (=final)", "en": "Our *ultimate* goal is to win the championship.", "ko": "우리의 *궁극적인* 목표는 우승하는 것이다."}]},
+{"n":"0082","w":"captive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 사로잡힌, 억류된, 포로가 된 / [명] 포로", "en": "The *captives* were held *captive* in a dark cave.", "ko": "*포로*들은 어두운 동굴에 *억류되어* 있었다."}]},
+{"n":"0083","w":"calculate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 계산하다, 산출하다", "en": "*Calculate* the total cost of the trip.", "ko": "여행의 총비용을 *계산해라*."},
+ {"id": "b", "m": "[동] 추정하다 (=estimate)", "en": "Experts *calculate* that the city will double in size.", "ko": "전문가들은 그 도시가 두 배로 커질 것이라고 *추정한다*."}]},
+{"n":"0084","w":"specific","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 특정한 (=particular); 구체적인, 명확한", "en": "Give me a *specific* example, not a general idea.", "ko": "일반적인 생각 말고 *구체적인* 예를 들어 줘."},
+ {"id": "b", "m": "[명] ((~s)) 세부사항", "en": "We agreed on the plan but not on the *specifics*.", "ko": "우리는 계획에는 동의했지만 *세부사항*에는 동의하지 않았다."}]},
+{"n":"0085","w":"proceed","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 계속되다[하다], 진행되다[하다]; 나아가다", "en": "After a short break, the meeting *proceeded*.", "ko": "짧은 휴식 후에 회의는 *계속되었다*."}]},
+{"n":"0086","w":"renewable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 재생 가능한", "en": "Sun and wind are *renewable* energy sources that never run out.", "ko": "태양과 바람은 고갈되지 않는 *재생 가능한* 에너지원이다."}]},
+{"n":"0087","w":"incredibly","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 믿을 수 없을 정도로 (=unbelievably), 엄청나게", "en": "The test was *incredibly* hard; nobody finished it.", "ko": "시험이 *믿을 수 없을 정도로* 어려워서 아무도 다 못 풀었다."}]},
+{"n":"0088","w":"narrative","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 이야기, 서술 / [형] 이야기의, 서술적인", "en": "The book tells a *narrative* about a boy's journey.", "ko": "그 책은 한 소년의 여정에 관한 *이야기*를 들려준다."}]},
+{"n":"0089","w":"artifact","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 공예품, 인공물, (과거의) 유물", "en": "The museum shows *artifacts* like ancient pots and tools.", "ko": "그 박물관은 고대 항아리와 도구 같은 *유물*을 전시한다."}]},
+{"n":"0090","w":"characterize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 특징이 되다, 특징짓다", "en": "Hot summers and cold winters *characterize* Korea's weather.", "ko": "더운 여름과 추운 겨울이 한국 날씨를 *특징짓는다*."}]},
+{"n":"0091","w":"behavior","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 행동, 태도", "en": "The teacher praised the boy for his good *behavior*.", "ko": "선생님은 소년의 바른 *행동*을 칭찬했다."}]},
+{"n":"0092","w":"justify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 정당화하다, (언행 등을) 옳다고 하다", "en": "Nothing can *justify* hitting a child.", "ko": "어떤 것도 아이를 때리는 것을 *정당화할* 수 없다."}]},
+{"n":"0093","w":"portray","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 묘사하다, 표현하다 (=depict)", "en": "The painting *portrays* a quiet village in winter.", "ko": "그 그림은 겨울의 조용한 마을을 *묘사한다*."},
+ {"id": "b", "m": "[동] (영화 등에서) 연기하다 (=play)", "en": "The actor *portrayed* a famous scientist in the film.", "ko": "그 배우는 영화에서 유명한 과학자를 *연기했다*."}]},
+{"n":"0094","w":"situation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 상황, 처지; 위치", "en": "We're lost with no phone; it's a difficult *situation*.", "ko": "우리는 휴대폰도 없이 길을 잃었다. 어려운 *상황*이다."}]},
+{"n":"0095","w":"athlete","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (운동)선수", "en": "Olympic *athletes* train for years.", "ko": "올림픽 *선수*들은 수년간 훈련한다."}]},
+{"n":"0096","w":"enact","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (법을) 제정하다", "en": "The government *enacted* a law to protect animals.", "ko": "정부는 동물을 보호하는 법을 *제정했다*."},
+ {"id": "b", "m": "[동] 상연하다, 연기하다", "en": "Children *enacted* a scene from the story on stage.", "ko": "아이들은 무대에서 이야기의 한 장면을 *연기했다*."}]},
+{"n":"0097","w":"expose","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 드러내다, 노출시키다", "en": "Don't *expose* your skin to the sun for too long.", "ko": "피부를 햇볕에 너무 오래 *노출시키지* 마라."},
+ {"id": "b", "m": "[동] 폭로하다", "en": "A reporter *exposed* the mayor's lies.", "ko": "한 기자가 시장의 거짓말을 *폭로했다*."}]},
+{"n":"0098","w":"participate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 참여하다, 참가하다", "en": "Everyone should *participate* in the class discussion.", "ko": "모두가 수업 토론에 *참여해야* 한다."}]},
+{"n":"0099","w":"incident","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 일어난 일, 사건", "en": "Police are looking into the *incident* at the bank.", "ko": "경찰은 은행에서 일어난 *사건*을 조사하고 있다."}]},
+{"n":"0100","w":"speculate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 추측하다, 짐작하다 (=guess)", "en": "Fans *speculated* about why the singer quit.", "ko": "팬들은 그 가수가 왜 그만두었는지 *추측했다*."},
+ {"id": "b", "m": "[동] 투기하다", "en": "He lost money *speculating* on land prices.", "ko": "그는 땅값에 *투기하다가* 돈을 잃었다."}]},
+{"n":"0101","w":"prescribe","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (의사가 약을) 처방하다", "en": "The doctor *prescribed* medicine for my cough.", "ko": "의사는 내 기침에 약을 *처방했다*."},
+ {"id": "b", "m": "[동] 규정하다", "en": "The law *prescribes* a fine for littering.", "ko": "법은 쓰레기 투기에 벌금을 *규정한다*."}]},
+{"n":"0102","w":"strive","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 노력하다, 애쓰다, 분투하다", "en": "She *strove* hard to become a doctor.", "ko": "그녀는 의사가 되려고 열심히 *노력했다*."}]},
+{"n":"0103","w":"chore","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (정기적으로 하는) 일, 가사(家事); 하기 싫은 일", "en": "Washing dishes is my least favorite *chore*.", "ko": "설거지는 내가 가장 싫어하는 *가사*다."}]},
+{"n":"0104","w":"active","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 활동적인, 적극적인 (↔inactive)", "en": "Grandma stays *active* by walking every day.", "ko": "할머니는 매일 걸으시며 *활동적으로* 지내신다."},
+ {"id": "b", "m": "[형] (약효·물질이) 유효한 (↔inactive)", "en": "The *active* ingredient in this cream kills germs.", "ko": "이 크림의 *유효한* 성분이 세균을 죽인다."}]},
+{"n":"0105","w":"environment","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (주변) 환경; 자연환경", "en": "Plastic bags harm the *environment*.", "ko": "비닐봉지는 *자연환경*을 해친다."}]},
+{"n":"0106","w":"motivate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 자극을 주다, 동기를 부여하다", "en": "The coach's speech *motivated* us to train harder.", "ko": "감독의 연설은 우리가 더 열심히 훈련하도록 *동기를 부여했다*."}]},
+{"n":"0107","w":"utopian","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 유토피아적인, 이상적인", "en": "He dreams of a *utopian* world with no war or hunger.", "ko": "그는 전쟁도 굶주림도 없는 *이상적인* 세상을 꿈꾼다."}]},
+{"n":"0108","w":"injure","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 다치게 하다, 상처를 입히다", "en": "He *injured* his knee while playing soccer.", "ko": "그는 축구를 하다가 무릎을 *다쳤다*."}]},
+{"n":"0109","w":"fee","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 요금, 수수료", "en": "The museum's entrance *fee* is 5,000 won.", "ko": "그 박물관 입장 *요금*은 5,000원이다."}]},
+{"n":"0110","w":"anthropology","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 인류학", "en": "In *anthropology*, students learn how humans live in different cultures.", "ko": "*인류학*에서 학생들은 인간이 여러 문화에서 어떻게 사는지 배운다."}]},
+{"n":"0111","w":"tomb","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 무덤", "en": "The king's *tomb* was full of gold.", "ko": "왕의 *무덤*은 금으로 가득했다."}]},
+{"n":"0112","w":"benefit","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 혜택, 이득 / [동] 이익을 주다[얻다], ~에게 이롭다", "en": "Exercise *benefits* your heart; that's one *benefit*.", "ko": "운동은 심장*에 이롭다*. 그것이 한 가지 *이득*이다."},
+ {"id": "b", "m": "[명] 보조금", "en": "People without jobs can get *benefits* from the government.", "ko": "일자리가 없는 사람들은 정부에서 *보조금*을 받을 수 있다."}]},
+{"n":"0113","w":"precisely","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 정확히 (=exactly ↔imprecisely); 바로, 꼭", "en": "The train left *precisely* at 9:00.", "ko": "기차는 *정확히* 9시에 떠났다."}]},
+{"n":"0114","w":"ratio","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 비(比), 비율", "en": "The *ratio* of boys to girls in our class is 1 to 1.", "ko": "우리 반 남학생 대 여학생 *비율*은 1대 1이다."}]},
+{"n":"0115","w":"detail","confusable":false,"ex":[
+ {"id": "a", "m": "[명] ((~s)) 상세한 정보; 세부사항, 세부항목 / [동] 상세히 알리다", "en": "The email *detailed* the plan; call me for more *details*.", "ko": "이메일이 계획을 *상세히 알렸다*. *상세한 정보*는 전화 줘."}]},
+{"n":"0116","w":"pound","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 치다, 두드리다", "en": "Someone *pounded* on the door in the middle of the night.", "ko": "한밤중에 누군가 문을 쾅쾅 *두드렸다*."},
+ {"id": "b", "m": "[명] 파운드 (화폐·무게 단위)", "en": "This bag of rice weighs ten *pounds*.", "ko": "이 쌀 한 포대는 10*파운드*가 나간다."}]},
+{"n":"0117","w":"mess","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 엉망(진창), 엉망인 상태 / [동] 엉망으로 만들다", "en": "The kids *messed* up the kitchen; it's a total *mess*.", "ko": "아이들이 부엌을 *엉망으로 만들었다*. 완전히 *엉망진창*이다."}]},
+{"n":"0118","w":"mass","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 덩어리; 다량, 다수", "en": "A *mass* of dirty dishes sat in the sink.", "ko": "*다량*의 더러운 접시가 싱크대에 쌓여 있었다."},
+ {"id": "b", "m": "[명] 대중 / [형] 대량의, 대중적인", "en": "Cheap cars came with *mass* production for the *masses*.", "ko": "*대량*생산과 함께 *대중*을 위한 싼 차가 나왔다."},
+ {"id": "c", "m": "[명] 질량", "en": "An object's *mass* stays the same on the Moon.", "ko": "물체의 *질량*은 달에서도 똑같다."}]},
+{"n":"0119","w":"cease","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 중단되다, 중단시키다 / [명] 중지", "en": "The fighting *ceased* at midnight, and the town was quiet.", "ko": "전투는 자정에 *중단되었고* 마을은 조용해졌다."}]},
+{"n":"0120","w":"continue","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 계속되다, 계속하다", "en": "But the next morning, the fighting *continued*.", "ko": "하지만 다음 날 아침 전투는 *계속되었다*."}]}]}
