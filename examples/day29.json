@@ -1,0 +1,99 @@
+{"day":29,"range":"1121–1160","words":[
+{"n":"1121","w":"entangle","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 얽어매다, (걸어서) 꼼짝 못하게 하다", "en": "A turtle got *entangled* in a fishing net.", "ko": "거북이 한 마리가 어망에 걸려 *꼼짝 못하게* 되었다."}]},
+{"n":"1122","w":"linger","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 남다, 남아 있다", "en": "The smell of smoke *lingered* in the room for days.", "ko": "연기 냄새가 며칠 동안 방에 *남아 있었다*."},
+ {"id": "b", "m": "[동] (떠나기 싫어) 오래 머물다", "en": "Fans *lingered* after the concert, hoping to see the band.", "ko": "팬들은 밴드를 보고 싶어 콘서트 후에도 *오래 머물렀다*."}]},
+{"n":"1123","w":"dietary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 음식물과 관련된, 식이의", "en": "Fiber is an important *dietary* need.", "ko": "섬유질은 중요한 *식이* 요소다."}]},
+{"n":"1124","w":"investigate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 연구하다, 조사하다", "en": "Scientists are *investigating* the cause of the disease.", "ko": "과학자들은 그 병의 원인을 *조사하고* 있다."},
+ {"id": "b", "m": "[동] 수사하다", "en": "The police are *investigating* the robbery.", "ko": "경찰은 그 강도 사건을 *수사하고* 있다."}]},
+{"n":"1125","w":"gut","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 소화관, 내장", "en": "Bacteria in your *gut* help you digest food.", "ko": "*소화관* 속 세균은 음식 소화를 돕는다."},
+ {"id": "b", "m": "[명] ((~s)) 배짱", "en": "It takes *guts* to stand up to a bully.", "ko": "괴롭히는 아이에게 맞서려면 *배짱*이 필요하다."},
+ {"id": "c", "m": "[명] 직감 / [형] 직감에 따른", "en": "My *gut* feeling told me not to trust him.", "ko": "내 *직감*이 그를 믿지 말라고 했다."}]},
+{"n":"1126","w":"sway","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 흔들리다, 흔들다 / [명] 흔들림, 진동", "en": "The trees *swayed* in the strong wind.", "ko": "나무들이 강한 바람에 *흔들렸다*."}]},
+{"n":"1127","w":"outgrow","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (옷에 비해 몸이) 너무 커져 맞지 않게 되다 (=grow out of), ~보다 더 커지다", "en": "Kids *outgrow* their shoes; my son *outgrew* his in a month.", "ko": "아이들은 몸이 커져 신발이 *맞지 않게 된다*. 아들은 한 달 만에 신발이 *맞지 않게 되었다*."}]},
+{"n":"1128","w":"integral","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 필수적인", "en": "Exercise is an *integral* part of a healthy life.", "ko": "운동은 건강한 삶의 *필수적인* 부분이다."}]},
+{"n":"1129","w":"falsify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 위조하다, 변조하다", "en": "He *falsified* his test scores to get into college.", "ko": "그는 대학에 들어가려고 시험 점수를 *위조했다*."}]},
+{"n":"1130","w":"notation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (수학·음악 등의) 표기법, 표시법", "en": "Musical *notation* uses notes to show sounds.", "ko": "음악 *표기법*은 음표를 써서 소리를 나타낸다."}]},
+{"n":"1131","w":"encounter","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (곤란·반대 등에) 부딪히다 / [명] 대결", "en": "We *encountered* many problems on the trip.", "ko": "우리는 여행 중 많은 문제에 *부딪혔다*."},
+ {"id": "b", "m": "[동] (우연히) 만나다 / [명] 우연한 만남", "en": "I *encountered* an old friend at the airport.", "ko": "나는 공항에서 옛 친구를 *우연히 만났다*."}]},
+{"n":"1132","w":"encode","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 암호로 바꾸다, 부호화하다 (↔decode)", "en": "The message was *encoded* so no one else could read it.", "ko": "다른 누구도 읽지 못하게 메시지를 *암호로 바꿨다*."}]},
+{"n":"1133","w":"prophecy","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 예언; 예지력", "en": "The old man's *prophecy* that the king would die came true.", "ko": "왕이 죽을 거라는 노인의 *예언*은 현실이 되었다."}]},
+{"n":"1134","w":"obtain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 얻다, 입수하다", "en": "You must *obtain* a visa to visit that country.", "ko": "그 나라를 방문하려면 비자를 *얻어야* 한다."},
+ {"id": "b", "m": "[동] (규칙·제도가) 행해지다, 통용되다", "en": "That custom still *obtains* in some villages.", "ko": "그 관습은 일부 마을에서 아직 *통용된다*."}]},
+{"n":"1135","w":"impatient","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 짜증난, 안달하는; 못 견디는 (↔patient)", "en": "He got *impatient* waiting for the late bus.", "ko": "그는 늦는 버스를 기다리다 *짜증이 났다*."},
+ {"id": "b", "m": "[형] 어서 ~하고 싶어하는", "en": "The kids were *impatient* to open their presents.", "ko": "아이들은 *어서* 선물을 *열고 싶어 했다*."}]},
+{"n":"1136","w":"prestigious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 일류의, 명망 있는", "en": "She got into a *prestigious* university like Harvard.", "ko": "그녀는 하버드 같은 *일류* 대학에 들어갔다."}]},
+{"n":"1137","w":"enthusiasm","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 열정, 열의", "en": "He shows great *enthusiasm* for soccer and never misses a game.", "ko": "그는 축구에 큰 *열정*을 보이며 경기를 놓치지 않는다."}]},
+{"n":"1138","w":"refine","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 개선하다, 개량하다", "en": "We *refined* the design after testing it.", "ko": "우리는 시험해 본 후 디자인을 *개선했다*."},
+ {"id": "b", "m": "[동] 정제하다, 제련하다", "en": "Crude oil is *refined* into gasoline.", "ko": "원유는 휘발유로 *정제된다*."}]},
+{"n":"1139","w":"disregard","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 무시하다, 경시하다 (=ignore) / [명] 무시, 경시", "en": "He *disregarded* the warning and swam in the storm.", "ko": "그는 경고를 *무시하고* 폭풍 속에서 수영했다."}]},
+{"n":"1140","w":"clumsy","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 서투른, 덤벙대는", "en": "I'm so *clumsy*; I dropped my phone again.", "ko": "나는 너무 *덤벙대서* 또 휴대폰을 떨어뜨렸다."}]},
+{"n":"1141","w":"flicker","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 깜빡거리다 / [명] (빛의) 깜빡거림, 실룩거림", "en": "The candle *flickered* in the wind.", "ko": "촛불이 바람에 *깜빡거렸다*."}]},
+{"n":"1142","w":"opponent","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 상대, 적수", "en": "She beat her *opponent* in the final match.", "ko": "그녀는 결승전에서 *상대*를 이겼다."},
+ {"id": "b", "m": "[명] 반대자", "en": "*Opponents* of the plan held a protest.", "ko": "그 계획의 *반대자*들이 시위를 열었다."}]},
+{"n":"1143","w":"overflow","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 넘치다, 넘쳐흐르다 / [명] 넘쳐흐름, 범람", "en": "The bathtub *overflowed* while I was on the phone.", "ko": "내가 통화하는 동안 욕조가 *넘쳤다*."},
+ {"id": "b", "m": "[명] (인원·수량 등의) 초과", "en": "An extra room was opened for the *overflow* of guests.", "ko": "손님 *초과* 인원을 위해 방 하나를 더 열었다."}]},
+{"n":"1144","w":"initiative","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 솔선, 자발성", "en": "She took the *initiative* and cleaned the room herself.", "ko": "그녀는 *솔선*해서 직접 방을 청소했다."},
+ {"id": "b", "m": "[명] 방안; 주도권", "en": "The city launched a new *initiative* to reduce waste.", "ko": "시는 쓰레기를 줄이는 새 *방안*을 시작했다."}]},
+{"n":"1145","w":"guarantee","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 보장[보증]하다; 확실히 하다 (=assure) / [명] 보장[보증]; 보증서", "en": "The TV comes with a two-year *guarantee*.", "ko": "그 TV에는 2년 *보증서*가 딸려 있다."}]},
+{"n":"1146","w":"injustice","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 불평등, 부당함 (↔justice)", "en": "He fought against *injustice* toward the poor.", "ko": "그는 가난한 사람들에 대한 *부당함*에 맞서 싸웠다."}]},
+{"n":"1147","w":"bearable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 참을 만한, 견딜 만한 (↔unbearable)", "en": "The pain was *bearable* after the medicine.", "ko": "약을 먹은 후 통증은 *견딜 만했다*."}]},
+{"n":"1148","w":"fake","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 위조의, 가짜의 (↔original) / [명] 위조품; 사기꾼", "en": "This bag is a *fake*; the real one costs far more.", "ko": "이 가방은 *위조품*이다. 진짜는 훨씬 더 비싸다."},
+ {"id": "b", "m": "[동] 위조하다; ~인 척하다", "en": "He *faked* being sick to skip school.", "ko": "그는 학교를 빠지려고 아픈 *척했다*."}]},
+{"n":"1149","w":"psychology","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 심리학", "en": "She studies *psychology* to understand how people think.", "ko": "그녀는 사람들이 어떻게 생각하는지 이해하려고 *심리학*을 공부한다."},
+ {"id": "b", "m": "[명] 심리; 심리 작용", "en": "Shops use color *psychology* to make you buy more.", "ko": "가게들은 더 많이 사게 하려고 색채 *심리*를 이용한다."}]},
+{"n":"1150","w":"normative","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 규범적인", "en": "Ethics is a *normative* field: it says what we should do.", "ko": "윤리학은 우리가 해야 할 것을 말하는 *규범적인* 분야다."}]},
+{"n":"1151","w":"tow","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (자동차 등을) 끌다, 견인하다 / [명] 견인", "en": "My car broke down, so a truck *towed* it away.", "ko": "내 차가 고장 나서 트럭이 그것을 *견인해* 갔다."}]},
+{"n":"1152","w":"invest","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 투자하다", "en": "He *invested* his savings in a new company.", "ko": "그는 저축한 돈을 새 회사에 *투자했다*."},
+ {"id": "b", "m": "[동] (노력·시간 등을) 들이다, 쓰다", "en": "She *invested* a lot of time in learning Chinese.", "ko": "그녀는 중국어를 배우는 데 많은 시간을 *들였다*."}]},
+{"n":"1153","w":"milestone","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 중요한 사건 (=landmark); 돌로 된 이정표", "en": "A baby's first step is an important *milestone*.", "ko": "아기의 첫걸음은 *중요한 사건*이다."}]},
+{"n":"1154","w":"supreme","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 최고의; 대단한", "en": "The *Supreme* Court is the highest court in the land.", "ko": "대법원은 그 나라의 *최고* 법원이다."}]},
+{"n":"1155","w":"multiple","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 다수의, 다양한, 여러 가지의", "en": "He suffered *multiple* injuries in the crash.", "ko": "그는 사고로 *여러 가지* 부상을 입었다."},
+ {"id": "b", "m": "[명] 배수", "en": "6, 9, and 12 are *multiples* of 3.", "ko": "6, 9, 12는 3의 *배수*다."}]},
+{"n":"1156","w":"recess","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (법정 등의) 휴회 / [동] 휴회하다", "en": "The judge called a *recess* until 2 p.m.", "ko": "판사는 오후 2시까지 *휴회*를 선언했다."},
+ {"id": "b", "m": "[명] 휴식", "en": "Children play outside during *recess*.", "ko": "아이들은 *휴식* 시간에 밖에서 논다."}]},
+{"n":"1157","w":"occupation","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 직업, 업무", "en": "Write your name and *occupation* on the form.", "ko": "서류에 이름과 *직업*을 적어라."},
+ {"id": "b", "m": "[명] (군대 등의) 점령; 거주", "en": "The occupants hid during the enemy *occupation*.", "ko": "거주자들은 적의 *점령* 기간 동안 숨어 지냈다."}]},
+{"n":"1158","w":"occupant","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 거주자, 입주자; 탑승자", "en": "The house's *occupants* fled the army's occupation.", "ko": "그 집의 *거주자*들은 군대의 점령을 피해 달아났다."}]},
+{"n":"1159","w":"objective","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 목적, 목표 (=aim, goal)", "en": "Our *objective* is to win, but there's one objection.", "ko": "우리 *목표*는 이기는 것이지만, 반대 의견이 하나 있다."},
+ {"id": "b", "m": "[형] 객관적인 (↔subjective); 실재하는", "en": "A judge should be *objective*, not biased.", "ko": "판사는 편향되지 않고 *객관적이어야* 한다."}]},
+{"n":"1160","w":"objection","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 이의, 반대", "en": "I have no *objection* to your plan.", "ko": "나는 네 계획에 *이의*가 없다."}]}]}

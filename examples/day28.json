@@ -1,0 +1,96 @@
+{"day":28,"range":"1081–1120","words":[
+{"n":"1081","w":"herd","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 무리, 떼; 군중 / [동] (사람·가축을) 이동시키다, 떼 지어 몰다", "en": "The farmer *herded* his *herd* of cows into the barn.", "ko": "농부는 소 *떼*를 외양간으로 *몰았다*."}]},
+{"n":"1082","w":"demonstrate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 입증하다, 증명하다", "en": "The study *demonstrates* that exercise improves memory.", "ko": "그 연구는 운동이 기억력을 높인다는 것을 *입증한다*."},
+ {"id": "b", "m": "[동] 설명하다, (사용법을) 보여 주다", "en": "The clerk *demonstrated* how to use the camera.", "ko": "점원은 카메라 *사용법을 보여 주었다*."},
+ {"id": "c", "m": "[동] 시위하다", "en": "Thousands *demonstrated* against the war.", "ko": "수천 명이 전쟁에 반대하여 *시위했다*."}]},
+{"n":"1083","w":"jeopardize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 위태롭게 하다, 위험에 빠뜨리다", "en": "Smoking can *jeopardize* your health.", "ko": "흡연은 건강을 *위태롭게 할* 수 있다."}]},
+{"n":"1084","w":"deluxe","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (제품·서비스 등이) 고급의, 호화로운", "en": "We stayed in a *deluxe* room with a sea view.", "ko": "우리는 바다가 보이는 *호화로운* 방에 묵었다."}]},
+{"n":"1085","w":"bond","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 유대, 결속 / [동] 유대감을 형성하다", "en": "The *bond* between mother and baby is strong.", "ko": "엄마와 아기 사이의 *유대*는 강하다."},
+ {"id": "b", "m": "[명] 채권", "en": "He bought government *bonds* as an investment.", "ko": "그는 투자로 국채 *채권*을 샀다."},
+ {"id": "c", "m": "[동] 접착시키다", "en": "This glue *bonds* wood and metal.", "ko": "이 접착제는 나무와 금속을 *접착시킨다*."}]},
+{"n":"1086","w":"monologue","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 긴 이야기, 독백; (연극·영화의) 독백, 1인극", "en": "The actor gave a ten-minute *monologue* alone on stage.", "ko": "그 배우는 무대에서 혼자 10분간 *독백*을 했다."}]},
+{"n":"1087","w":"slot","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (가느다란) 구멍, 투입구 / [동] (가느다란 구멍에) 넣다, 끼우다", "en": "Put a coin in the *slot* to get a drink.", "ko": "음료를 받으려면 *투입구*에 동전을 넣어라."}]},
+{"n":"1088","w":"discipline","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 규율, 훈육 / [동] 징계하다; 훈육하다", "en": "The army has strict *discipline*.", "ko": "군대는 *규율*이 엄격하다."},
+ {"id": "b", "m": "[명] 교과목, 분야", "en": "Biology and chemistry are different *disciplines*.", "ko": "생물학과 화학은 서로 다른 *분야*다."}]},
+{"n":"1089","w":"outdated","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 시대에 뒤진, 구식의; 기한이 지난", "en": "This old phone is *outdated* and slow.", "ko": "이 오래된 휴대폰은 *구식*이고 느리다."}]},
+{"n":"1090","w":"monopoly","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 독점(권), 전매(권); 독점 상품", "en": "The company has a *monopoly* on train service.", "ko": "그 회사는 열차 운행을 *독점*하고 있다."}]},
+{"n":"1091","w":"agenda","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 의제, 안건", "en": "The first item on the *agenda* is the budget.", "ko": "*안건*의 첫 번째 항목은 예산이다."}]},
+{"n":"1092","w":"annoy","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 짜증 나게 하다", "en": "His loud music *annoys* the neighbors.", "ko": "그의 시끄러운 음악은 이웃들을 *짜증 나게 한다*."}]},
+{"n":"1093","w":"decisive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 결정적인", "en": "The last goal was *decisive*; it won the game.", "ko": "마지막 골이 *결정적이었다*. 그 골로 경기에서 이겼다."},
+ {"id": "b", "m": "[형] 결단력 있는 (↔indecisive)", "en": "A good leader is *decisive* and acts quickly.", "ko": "좋은 지도자는 *결단력 있고* 빠르게 행동한다."}]},
+{"n":"1094","w":"preliminary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 예비의, 준비의 / [명] 예비 단계, 사전 준비", "en": "The *preliminary* results look good.", "ko": "*예비* 결과가 좋아 보인다."},
+ {"id": "b", "m": "[명] 예선전", "en": "She won the *preliminaries* and made the final.", "ko": "그녀는 *예선전*에서 이겨 결승에 올랐다."}]},
+{"n":"1095","w":"critique","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 비평한 글, 평론 / [동] 비평하다, 평론을 쓰다", "en": "He wrote a *critique* of the new movie.", "ko": "그는 새 영화에 대한 *평론*을 썼다."}]},
+{"n":"1096","w":"economical","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 경제적인, 절약하는, 알뜰한", "en": "Small cars are more *economical* to run.", "ko": "소형차는 운행하기에 더 *경제적이다*."}]},
+{"n":"1097","w":"mournful","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 슬픔에 잠긴, 애처로운", "en": "The dog gave a *mournful* cry for its lost owner.", "ko": "개는 잃어버린 주인을 찾으며 *애처로운* 울음소리를 냈다."}]},
+{"n":"1098","w":"cue","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 신호, 암시; (공연) 큐 사인 / [동] 큐 사인을 주다", "en": "When the lights go down, that's your *cue* to start singing.", "ko": "조명이 꺼지면 노래를 시작하라는 *신호*다."}]},
+{"n":"1099","w":"diverse","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 다른, 여러 가지의, 다양한", "en": "Seoul has a *diverse* mix of food from many countries.", "ko": "서울에는 여러 나라의 *다양한* 음식이 있다."}]},
+{"n":"1100","w":"minimize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 최소화하다 (↔maximize)", "en": "Wear a seat belt to *minimize* the risk of injury.", "ko": "부상 위험을 *최소화하려면* 안전벨트를 매라."},
+ {"id": "b", "m": "[동] (중요성 등을) 축소하다", "en": "Don't *minimize* the problem; it's serious.", "ko": "문제를 *축소하지* 마. 심각한 문제야."}]},
+{"n":"1101","w":"fort","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 보루, 요새, 진지", "en": "Soldiers built a *fort* on the hill to defend the town.", "ko": "군인들은 마을을 지키려고 언덕에 *요새*를 지었다."}]},
+{"n":"1102","w":"erroneous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (생각·정보 등이) 잘못된, 오류가 있는", "en": "The news report contained *erroneous* information.", "ko": "그 뉴스 보도에는 *잘못된* 정보가 들어 있었다."}]},
+{"n":"1103","w":"dimension","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 국면, 관점 (=aspect)", "en": "Money adds a new *dimension* to the problem.", "ko": "돈 문제가 그 문제에 새로운 *국면*을 더한다."},
+ {"id": "b", "m": "[명] 차원(次元)", "en": "We live in a world of three *dimensions*.", "ko": "우리는 3*차원*의 세계에 산다."},
+ {"id": "c", "m": "[명] ((~s)) 크기, 치수", "en": "Measure the *dimensions* of the room before buying a bed.", "ko": "침대를 사기 전에 방의 *치수*를 재라."}]},
+{"n":"1104","w":"friction","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 마찰", "en": "*Friction* between the tires and road slows the car.", "ko": "타이어와 도로 사이의 *마찰*이 차의 속도를 줄인다."},
+ {"id": "b", "m": "[명] 충돌, 불화", "en": "There is *friction* between the two sisters.", "ko": "두 자매 사이에 *불화*가 있다."}]},
+{"n":"1105","w":"mankind","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 인류, 인간 (=humankind)", "en": "The moon landing was a giant leap for *mankind*.", "ko": "달 착륙은 *인류*에게 거대한 도약이었다."}]},
+{"n":"1106","w":"alter","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 변하다, 바꾸다", "en": "We had to *alter* our plans because of the rain.", "ko": "비 때문에 우리는 계획을 *바꿔야* 했다."},
+ {"id": "b", "m": "[동] (옷을) 고치다", "en": "The tailor *altered* my suit to fit me.", "ko": "재단사가 내 몸에 맞게 정장을 *고쳤다*."}]},
+{"n":"1107","w":"coherent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 논리적인, 일관성 있는", "en": "Write a *coherent* essay with a clear main idea.", "ko": "분명한 요지를 가진 *논리적인* 에세이를 써라."}]},
+{"n":"1108","w":"peninsula","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 반도", "en": "Korea is a *peninsula* with sea on three sides.", "ko": "한국은 삼면이 바다인 *반도*다."}]},
+{"n":"1109","w":"autograph","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (유명인의) 사인 / [동] 사인을 해주다", "en": "The singer *autographed* my album.", "ko": "그 가수가 내 앨범에 *사인을 해주었다*."}]},
+{"n":"1110","w":"deduct","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 빼다, 공제하다 (=subtract)", "en": "Taxes are *deducted* from your pay each month.", "ko": "세금은 매달 월급에서 *공제된다*."}]},
+{"n":"1111","w":"maternity","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 임산부의, 출산의 / [명] 어머니가 됨", "en": "She took *maternity* leave after the baby was born.", "ko": "그녀는 아기가 태어난 후 *출산* 휴가를 냈다."}]},
+{"n":"1112","w":"transcend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 초월하다, 뛰어넘다", "en": "Music *transcends* language and culture.", "ko": "음악은 언어와 문화를 *초월한다*."}]},
+{"n":"1113","w":"council","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 의회; 위원회", "en": "The city *council* voted to build a new park.", "ko": "시 *의회*는 새 공원을 짓기로 투표했다."}]},
+{"n":"1114","w":"configuration","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 배열, 배치 (=layout)", "en": "The *configuration* of the seats can be changed.", "ko": "좌석 *배치*는 바꿀 수 있다."},
+ {"id": "b", "m": "[명] (시스템의) 환경 설정", "en": "Check the network *configuration* on your computer.", "ko": "네 컴퓨터의 네트워크 *환경 설정*을 확인해라."}]},
+{"n":"1115","w":"plague","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 역병, 전염병", "en": "The *plague* killed millions in Europe in the 1300s.", "ko": "그 *역병*은 1300년대 유럽에서 수백만 명을 죽였다."},
+ {"id": "b", "m": "[동] 괴롭히다, 시달리게 하다", "en": "Back pain has *plagued* him for years.", "ko": "요통이 수년간 그를 *괴롭혀* 왔다."}]},
+{"n":"1116","w":"masterpiece","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 걸작, 명작 (=masterwork)", "en": "The Mona Lisa is a *masterpiece* by da Vinci.", "ko": "모나리자는 다빈치의 *걸작*이다."}]},
+{"n":"1117","w":"physicist","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 물리학자", "en": "Einstein, a famous *physicist*, once saw a physician.", "ko": "유명한 *물리학자* 아인슈타인도 의사에게 진찰받은 적이 있다."}]},
+{"n":"1118","w":"physician","confusable":true,"ex":[
+ {"id": "a", "m": "[명] (내과) 의사", "en": "The *physician* checked my heart and lungs.", "ko": "*의사*가 내 심장과 폐를 검사했다."}]},
+{"n":"1119","w":"variable","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 변덕스러운, 가변적인 (↔invariable); 변경 가능한", "en": "Spring weather is *variable*, so bring various clothes.", "ko": "봄 날씨는 *변덕스러우니* 여러 가지 옷을 챙겨라."},
+ {"id": "b", "m": "[명] 변수", "en": "In \"x + 2 = 5,\" x is a *variable*.", "ko": "\"x + 2 = 5\"에서 x는 *변수*다."}]},
+{"n":"1120","w":"various","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 여러 가지의, 다양한", "en": "The shop sells *various* kinds of tea.", "ko": "그 가게는 *여러 가지* 종류의 차를 판다."}]}]}
