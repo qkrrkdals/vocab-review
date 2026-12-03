@@ -1,0 +1,97 @@
+{"day":15,"range":"0561–0600","words":[
+{"n":"0561","w":"tension","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 긴장, 긴장 상태", "en": "There was *tension* in the room before the results came out.", "ko": "결과가 나오기 전 방 안에는 *긴장*이 감돌았다."}]},
+{"n":"0562","w":"mist","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 옅은 안개 / [동] 부옇게 되다", "en": "A light *mist* covered the lake in the morning.", "ko": "아침에 *옅은 안개*가 호수를 덮었다."},
+ {"id": "b", "m": "[명] (스프레이 등의) 분무", "en": "She sprayed a fine *mist* of water on the plants.", "ko": "그녀는 식물에 물을 미세하게 *분무*했다."}]},
+{"n":"0563","w":"optimal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 최선의, 최상의, 최적의 (=optimum)", "en": "The *optimal* temperature for this plant is 25°C.", "ko": "이 식물의 *최적의* 온도는 25°C다."}]},
+{"n":"0564","w":"reserve","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 예약하다", "en": "I *reserved* a table for four at the restaurant.", "ko": "나는 식당에 4인용 자리를 *예약했다*."},
+ {"id": "b", "m": "[동] 따로 남겨두다; (권한 등을) 보유하다 / [명] 비축, 저장(량)", "en": "Save some food in *reserve*, and *reserve* water for later.", "ko": "음식 일부는 *비축*해 두고 물은 나중을 위해 *따로 남겨둬라*."}]},
+{"n":"0565","w":"chamber","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 회의실; ~실, 방", "en": "The leaders met in the council *chamber*.", "ko": "지도자들은 의회 *회의실*에서 만났다."}]},
+{"n":"0566","w":"theorize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 이론을 제시하다, 이론을 세우다", "en": "Scientists *theorize* that a big rock killed the dinosaurs.", "ko": "과학자들은 큰 운석이 공룡을 죽였다는 *이론을 제시한다*."}]},
+{"n":"0567","w":"millennium","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 천 년간", "en": "The temple has stood for more than a *millennium*.", "ko": "그 사원은 *천 년* 넘게 서 있었다."}]},
+{"n":"0568","w":"infection","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (병의) 전염, 감염; 전염병", "en": "Wash the cut to prevent *infection*.", "ko": "*감염*을 막으려면 상처를 씻어라."}]},
+{"n":"0569","w":"graze","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (가축이) 풀을 먹다; (가축을) 방목하다", "en": "Cows *grazed* peacefully in the green field.", "ko": "소들이 푸른 들판에서 평화롭게 *풀을 먹었다*."}]},
+{"n":"0570","w":"landmark","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 주요 지형지물", "en": "The tall tower is a famous *landmark*, so you can't get lost.", "ko": "그 높은 탑은 유명한 *주요 지형지물*이라 길을 잃을 수 없다."},
+ {"id": "b", "m": "[명] 획기적인 사건", "en": "The moon landing was a *landmark* in history.", "ko": "달 착륙은 역사상 *획기적인 사건*이었다."}]},
+{"n":"0571","w":"observe","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 보다, 관찰하다", "en": "Scientists *observe* birds to learn how they migrate.", "ko": "과학자들은 새가 어떻게 이동하는지 알려고 새를 *관찰한다*."},
+ {"id": "b", "m": "[동] (법률·규칙 등을) 준수하다 (=obey)", "en": "All drivers must *observe* the speed limit.", "ko": "모든 운전자는 제한 속도를 *준수해야* 한다."}]},
+{"n":"0572","w":"ripe","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (과일 등이) 잘 익은, 숙성된", "en": "These bananas are yellow and *ripe*.", "ko": "이 바나나들은 노랗고 *잘 익었다*."},
+ {"id": "b", "m": "[형] ~하기에 시기가 적합한", "en": "The time is *ripe* for change.", "ko": "지금이 변화*하기에 시기가 적합하다*."}]},
+{"n":"0573","w":"stun","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 놀라게 하다", "en": "The news of his death *stunned* everyone.", "ko": "그의 사망 소식은 모두를 *놀라게 했다*."},
+ {"id": "b", "m": "[동] 기절시키다", "en": "The ball hit him and *stunned* him for a moment.", "ko": "공에 맞아 그는 잠시 *기절했다*."}]},
+{"n":"0574","w":"consistent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 일관된, 한결같은 (↔inconsistent)", "en": "She is a *consistent* player who scores every game.", "ko": "그녀는 매 경기 득점하는 *한결같은* 선수다."},
+ {"id": "b", "m": "[형] 일치하는 (↔inconsistent)", "en": "His story is *consistent* with what the witness said.", "ko": "그의 이야기는 목격자가 한 말과 *일치한다*."}]},
+{"n":"0575","w":"corporation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (큰 규모의) 기업, 법인", "en": "He works for a huge *corporation* with 50,000 workers.", "ko": "그는 직원이 5만 명인 거대 *기업*에서 일한다."}]},
+{"n":"0576","w":"stubborn","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 완고한, 고집스러운", "en": "My *stubborn* grandpa never admits he's wrong.", "ko": "우리 *고집스러운* 할아버지는 절대 틀렸다고 인정하지 않으신다."},
+ {"id": "b", "m": "[형] 없애기[다루기] 힘든, 고질적인 (=tough)", "en": "This *stubborn* stain won't come off.", "ko": "이 *없애기 힘든* 얼룩은 지워지지 않는다."}]},
+{"n":"0577","w":"transaction","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 거래, 매매 (=deal); 처리 (과정)", "en": "Every *transaction* at the bank is recorded.", "ko": "은행의 모든 *거래*는 기록된다."}]},
+{"n":"0578","w":"expert","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 전문가 / [형] 전문적인, 숙련된; 전문가의", "en": "We asked an *expert* for *expert* advice on the old coin.", "ko": "우리는 옛 동전에 대해 *전문가*에게 *전문적인* 조언을 구했다."}]},
+{"n":"0579","w":"reunion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 재회 모임, 동창회; 재결합, 재통합", "en": "I met old friends at our high school *reunion*.", "ko": "나는 고등학교 *동창회*에서 옛 친구들을 만났다."}]},
+{"n":"0580","w":"warranty","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 보증서", "en": "The TV comes with a two-year *warranty* for free repairs.", "ko": "그 TV에는 무료 수리를 위한 2년 *보증서*가 딸려 있다."}]},
+{"n":"0581","w":"uncover","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 덮개를 벗기다, 뚜껑을 열다", "en": "*Uncover* the pot and stir the soup.", "ko": "냄비 *뚜껑을 열고* 국을 저어라."},
+ {"id": "b", "m": "[동] (비밀 등을) 알아내다", "en": "The reporter *uncovered* a secret plan.", "ko": "그 기자는 비밀 계획을 *알아냈다*."}]},
+{"n":"0582","w":"mainstream","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 주류, 대세 / [동] 주류에 편입시키다", "en": "Electric cars are now part of the *mainstream*.", "ko": "전기차는 이제 *주류*의 일부다."}]},
+{"n":"0583","w":"discrete","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 별개의, 개별적인 (=separate)", "en": "The course is divided into five *discrete* units.", "ko": "그 강좌는 다섯 개의 *별개의* 단원으로 나뉜다."}]},
+{"n":"0584","w":"domesticate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (동물을) 길들이다, 사육하다; (작물을) 재배하다 (=cultivate)", "en": "Humans *domesticated* dogs from wolves long ago.", "ko": "인간은 오래전 늑대로부터 개를 *길들였다*."}]},
+{"n":"0585","w":"recommend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 권하다, 권고하다; 추천하다", "en": "Can you *recommend* a good book to read?", "ko": "읽을 만한 좋은 책을 *추천해* 줄래?"}]},
+{"n":"0586","w":"embed","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (단단히) 박다, 끼우다, 깊이 새겨 넣다", "en": "A small stone was *embedded* in my shoe.", "ko": "작은 돌 하나가 내 신발에 *박혀* 있었다."}]},
+{"n":"0587","w":"verify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (사실임을) 입증하다, 증명하다 (=confirm); (진실인지) 확인하다", "en": "Please *verify* your email address by clicking the link.", "ko": "링크를 눌러 이메일 주소를 *확인해* 주세요."}]},
+{"n":"0588","w":"differ","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 다르다, 차이가 있다", "en": "The twins look alike but *differ* in personality.", "ko": "그 쌍둥이는 닮았지만 성격이 *다르다*."},
+ {"id": "b", "m": "[동] 의견이 다르다", "en": "We *differ* on politics, but we're still friends.", "ko": "우리는 정치에 대해 *의견이 다르지만* 여전히 친구다."}]},
+{"n":"0589","w":"decrease","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 감소하다, 감소시키다 (=reduce ↔increase) / [명] 감소", "en": "The number of births *decreased*; the *decrease* worries the government.", "ko": "출생아 수가 *감소했고*, 그 *감소*가 정부를 걱정시킨다."}]},
+{"n":"0590","w":"ironic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 아이러니한, 모순적인", "en": "It's *ironic* that the fire station burned down.", "ko": "소방서가 불타 버렸다니 *아이러니하다*."},
+ {"id": "b", "m": "[형] 비꼬는, 풍자적인", "en": "\"Nice weather,\" he said in an *ironic* tone as it rained.", "ko": "비가 오는데 그는 *비꼬는* 투로 \"날씨 좋네\"라고 말했다."}]},
+{"n":"0591","w":"transparent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 투명한 (=clear)", "en": "The water was so *transparent* that we saw the fish.", "ko": "물이 아주 *투명해서* 우리는 물고기를 보았다."},
+ {"id": "b", "m": "[형] 명백한, 명료한 (=clear)", "en": "His lie was *transparent*; nobody believed him.", "ko": "그의 거짓말은 *명백해서* 아무도 그를 믿지 않았다."}]},
+{"n":"0592","w":"relieve","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 경감하다, 완화하다", "en": "This medicine will *relieve* your pain.", "ko": "이 약이 네 통증을 *완화할* 것이다."},
+ {"id": "b", "m": "[동] 안도하다, 안심시키다", "en": "I was *relieved* to hear that she was safe.", "ko": "나는 그녀가 안전하다는 말을 듣고 *안도했다*."}]},
+{"n":"0593","w":"infrastructure","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 사회기반시설", "en": "Roads, bridges, and power lines are basic *infrastructure*.", "ko": "도로, 다리, 전력선은 기본적인 *사회기반시설*이다."}]},
+{"n":"0594","w":"texture","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (직물의) 감촉; (음식의) 질감", "en": "Silk has a smooth *texture*.", "ko": "비단은 매끄러운 *감촉*을 지녔다."},
+ {"id": "b", "m": "[명] 조화, 어우러짐", "en": "The orchestra created a rich *texture* of sound.", "ko": "오케스트라는 풍부한 소리의 *어우러짐*을 만들어 냈다."}]},
+{"n":"0595","w":"trade","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 거래, 무역 (=commerce) / [동] 거래하다, 무역하다", "en": "Korea *trades* with many countries; *trade* drives its economy.", "ko": "한국은 많은 나라와 *무역하고*, *무역*이 경제를 이끈다."},
+ {"id": "b", "m": "[동] 교환하다", "en": "I *traded* my apple for his cookie.", "ko": "나는 내 사과를 그의 쿠키와 *교환했다*."}]},
+{"n":"0596","w":"superficial","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 깊이 없는, 얄팍한; 피상적인, 표면적인", "en": "He has only a *superficial* knowledge of history.", "ko": "그는 역사에 대해 *피상적인* 지식만 있다."}]},
+{"n":"0597","w":"assume","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 가정하다, 추정하다", "en": "I *assumed* the store was open, but it was closed.", "ko": "나는 가게가 열려 있다고 *추정했지만* 닫혀 있었다."},
+ {"id": "b", "m": "[동] (책임·역할 등을) 떠맡다", "en": "She *assumed* the role of team leader.", "ko": "그녀는 팀장 역할을 *떠맡았다*."}]},
+{"n":"0598","w":"consume","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 소비하다, 다 써버리다; 먹다, 마시다", "en": "Big cars *consume* a lot of gas.", "ko": "큰 차는 휘발유를 많이 *소비한다*."}]},
+{"n":"0599","w":"expire","confusable":true,"ex":[
+ {"id": "a", "m": "[동] (기간이) 만료되다, 끝나다 (=run out); 죽다", "en": "My passport *expires* next month, so I need a new one.", "ko": "내 여권이 다음 달에 *만료되어서* 새 여권이 필요하다."}]},
+{"n":"0600","w":"inspire","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 고무하다, 격려하다; 영감을 주다, (감정·사상을) 불어넣다", "en": "Her trip to Africa *inspired* her to write a novel.", "ko": "아프리카 여행은 그녀에게 소설을 쓸 *영감을 주었다*."}]}]}
