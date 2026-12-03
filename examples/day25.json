@@ -1,0 +1,96 @@
+{"day":25,"range":"0961–1000","words":[
+{"n":"0961","w":"trauma","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 정신적 외상, 트라우마; 충격적인 경험", "en": "After the car crash, she suffered from *trauma*.", "ko": "차 사고 후 그녀는 *트라우마*에 시달렸다."}]},
+{"n":"0962","w":"inorganic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 무기질의 (↔organic)", "en": "Rocks and metals are *inorganic* materials.", "ko": "암석과 금속은 *무기질의* 물질이다."}]},
+{"n":"0963","w":"static","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 정적인, 고정된 (↔dynamic)", "en": "Prices stayed *static* all year.", "ko": "가격은 일 년 내내 *고정되어* 있었다."},
+ {"id": "b", "m": "[명] 잡음; 정전기", "en": "My hair stood up because of *static*.", "ko": "*정전기* 때문에 머리카락이 곤두섰다."}]},
+{"n":"0964","w":"crisis","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 위기, 최악의 고비", "en": "The country faced an economic *crisis* in 1997.", "ko": "그 나라는 1997년에 경제 *위기*를 맞았다."}]},
+{"n":"0965","w":"inspect","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 자세히 살피다, 점검하다; 검열하다", "en": "A mechanic *inspected* the car's brakes.", "ko": "정비사가 차의 브레이크를 *점검했다*."}]},
+{"n":"0966","w":"outweigh","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~보다 더 크다, ~을 능가하다", "en": "The benefits of exercise *outweigh* the costs.", "ko": "운동의 이점은 비용*보다 더 크다*."}]},
+{"n":"0967","w":"exotic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 외국의, 이국적인", "en": "We ate *exotic* fruits from Thailand.", "ko": "우리는 태국에서 온 *이국적인* 과일을 먹었다."}]},
+{"n":"0968","w":"tremendous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 엄청난, 막대한", "en": "The storm caused *tremendous* damage.", "ko": "폭풍은 *엄청난* 피해를 일으켰다."},
+ {"id": "b", "m": "[형] 굉장히 훌륭한", "en": "You did a *tremendous* job on the show!", "ko": "너는 그 공연을 *굉장히 훌륭하게* 해냈어!"}]},
+{"n":"0969","w":"infringe","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 위반하다, 침해하다", "en": "Copying the movie *infringes* copyright law.", "ko": "그 영화를 복제하는 것은 저작권법을 *위반한다*."}]},
+{"n":"0970","w":"despair","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 절망, 체념 / [동] 절망하다, 체념하다", "en": "He lost his job and *despaired*, but his wife said not to *despair*.", "ko": "실직하고 그는 *절망했지만*, 아내는 *절망하지* 말라고 했다."}]},
+{"n":"0971","w":"propose","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (계획·생각을) 제안하다, 제시하다; 작정하다", "en": "I *propose* that we meet on Sunday.", "ko": "일요일에 만날 것을 *제안한다*."},
+ {"id": "b", "m": "[동] 청혼하다", "en": "He *proposed* to her with a ring on the beach.", "ko": "그는 해변에서 반지를 들고 그녀에게 *청혼했다*."}]},
+{"n":"0972","w":"tangible","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 분명히 실재하는, 유형(有形)의 (↔intangible); 만질 수 있는", "en": "We need *tangible* evidence, not guesses.", "ko": "우리는 추측이 아니라 *분명히 실재하는* 증거가 필요하다."}]},
+{"n":"0973","w":"fragrance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 향기 (=scent); 향수 (=perfume)", "en": "The *fragrance* of roses filled the garden.", "ko": "장미 *향기*가 정원을 가득 채웠다."}]},
+{"n":"0974","w":"device","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 장치, 장비", "en": "A phone is a useful *device* for many tasks.", "ko": "휴대폰은 여러 일에 유용한 *장치*다."},
+ {"id": "b", "m": "[명] 방법, 방책", "en": "Rhymes are a *device* to help you remember words.", "ko": "운율은 단어를 기억하도록 돕는 *방법*이다."}]},
+{"n":"0975","w":"particle","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 아주 작은 조각, 입자; 미립자", "en": "Tiny *particles* of dust floated in the sunlight.", "ko": "아주 작은 먼지 *입자*가 햇빛 속에 떠다녔다."}]},
+{"n":"0976","w":"fleeting","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 순식간의, 잠깐 동안의 (=brief)", "en": "I caught a *fleeting* glimpse of the deer.", "ko": "나는 사슴을 *잠깐 동안* 보았다."}]},
+{"n":"0977","w":"synthetic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 합성의, 인조의 (↔natural) / [명] ((~s)) 합성물", "en": "Nylon is a *synthetic* fiber, not a natural one.", "ko": "나일론은 천연이 아닌 *합성* 섬유다."}]},
+{"n":"0978","w":"donate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 기부하다, 기증하다", "en": "She *donated* $100 to the children's hospital.", "ko": "그녀는 어린이 병원에 100달러를 *기부했다*."}]},
+{"n":"0979","w":"tame","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 길들이다, 다스리다 / [형] 길들여진 (↔wild)", "en": "He *tamed* the wild horse, and now it's *tame*.", "ko": "그는 야생마를 *길들였고*, 이제 말은 *길들여졌다*."}]},
+{"n":"0980","w":"coexist","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 동시에 존재하다, 공존하다", "en": "Lions and zebras *coexist* on the same plains.", "ko": "사자와 얼룩말은 같은 평원에 *공존한다*."}]},
+{"n":"0981","w":"equate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 동일시하다", "en": "Many people *equate* money with happiness.", "ko": "많은 사람이 돈을 행복과 *동일시한다*."}]},
+{"n":"0982","w":"drain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 물을 빼내다 / [명] 배수관", "en": "*Drain* the pasta; the water goes down the *drain*.", "ko": "파스타의 *물을 빼내라*. 물은 *배수관*으로 내려간다."},
+ {"id": "b", "m": "[동] (시간·돈·힘 등을) 빼내 가다, 소모하다", "en": "Long meetings *drain* my energy.", "ko": "긴 회의는 내 에너지를 *소모한다*."}]},
+{"n":"0983","w":"vaccine","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 백신", "en": "The flu *vaccine* protects you from getting sick.", "ko": "독감 *백신*은 병에 걸리지 않게 보호해 준다."}]},
+{"n":"0984","w":"retain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 유지하다, 보유하다 (=maintain)", "en": "Clay pots *retain* heat for a long time.", "ko": "점토 냄비는 오랫동안 열을 *유지한다*."},
+ {"id": "b", "m": "[동] 기억하다", "en": "Children *retain* new words quickly.", "ko": "아이들은 새 단어를 빨리 *기억한다*."}]},
+{"n":"0985","w":"qualify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 자격이 있다, 자격을 얻다[주다]", "en": "She *qualified* for the Olympics by winning the race.", "ko": "그녀는 경주에서 이겨 올림픽 출전 *자격을 얻었다*."},
+ {"id": "b", "m": "[동] 단서를 달다", "en": "He *qualified* his praise by adding \"but it's slow.\"", "ko": "그는 \"하지만 느려\"라는 말을 덧붙여 칭찬에 *단서를 달았다*."}]},
+{"n":"0986","w":"shallow","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 얕은", "en": "Kids can swim in the *shallow* end of the pool.", "ko": "아이들은 수영장의 *얕은* 쪽에서 수영할 수 있다."},
+ {"id": "b", "m": "[형] 얄팍한, 피상적인", "en": "He's *shallow* and only cares about looks.", "ko": "그는 *피상적이라* 외모에만 신경 쓴다."}]},
+{"n":"0987","w":"venue","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 장소, 개최지", "en": "The stadium is the *venue* for the final match.", "ko": "그 경기장이 결승전 *개최지*다."}]},
+{"n":"0988","w":"aspire","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 열망하다, 염원하다, 동경하다", "en": "She *aspires* to be a famous writer.", "ko": "그녀는 유명한 작가가 되기를 *열망한다*."}]},
+{"n":"0989","w":"devote","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 바치다, 헌신하다 (=dedicate)", "en": "He *devoted* his life to helping the poor.", "ko": "그는 가난한 사람을 돕는 데 평생을 *바쳤다*."}]},
+{"n":"0990","w":"coordinate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 조직하다, 조정하다", "en": "She *coordinated* the school festival.", "ko": "그녀는 학교 축제를 *조직했다*."},
+ {"id": "b", "m": "[동] 조화되다, 조화시키다", "en": "Your tie should *coordinate* with your shirt.", "ko": "넥타이는 셔츠와 *조화되어야* 한다."},
+ {"id": "c", "m": "[형] 동등한", "en": "\"And\" joins two *coordinate* clauses of equal rank.", "ko": "\"and\"는 같은 등급의 두 *동등한* 절을 잇는다."}]},
+{"n":"0991","w":"reclaim","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 되찾다", "en": "He *reclaimed* his lost bag at the airport.", "ko": "그는 공항에서 잃어버린 가방을 *되찾았다*."},
+ {"id": "b", "m": "[동] 매립하다; 재활용하다 (=recycle)", "en": "Land was *reclaimed* from the sea to build the airport.", "ko": "공항을 짓기 위해 바다를 *매립했다*."}]},
+{"n":"0992","w":"concentrate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (정신을) 집중하다; (한 곳에) 모으다, 집중되다", "en": "I can't *concentrate* with the TV on.", "ko": "TV가 켜져 있으면 *집중할* 수 없다."},
+ {"id": "b", "m": "[동] 농축하다", "en": "Boil the juice to *concentrate* it.", "ko": "주스를 끓여서 *농축해라*."}]},
+{"n":"0993","w":"pill","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 알약, 정제 (=tablet)", "en": "Take one *pill* after each meal.", "ko": "매 식후에 *알약* 하나를 먹어라."}]},
+{"n":"0994","w":"inscribe","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 새기다, 써넣다", "en": "Their names were *inscribed* on the stone.", "ko": "그들의 이름이 돌에 *새겨졌다*."}]},
+{"n":"0995","w":"cultivate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 경작하다, 일구다; 재배하다", "en": "Farmers *cultivate* rice in these fields.", "ko": "농부들은 이 논에서 쌀을 *재배한다*."},
+ {"id": "b", "m": "[동] (재능 등을) 양성하다", "en": "Reading helps *cultivate* good writing skills.", "ko": "독서는 좋은 글쓰기 능력을 *양성하는* 데 도움이 된다."}]},
+{"n":"0996","w":"humility","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 겸손 (=humbleness ↔arrogance)", "en": "Despite his fame, he spoke with *humility*.", "ko": "유명한데도 그는 *겸손*하게 말했다."}]},
+{"n":"0997","w":"uninterested","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 흥미가 없는, 관심이 없는, 무관심한 (↔interested)", "en": "The *uninterested* students fell asleep in class.", "ko": "*흥미가 없는* 학생들은 수업 시간에 잠들었다."}]},
+{"n":"0998","w":"disinterested","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 사심이 없는, 객관적인 (=objective)", "en": "A judge must be *disinterested*, not uninterested.", "ko": "판사는 무관심이 아니라 *사심이 없어야* 한다."}]},
+{"n":"0999","w":"intimate","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 친밀한, 친숙한; 정통한", "en": "Her initial shyness faded, and they became *intimate*.", "ko": "처음의 수줍음이 사라지고 그들은 *친밀해졌다*."},
+ {"id": "b", "m": "[형] 사적인", "en": "Don't ask about her *intimate* life.", "ko": "그녀의 *사적인* 생활에 대해 묻지 마."}]},
+{"n":"1000","w":"initial","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 처음의, 초기의", "en": "My *initial* plan failed, so I tried again.", "ko": "나의 *처음* 계획은 실패해서 다시 시도했다."},
+ {"id": "b", "m": "[명] 이름의 첫 글자, 이니셜", "en": "He wrote his *initials* \"J.K.\" on the book.", "ko": "그는 책에 자기 *이니셜* \"J.K.\"를 썼다."}]}]}

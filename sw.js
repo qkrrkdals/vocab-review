@@ -1,6 +1,6 @@
 // 예문 복습 service worker — 네트워크 우선, 실패하면 캐시
 // VERSION은 tools/build.py가 data.js 내용에 맞춰 바꿉니다.
-const VERSION = '849ac73a20';
+const VERSION = 'a256befc33';
 const CACHE = 'vocab-review-' + VERSION;
 const CORE = ['./', './index.html', './manifest.webmanifest',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png'];

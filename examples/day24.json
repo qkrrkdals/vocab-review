@@ -1,0 +1,99 @@
+{"day":24,"range":"0921–0960","words":[
+{"n":"0921","w":"upstream","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 상류로 (↔downstream)", "en": "Salmon swim *upstream* to lay their eggs.", "ko": "연어는 알을 낳으러 *상류로* 헤엄친다."}]},
+{"n":"0922","w":"enhance","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (질·가치 등을) 높이다, 향상하다", "en": "Good lighting *enhances* the beauty of a room.", "ko": "좋은 조명은 방의 아름다움을 *높인다*."}]},
+{"n":"0923","w":"vain","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 헛된, 소용없는 (=useless)", "en": "He made a *vain* attempt to catch the bus.", "ko": "그는 버스를 잡으려고 *헛된* 시도를 했다."},
+ {"id": "b", "m": "[형] 허영심이 많은 (=conceited)", "en": "She is so *vain* that she checks the mirror all day.", "ko": "그녀는 *허영심이 많아서* 하루 종일 거울을 본다."}]},
+{"n":"0924","w":"notify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 알리다, 통지하다 (=inform)", "en": "Please *notify* us if you change your address.", "ko": "주소가 바뀌면 저희에게 *알려* 주세요."}]},
+{"n":"0925","w":"decline","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 감소하다, 쇠퇴하다 / [명] 감소, 하락, 쇠퇴", "en": "The number of births has *declined* sharply.", "ko": "출생아 수가 급격히 *감소했다*."},
+ {"id": "b", "m": "[동] 거절하다", "en": "She politely *declined* his invitation.", "ko": "그녀는 그의 초대를 정중히 *거절했다*."}]},
+{"n":"0926","w":"consecutive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 연이은, 연속적인", "en": "It rained for five *consecutive* days.", "ko": "*연이은* 닷새 동안 비가 왔다."}]},
+{"n":"0927","w":"nourish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 영양분을 공급하다, 육성하다", "en": "Milk *nourishes* babies and helps them grow.", "ko": "우유는 아기에게 *영양분을 공급하고* 성장을 돕는다."},
+ {"id": "b", "m": "[동] (감정·생각 등을) 키우다", "en": "Reading *nourishes* the imagination.", "ko": "독서는 상상력을 *키운다*."}]},
+{"n":"0928","w":"modify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 변경하다, 수정하다", "en": "We *modified* the plan after the storm.", "ko": "우리는 폭풍 후 계획을 *수정했다*."},
+ {"id": "b", "m": "[동] 수식하다", "en": "Adjectives *modify* nouns, like \"red\" in \"red car.\"", "ko": "형용사는 \"red car\"의 \"red\"처럼 명사를 *수식한다*."}]},
+{"n":"0929","w":"inseparable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 뗄 수 없는, 분리할 수 없는 (↔separable)", "en": "The twins are *inseparable* and go everywhere together.", "ko": "그 쌍둥이는 *뗄 수 없는* 사이라 어디든 함께 간다."}]},
+{"n":"0930","w":"sewage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 하수, 오물", "en": "Untreated *sewage* was dumped into the river.", "ko": "처리되지 않은 *하수*가 강에 버려졌다."}]},
+{"n":"0931","w":"mastery","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 숙달, 통달 (=command)", "en": "Her *mastery* of English got her the job.", "ko": "그녀의 영어 *숙달*이 그녀에게 일자리를 얻게 해 주었다."},
+ {"id": "b", "m": "[명] 지배(력)", "en": "The two empires fought for *mastery* of the sea.", "ko": "두 제국은 바다의 *지배권*을 두고 싸웠다."}]},
+{"n":"0932","w":"contrary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 반대의 / [명] ((the)) 반대되는 것", "en": "He's not lazy; on the *contrary*, he works very hard.", "ko": "그는 게으르지 않다. *반대로* 매우 열심히 일한다."}]},
+{"n":"0933","w":"makeup","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 화장, 분장", "en": "She put on *makeup* before the party.", "ko": "그녀는 파티 전에 *화장*을 했다."},
+ {"id": "b", "m": "[명] 구성; 기질", "en": "The *makeup* of the class is half boys, half girls.", "ko": "그 반의 *구성*은 절반이 남학생, 절반이 여학생이다."}]},
+{"n":"0934","w":"figurative","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 비유적인 (↔literal)", "en": "\"A heart of stone\" is a *figurative* expression.", "ko": "\"돌 같은 마음\"은 *비유적인* 표현이다."}]},
+{"n":"0935","w":"reproduce","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 번식하다", "en": "Rabbits *reproduce* very quickly.", "ko": "토끼는 매우 빠르게 *번식한다*."},
+ {"id": "b", "m": "[동] 복사하다; 재생하다, 다시 만들어 내다", "en": "No one could *reproduce* the results of his experiment.", "ko": "아무도 그의 실험 결과를 *다시 만들어 낼* 수 없었다."}]},
+{"n":"0936","w":"intersection","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 교차로, 교차 지점", "en": "Turn left at the next *intersection*.", "ko": "다음 *교차로*에서 좌회전해라."}]},
+{"n":"0937","w":"cram","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 밀어 넣다, 잔뜩 들어가다", "en": "He *crammed* all his clothes into one bag.", "ko": "그는 옷을 전부 가방 하나에 *밀어 넣었다*."},
+ {"id": "b", "m": "[동] 벼락치기 공부를 하다", "en": "She *crammed* all night for the exam.", "ko": "그녀는 시험 때문에 밤새 *벼락치기 공부를 했다*."}]},
+{"n":"0938","w":"devastate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 황폐시키다, 완전히 파괴하다", "en": "The earthquake *devastated* the whole city.", "ko": "지진이 도시 전체를 *완전히 파괴했다*."},
+ {"id": "b", "m": "[동] 엄청난 충격을 주다", "en": "The news of his death *devastated* his family.", "ko": "그의 사망 소식은 가족에게 *엄청난 충격을 주었다*."}]},
+{"n":"0939","w":"philosophy","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 철학", "en": "Socrates is the father of Western *philosophy*.", "ko": "소크라테스는 서양 *철학*의 아버지다."},
+ {"id": "b", "m": "[명] 인생관, 인생 철학", "en": "My *philosophy* is to enjoy every day.", "ko": "내 *인생관*은 매일을 즐기는 것이다."}]},
+{"n":"0940","w":"hatch","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 부화하다, 부화시키다", "en": "Three chicks *hatched* from the eggs this morning.", "ko": "오늘 아침 알에서 병아리 세 마리가 *부화했다*."},
+ {"id": "b", "m": "[동] (음모·계획 등을) 꾸미다", "en": "The prisoners *hatched* a plan to escape.", "ko": "죄수들은 탈출 계획을 *꾸몄다*."},
+ {"id": "c", "m": "[명] 출입구", "en": "The sailor climbed through the *hatch* onto the deck.", "ko": "선원은 *출입구*를 통해 갑판으로 올라갔다."}]},
+{"n":"0941","w":"reframe","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 다시 구성하다; 사진을 새로운 액자에 넣다", "en": "Try to *reframe* failure as a chance to learn.", "ko": "실패를 배울 기회로 *다시 구성해* 보아라."}]},
+{"n":"0942","w":"literally","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 문자 그대로, 말 그대로; 실제로", "en": "Don't take his joke *literally*.", "ko": "그의 농담을 *문자 그대로* 받아들이지 마."}]},
+{"n":"0943","w":"illustrate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (예시를 들어) 설명하다, 분명히 보여주다", "en": "The teacher *illustrated* the rule with an example.", "ko": "선생님은 예를 들어 그 규칙을 *설명하셨다*."},
+ {"id": "b", "m": "[동] 삽화를 넣다", "en": "The children's book is *illustrated* with cute animals.", "ko": "그 동화책에는 귀여운 동물 *삽화가 들어* 있다."}]},
+{"n":"0944","w":"systematize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 체계화하다, 조직화하다 (=organize)", "en": "We need to *systematize* our files so we can find them.", "ko": "파일을 찾을 수 있도록 *체계화해야* 한다."}]},
+{"n":"0945","w":"drought","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 가뭄", "en": "No rain fell for months, causing a severe *drought*.", "ko": "몇 달간 비가 오지 않아 심한 *가뭄*이 들었다."}]},
+{"n":"0946","w":"contact","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 연락; 접촉 / [동] 연락하다", "en": "Please *contact* me by email.", "ko": "이메일로 저에게 *연락해* 주세요."},
+ {"id": "b", "m": "[명] 연줄", "en": "He has *contacts* in the movie business.", "ko": "그는 영화계에 *연줄*이 있다."}]},
+{"n":"0947","w":"reconcile","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 화해시키다", "en": "The teacher *reconciled* the two friends after their fight.", "ko": "선생님은 싸운 두 친구를 *화해시켰다*."},
+ {"id": "b", "m": "[동] (두 가지 이상의 생각을) 조화시키다, 일치시키다", "en": "It's hard to *reconcile* work and family life.", "ko": "일과 가정생활을 *조화시키기*는 어렵다."}]},
+{"n":"0948","w":"elicit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (반응을) 이끌어내다", "en": "His joke *elicited* loud laughter from the crowd.", "ko": "그의 농담은 관중에게서 큰 웃음을 *이끌어냈다*."}]},
+{"n":"0949","w":"monetary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 통화의, 화폐의; 금전(상)의, 재정(상)의", "en": "The euro is the *monetary* unit of France.", "ko": "유로는 프랑스의 *화폐* 단위다."}]},
+{"n":"0950","w":"shortage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 부족, 결핍 (=lack)", "en": "There is a *shortage* of water in summer.", "ko": "여름에는 물 *부족*이 있다."}]},
+{"n":"0951","w":"veil","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 베일, 면사포 / [동] 베일을 씌우다, 가리다", "en": "The bride wore a white *veil*.", "ko": "신부는 흰 *면사포*를 썼다."}]},
+{"n":"0952","w":"kinship","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 친족(임), 친족 관계", "en": "*Kinship* ties are strong in that village.", "ko": "그 마을에서는 *친족 관계*의 유대가 강하다."},
+ {"id": "b", "m": "[명] 연대감", "en": "I feel a *kinship* with other students from my town.", "ko": "나는 같은 동네 출신 학생들에게 *연대감*을 느낀다."}]},
+{"n":"0953","w":"describe","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 말하다, 서술하다, 묘사하다", "en": "Can you *describe* the man who took your bag?", "ko": "네 가방을 가져간 남자를 *묘사할* 수 있니?"}]},
+{"n":"0954","w":"competence","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 능력, 능숙도, 역량 (↔incompetence)", "en": "Nobody doubts her *competence* as a doctor.", "ko": "아무도 의사로서의 그녀의 *역량*을 의심하지 않는다."}]},
+{"n":"0955","w":"envision","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 마음속에 그리다, 구상하다 (=envisage)", "en": "He *envisions* a world without hunger.", "ko": "그는 굶주림 없는 세상을 *마음속에 그린다*."}]},
+{"n":"0956","w":"empower","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~에게 권한을 주다, 힘을 갖게 하다 (↔disempower)", "en": "Education *empowers* women to change their lives.", "ko": "교육은 여성들이 삶을 바꿀 *힘을 갖게 한다*."}]},
+{"n":"0957","w":"electronic","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 전자의; 전자 공학의", "en": "My *electronic* devices stopped when the electrical power went out.", "ko": "전력이 나가자 내 *전자* 기기들이 멈췄다."}]},
+{"n":"0958","w":"electrical","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 전기의; 전기를 이용하는", "en": "A storm caused the *electrical* power failure.", "ko": "폭풍이 *전기* 정전을 일으켰다."}]},
+{"n":"0959","w":"absolute","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 절대적인", "en": "Kings once had *absolute* power, not relative power.", "ko": "왕은 한때 상대적인 권력이 아닌 *절대적인* 권력을 가졌다."},
+ {"id": "b", "m": "[형] 완전한, 완벽한; 완전, 순", "en": "The party was an *absolute* disaster.", "ko": "그 파티는 *완전한* 재앙이었다."}]},
+{"n":"0960","w":"relative","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 상대적인, 비교 상의; ((to)) 관련된", "en": "Size is *relative*; an ant is big to a germ.", "ko": "크기는 *상대적이다*. 개미도 세균에게는 크다."},
+ {"id": "b", "m": "[명] 친척; (동식물의) 동족", "en": "All my *relatives* came to my wedding.", "ko": "내 *친척*들이 모두 내 결혼식에 왔다."}]}]}
