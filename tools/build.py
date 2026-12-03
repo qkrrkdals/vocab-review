@@ -10,7 +10,7 @@
 - 단어마다 예문 1개 이상, 예문마다 id(영소문자·숫자)·m(그 예문의 뜻, [품사] 포함)·en·ko 빈칸 없음, id는 단어 안에서 중복 금지
 - 영어 예문에 *표제어*(또는 활용형) 강조, 해석에 *뜻* 강조, 별표 짝
 경고(빌드는 됨, 고치는 게 좋음)
-- 영어 예문이 13단어 초과 (목표 10단어 안팎)
+- 영어 예문이 75자 초과(별표 제외) — 폰(390px)에서 2줄을 넘기지 않기, 짧을수록 좋음
 - 한 단어 예문 4개 이상 (원칙 3개 이하)
 - 해석의 강조가 그 예문의 뜻(m)과 안 겹침 (해석은 뜻 그대로)
 - 뜻(m)이 교재 뜻과 안 겹침
@@ -32,7 +32,7 @@ OUT = ROOT / "data.js"
 SW = ROOT / "sw.js"
 
 STAR = re.compile(r"\*([^*]+)\*")
-MAX_WORDS = 13
+MAX_CHARS = 75   # 별표 뺀 글자 수. 폰(390px)에서 영어 예문 2줄 이내
 
 
 def emphasis_ok(token, word, irregular):
@@ -136,9 +136,9 @@ def main():
                     warns.append(f"{etag}: 해석 강조 {kstars} 가 뜻(m) '{mm}' 과 안 겹침 — 뜻 그대로 쓰기")
                 if en.count("*") % 2 or ko.count("*") % 2:
                     errors.append(f"{etag}: 별표(*) 짝이 맞지 않음")
-                nwords = len(re.findall(r"[A-Za-z0-9'’-]+", en))
-                if nwords > MAX_WORDS:
-                    warns.append(f"{etag}: 영어 {nwords}단어 — {MAX_WORDS}단어 이하로 줄이기")
+                nchars = len(en.replace("*", ""))
+                if nchars > MAX_CHARS:
+                    warns.append(f"{etag}: 영어 {nchars}자 — {MAX_CHARS}자 이하로 줄이기 (폰에서 3줄 금지)")
                 out_ex.append({"k": f"{rw['n']}-{eid}", "m": mm, "en": en, "ko": ko})
             # ((전치사)) 사용
             for prep in re.findall(r"\(\(([a-z/ ]+)\)\)", rw["mean"]):

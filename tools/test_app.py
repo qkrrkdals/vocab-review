@@ -254,6 +254,30 @@ def features(p, name, opts):
     b.close()
 
 
+def line_check(p):
+    print("[phone] 영어 예문 줄 수 (390px, 모든 DAY)")
+    b = p.chromium.launch()
+    page = b.new_context(**DEVICES["phone"]).new_page()
+    page.goto(BASE)
+    page.wait_for_selector("#home:not(.hidden) .day")
+    decks = page.eval_on_selector_all(".day", "ds => ds.map(d => d.dataset.deck)")
+    worst, bad = 0, []
+    for dk in decks:
+        page.select_option("#deckSel", dk) if page.locator("#study:not(.hidden)").count() else page.locator(f'.day[data-deck="{dk}"]').click()
+        page.wait_for_selector("#study:not(.hidden)")
+        page.wait_for_function(f"document.getElementById('deckSel').value === '{dk}'")
+        res = page.evaluate("""() => Array.from(document.querySelectorAll('#list .en')).map(e => {
+            const lh = parseFloat(getComputedStyle(e).lineHeight);
+            return [Math.round(e.getBoundingClientRect().height / lh), e.textContent, e.closest('.ex').dataset.k];
+        })""")
+        for n, t, k in res:
+            worst = max(worst, n)
+            if n >= 3:
+                bad.append(f"{dk} {k} {n}줄: {t}")
+    check(not bad, f"{len(decks)}개 DAY 영어 예문 모두 2줄 이내 (최대 {worst}줄)" + ("" if not bad else f" — {bad[:10]}"))
+    b.close()
+
+
 def wait_remote(page, store, cond, timeout=6):
     end, r = time.time() + timeout, {}
     while time.time() < end:
@@ -331,6 +355,7 @@ def sync_test(p):
 with sync_playwright() as p:
     for n, o in DEVICES.items():
         flow(p, n, o)
+    line_check(p)
     features(p, "phone", DEVICES["phone"])
     features(p, "tablet", DEVICES["tablet"])
     try:
