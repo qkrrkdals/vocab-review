@@ -1,0 +1,95 @@
+{"day":16,"range":"0601–0640","words":[
+{"n":"0601","w":"aquarium","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수족관", "en": "We saw sharks and turtles at the *aquarium*.", "ko": "우리는 *수족관*에서 상어와 거북을 보았다."}]},
+{"n":"0602","w":"respond","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 응답하다", "en": "She didn't *respond* to my text message.", "ko": "그녀는 내 문자에 *응답하지* 않았다."},
+ {"id": "b", "m": "[동] 반응하다 (=react)", "en": "The patient *responded* well to the new medicine.", "ko": "환자는 새 약에 잘 *반응했다*."}]},
+{"n":"0603","w":"automate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (일을) 자동화하다", "en": "The factory *automated* its work, so robots now do most of it.", "ko": "그 공장은 작업을 *자동화해서* 이제 로봇이 대부분을 한다."}]},
+{"n":"0604","w":"convey","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (생각·감정 등을) 전달하다", "en": "Her smile *conveyed* her thanks better than words.", "ko": "그녀의 미소는 말보다 고마움을 더 잘 *전달했다*."},
+ {"id": "b", "m": "[동] 실어 나르다, 운반하다", "en": "Pipes *convey* water from the lake to the city.", "ko": "관이 호수에서 도시로 물을 *실어 나른다*."}]},
+{"n":"0605","w":"predict","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 예측하다, 예보하다 (=foretell)", "en": "Experts *predict* heavy snow this weekend.", "ko": "전문가들은 이번 주말에 폭설을 *예보한다*."}]},
+{"n":"0606","w":"counteract","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (악영향에) 대항하다, 상쇄하다, (효력을) 중화하다", "en": "Drink water to *counteract* the salty food.", "ko": "짠 음식을 *상쇄하려면* 물을 마셔라."}]},
+{"n":"0607","w":"devise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 생각해 내다, 고안하다", "en": "Engineers *devised* a new way to clean the ocean.", "ko": "엔지니어들은 바다를 청소하는 새로운 방법을 *고안했다*."}]},
+{"n":"0608","w":"complete","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 완료하다, 끝내다 / [형] 완료된", "en": "I *completed* the puzzle, and now it's *complete*.", "ko": "나는 퍼즐을 *끝냈고*, 이제 *완료되었다*."},
+ {"id": "b", "m": "[형] 완전한, 완벽한", "en": "The party was a *complete* surprise to her.", "ko": "그 파티는 그녀에게 *완전한* 놀라움이었다."}]},
+{"n":"0609","w":"faith","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 믿음, 신뢰", "en": "I have *faith* in you; I know you can do it.", "ko": "나는 너에 대한 *믿음*이 있어. 네가 해낼 거라는 걸 알아."}]},
+{"n":"0610","w":"customize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 주문 제작하다", "en": "You can *customize* your sneakers with your name.", "ko": "운동화에 이름을 넣어 *주문 제작할* 수 있다."}]},
+{"n":"0611","w":"committee","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 위원회", "en": "A *committee* of five teachers chose the winner.", "ko": "교사 다섯 명으로 이루어진 *위원회*가 우승자를 뽑았다."}]},
+{"n":"0612","w":"mechanism","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (기계) 장치", "en": "The clock's *mechanism* is made of tiny gears.", "ko": "그 시계의 *장치*는 아주 작은 톱니바퀴로 되어 있다."},
+ {"id": "b", "m": "[명] 방식, 메커니즘; (생물의) 기제(機制), 구조", "en": "Sweating is the body's *mechanism* for cooling down.", "ko": "땀은 몸을 식히는 신체의 *기제*다."}]},
+{"n":"0613","w":"advocate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 지지하다, 옹호하다 / [명] 지지자, 옹호자", "en": "She *advocates* free school meals and is a strong *advocate* for kids.", "ko": "그녀는 무상 급식을 *지지하며* 아이들의 강력한 *옹호자*다."}]},
+{"n":"0614","w":"questionable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 의심스러운, 미심쩍은 (=debatable)", "en": "His story sounds *questionable*; I don't believe it.", "ko": "그의 이야기는 *의심스럽다*. 나는 믿지 않는다."}]},
+{"n":"0615","w":"imply","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 암시하다, 시사하다 (=suggest); 넌지시 나타내다", "en": "Her silence *implied* that she disagreed.", "ko": "그녀의 침묵은 반대한다는 것을 *암시했다*."}]},
+{"n":"0616","w":"impose","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (세금·의무 등을) 지우다, 부과하다", "en": "The government *imposed* a new tax on sugar.", "ko": "정부는 설탕에 새로운 세금을 *부과했다*."},
+ {"id": "b", "m": "[동] 강요하다", "en": "Don't *impose* your opinions on others.", "ko": "다른 사람에게 네 의견을 *강요하지* 마라."}]},
+{"n":"0617","w":"gigantic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 거대한 (=enormous, huge)", "en": "A *gigantic* wave hit the small boat.", "ko": "*거대한* 파도가 작은 배를 덮쳤다."}]},
+{"n":"0618","w":"pesticide","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 농약, 살충제 (=insecticide)", "en": "Farmers spray *pesticides* to kill insects on crops.", "ko": "농부들은 작물의 곤충을 죽이려고 *살충제*를 뿌린다."}]},
+{"n":"0619","w":"construct","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 건설하다", "en": "They *constructed* a new bridge over the river.", "ko": "그들은 강 위에 새 다리를 *건설했다*."},
+ {"id": "b", "m": "[동] 구성하다", "en": "*Construct* a sentence using these three words.", "ko": "이 세 단어를 써서 문장을 *구성해라*."}]},
+{"n":"0620","w":"chronic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 만성적인 (↔acute)", "en": "He has had *chronic* back pain for ten years.", "ko": "그는 10년 동안 *만성적인* 허리 통증을 앓았다."}]},
+{"n":"0621","w":"oversee","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (작업을) 감독하다 (=supervise)", "en": "A manager *oversees* the workers on the building site.", "ko": "관리자가 건설 현장의 노동자들을 *감독한다*."}]},
+{"n":"0622","w":"vessel","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (대형) 선박", "en": "The fishing *vessel* returned to port at dawn.", "ko": "그 고기잡이 *선박*은 새벽에 항구로 돌아왔다."},
+ {"id": "b", "m": "[명] 혈관", "en": "Blood *vessels* carry blood around the body.", "ko": "*혈관*은 온몸으로 피를 실어 나른다."},
+ {"id": "c", "m": "[명] (액체를 담는) 그릇, 용기", "en": "Water was kept in clay *vessels*.", "ko": "물은 진흙 *그릇*에 보관되었다."}]},
+{"n":"0623","w":"appreciate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 감사하다", "en": "I really *appreciate* your help.", "ko": "도와주셔서 정말 *감사합니다*."},
+ {"id": "b", "m": "[동] 이해하다, 인식하다; 진가를 알아보다, 인정하다", "en": "You'll *appreciate* classical music more as you get older.", "ko": "나이가 들수록 클래식 음악의 *진가를 더 알아볼* 것이다."}]},
+{"n":"0624","w":"sprint","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 전력 질주하다 / [명] 단거리 경주, 전력 질주", "en": "He *sprinted* to catch the bus.", "ko": "그는 버스를 잡으려고 *전력 질주했다*."}]},
+{"n":"0625","w":"scent","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 향기, 냄새 / [동] 냄새를 맡다", "en": "The dog followed the *scent* of the rabbit.", "ko": "개는 토끼의 *냄새*를 따라갔다."},
+ {"id": "b", "m": "[동] (비밀 등을) 눈치채다", "en": "The reporter *scented* a big story.", "ko": "그 기자는 큰 기삿거리를 *눈치챘다*."}]},
+{"n":"0626","w":"instruction","confusable":false,"ex":[
+ {"id": "a", "m": "[명] ((~s)) 설명(서); 지시 (=order)", "en": "Read the *instructions* before using the machine.", "ko": "기계를 쓰기 전에 *설명서*를 읽어라."},
+ {"id": "b", "m": "[명] 가르침, 교육", "en": "The students get *instruction* in math and science.", "ko": "학생들은 수학과 과학 *교육*을 받는다."}]},
+{"n":"0627","w":"dismiss","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 무시하다, 일축하다", "en": "He *dismissed* my idea as silly.", "ko": "그는 내 생각을 바보 같다고 *일축했다*."},
+ {"id": "b", "m": "[동] 해고하다", "en": "The company *dismissed* ten workers.", "ko": "그 회사는 노동자 열 명을 *해고했다*."},
+ {"id": "c", "m": "[동] 해산시키다", "en": "The teacher *dismissed* the class early.", "ko": "선생님은 수업을 일찍 *해산시켰다*."}]},
+{"n":"0628","w":"hatred","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 혐오, 증오 (↔love)", "en": "War often grows from *hatred* between groups.", "ko": "전쟁은 흔히 집단 간 *증오*에서 자라난다."}]},
+{"n":"0629","w":"conceive","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 상상하다; 생각해내다, 고안하다", "en": "Steve Jobs *conceived* the idea of a phone without buttons.", "ko": "스티브 잡스는 버튼 없는 전화기라는 생각을 *고안했다*."}]},
+{"n":"0630","w":"informal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 비공식적인 (↔formal)", "en": "The two leaders had an *informal* meeting over lunch.", "ko": "두 지도자는 점심을 먹으며 *비공식적인* 만남을 가졌다."},
+ {"id": "b", "m": "[형] 격식을 차리지 않는, 편안한", "en": "Wear *informal* clothes; it's just a family party.", "ko": "*격식을 차리지 않는* 옷을 입어. 그냥 가족 파티야."}]},
+{"n":"0631","w":"commonsense","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 상식적인, 양식 있는", "en": "Locking your door at night is a *commonsense* rule.", "ko": "밤에 문을 잠그는 것은 *상식적인* 규칙이다."}]},
+{"n":"0632","w":"spectacle","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (인상적인) 장관, 광경; 구경거리, 행사", "en": "The fireworks were an amazing *spectacle*.", "ko": "불꽃놀이는 놀라운 *장관*이었다."}]},
+{"n":"0633","w":"prior","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (시간·순서가) 전의, 사전의 (=previous); (~보다) 우선하는", "en": "You need *prior* experience to get this job.", "ko": "이 일자리를 얻으려면 *사전* 경력이 필요하다."}]},
+{"n":"0634","w":"offspring","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 자식; (동물의) 새끼", "en": "A cat can have many *offspring* each year.", "ko": "고양이는 해마다 *새끼*를 많이 낳을 수 있다."}]},
+{"n":"0635","w":"paralyze","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 마비시키다; 무력하게 만들다", "en": "The snake's poison *paralyzes* its prey.", "ko": "그 뱀의 독은 먹이를 *마비시킨다*."}]},
+{"n":"0636","w":"polish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 광나게 닦다, 다듬다 / [명] 광택제", "en": "He *polished* his shoes with black *polish*.", "ko": "그는 검은 *광택제*로 구두를 *광나게 닦았다*."}]},
+{"n":"0637","w":"imaginary","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 상상의, 가상의", "en": "My little sister has an *imaginary* friend.", "ko": "내 여동생에게는 *상상의* 친구가 있다."}]},
+{"n":"0638","w":"imaginable","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 상상할 수 있는 (↔unimaginable)", "en": "They talk about every topic *imaginable*.", "ko": "그들은 *상상할 수 있는* 모든 주제로 이야기한다."}]},
+{"n":"0639","w":"stationary","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 움직이지 않는, 정지된", "en": "The car hit a *stationary* truck.", "ko": "그 차는 *정지된* 트럭을 들이받았다."}]},
+{"n":"0640","w":"stationery","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 문방구, 문구류", "en": "The truck was full of *stationery* like pens and paper.", "ko": "그 트럭에는 펜과 종이 같은 *문구류*가 가득했다."}]}]}

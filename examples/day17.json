@@ -1,0 +1,102 @@
+{"day":17,"range":"0641–0680","words":[
+{"n":"0641","w":"urgent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 긴박한, 다급한", "en": "The patient needs *urgent* surgery right now.", "ko": "그 환자는 지금 당장 *긴박한* 수술이 필요하다."}]},
+{"n":"0642","w":"catastrophe","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 재앙, 참사 (=disaster)", "en": "The oil spill was a *catastrophe* for sea life.", "ko": "그 기름 유출은 바다 생물에게 *재앙*이었다."}]},
+{"n":"0643","w":"outrage","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 격분하게 만들다 / [명] 격분, 격노", "en": "The unfair decision *outraged* fans, who shouted in *outrage*.", "ko": "불공정한 판정이 팬들을 *격분하게 만들었고*, 그들은 *격분*해서 소리쳤다."},
+ {"id": "b", "m": "[명] 잔인무도한 일", "en": "Killing innocent people is an *outrage*.", "ko": "무고한 사람을 죽이는 것은 *잔인무도한 일*이다."}]},
+{"n":"0644","w":"hypothesis","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 가설 (=theory)", "en": "Scientists tested the *hypothesis* with an experiment.", "ko": "과학자들은 실험으로 그 *가설*을 검증했다."}]},
+{"n":"0645","w":"chief","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 주요한, 주된 (=main)", "en": "Rice is the *chief* food in Asia.", "ko": "쌀은 아시아의 *주된* 식량이다."},
+ {"id": "b", "m": "[형] (직급 등이) 최고위의 / [명] 장(長), 우두머리", "en": "The fire *chief* gave orders to his team.", "ko": "소방대의 *우두머리*가 대원들에게 명령을 내렸다."}]},
+{"n":"0646","w":"tyrant","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 폭군, 독재자 (=dictator)", "en": "The cruel *tyrant* ruled the country by fear.", "ko": "그 잔인한 *폭군*은 공포로 나라를 다스렸다."}]},
+{"n":"0647","w":"substance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 물질 (=material)", "en": "Water is the most common *substance* on Earth.", "ko": "물은 지구에서 가장 흔한 *물질*이다."},
+ {"id": "b", "m": "[명] 실체; 요지, 본질", "en": "His speech was long but had little *substance*.", "ko": "그의 연설은 길었지만 *요지*가 거의 없었다."}]},
+{"n":"0648","w":"harvest","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수확물; 수확, 추수(기) / [동] 수확하다, 거둬들이다", "en": "Farmers *harvested* the rice; it was a good *harvest*.", "ko": "농부들은 벼를 *수확했고*, 풍성한 *수확물*이었다."}]},
+{"n":"0649","w":"potent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 강력한, 효력이 뛰어난 (↔impotent)", "en": "This is a *potent* drug, so take only one pill.", "ko": "이것은 *강력한* 약이니 한 알만 먹어라."}]},
+{"n":"0650","w":"neglect","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 방치하다, 돌보지 않다 / [명] 방치", "en": "The dog was sick from *neglect*; no one fed it.", "ko": "그 개는 *방치*로 병들었다. 아무도 먹이를 주지 않았다."},
+ {"id": "b", "m": "[동] 소홀히 하다, 경시하다 / [명] 소홀, 경시", "en": "Don't *neglect* your health for work.", "ko": "일 때문에 건강을 *소홀히 하지* 마라."}]},
+{"n":"0651","w":"encourage","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 용기를 주다, 격려하다", "en": "My coach *encouraged* me when I wanted to quit.", "ko": "내가 그만두고 싶었을 때 코치가 나를 *격려했다*."},
+ {"id": "b", "m": "[동] 장려하다, 권장하다", "en": "The city *encourages* people to ride bikes.", "ko": "시는 사람들에게 자전거 타기를 *권장한다*."}]},
+{"n":"0652","w":"archive","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기록 보관소 / [동] 기록 보관소에 보관하다", "en": "Old newspapers are kept in the library *archive*.", "ko": "옛 신문들은 도서관 *기록 보관소*에 보관되어 있다."}]},
+{"n":"0653","w":"utilitarian","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 실용적인", "en": "The kitchen is plain and *utilitarian*, with no decorations.", "ko": "그 부엌은 장식 없이 수수하고 *실용적이다*."},
+ {"id": "b", "m": "[형] 공리주의의", "en": "*Utilitarian* thinkers seek the greatest happiness for the most people.", "ko": "*공리주의의* 사상가들은 최대 다수의 최대 행복을 추구한다."}]},
+{"n":"0654","w":"phenomenon","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 현상", "en": "Rainbows are a natural *phenomenon*.", "ko": "무지개는 자연 *현상*이다."},
+ {"id": "b", "m": "[명] 경이로운 것", "en": "The young singer became a global *phenomenon*.", "ko": "그 어린 가수는 세계적으로 *경이로운 존재*가 되었다."}]},
+{"n":"0655","w":"disgust","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 혐오감을 주다, 역겹게 하다 / [명] 혐오감, 역겨움, 메스꺼움", "en": "The smell of rotten fish *disgusted* everyone.", "ko": "썩은 생선 냄새가 모두를 *역겹게 했다*."}]},
+{"n":"0656","w":"revolve","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (축을 중심으로) 돌다, 돌리다, 회전하다, 회전시키다", "en": "The Earth *revolves* around the Sun.", "ko": "지구는 태양 주위를 *회전한다*."}]},
+{"n":"0657","w":"contour","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 윤곽", "en": "I traced the *contour* of the leaf with a pencil.", "ko": "나는 연필로 그 잎의 *윤곽*을 따라 그렸다."},
+ {"id": "b", "m": "[명] 등고선", "en": "*Contour* lines on the map show how high the hills are.", "ko": "지도의 *등고선*은 언덕이 얼마나 높은지 보여 준다."}]},
+{"n":"0658","w":"realize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 깨닫다, 인식하다", "en": "I *realized* I had left my keys at home.", "ko": "나는 열쇠를 집에 두고 왔다는 걸 *깨달았다*."},
+ {"id": "b", "m": "[동] 실현하다, 달성하다 (=achieve)", "en": "She finally *realized* her dream of opening a bakery.", "ko": "그녀는 마침내 빵집을 여는 꿈을 *실현했다*."}]},
+{"n":"0659","w":"sensation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 감각, 느낌", "en": "I had a burning *sensation* in my throat.", "ko": "목에 타는 듯한 *느낌*이 들었다."},
+ {"id": "b", "m": "[명] 센세이션, 선풍적인 관심", "en": "The new phone caused a *sensation* around the world.", "ko": "새 휴대폰은 전 세계에 *센세이션*을 일으켰다."}]},
+{"n":"0660","w":"posture","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 자세, 태도", "en": "Sitting up straight is good *posture*.", "ko": "똑바로 앉는 것이 좋은 *자세*다."}]},
+{"n":"0661","w":"curse","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 욕 / [동] 욕하다 (=swear)", "en": "He *cursed* loudly when he hit his toe.", "ko": "그는 발가락을 찧자 큰 소리로 *욕했다*."},
+ {"id": "b", "m": "[명] 저주 / [동] 저주하다", "en": "In the story, a witch put a *curse* on the princess.", "ko": "이야기 속에서 마녀가 공주에게 *저주*를 걸었다."}]},
+{"n":"0662","w":"prohibit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 금지하다, ~하지 못하게 하다 (=ban, forbid)", "en": "Smoking is *prohibited* in all public buildings.", "ko": "모든 공공건물에서 흡연이 *금지되어* 있다."}]},
+{"n":"0663","w":"inward","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 마음속의 (↔outward) / [부] 마음속으로", "en": "She smiled, but *inward* fear filled her.", "ko": "그녀는 웃었지만 *마음속의* 두려움이 그녀를 채웠다."},
+ {"id": "b", "m": "[형] 안쪽으로 향한 (↔outward) / [부] 안쪽으로, 내부로", "en": "The door opens *inward*, so push it.", "ko": "그 문은 *안쪽으로* 열리니 밀어라."}]},
+{"n":"0664","w":"exclude","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 제외하다, 배제하다 (↔include); (참여·출입 등을) 막다", "en": "The price *excludes* tax, so you'll pay more.", "ko": "그 가격은 세금을 *제외해서* 더 내게 된다."}]},
+{"n":"0665","w":"explore","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 탐험하다, 탐사하다", "en": "We *explored* the cave with flashlights.", "ko": "우리는 손전등을 들고 동굴을 *탐험했다*."},
+ {"id": "b", "m": "[동] 탐구하다", "en": "The class *explored* different ideas about happiness.", "ko": "그 수업은 행복에 관한 다양한 생각을 *탐구했다*."}]},
+{"n":"0666","w":"flourish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 번영하다, 번창하다 (=thrive); 잘 자라다", "en": "Roses *flourish* in sunny, warm gardens.", "ko": "장미는 햇볕이 잘 드는 따뜻한 정원에서 *잘 자란다*."}]},
+{"n":"0667","w":"leisurely","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 한가한 / [부] 느긋하게", "en": "We took a *leisurely* walk along the beach.", "ko": "우리는 해변을 따라 *한가한* 산책을 했다."}]},
+{"n":"0668","w":"straightforward","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 간단한, 쉬운 (↔complicated)", "en": "The instructions were *straightforward*, so I finished fast.", "ko": "설명이 *간단해서* 나는 빨리 끝냈다."},
+ {"id": "b", "m": "[형] 솔직한", "en": "He gave me a *straightforward* answer: \"No.\"", "ko": "그는 나에게 \"아니\"라고 *솔직한* 대답을 했다."}]},
+{"n":"0669","w":"progress","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 진보, 발달 / [동] 진보하다, 발달하다", "en": "Your English has *progressed*; I see real *progress*.", "ko": "네 영어가 *발달했구나*. 정말 *진보*가 보여."},
+ {"id": "b", "m": "[명] 진행 / [동] 진행되다", "en": "As the night *progressed*, it got colder.", "ko": "밤이 *진행될수록* 더 추워졌다."}]},
+{"n":"0670","w":"margin","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 여백; 가장자리, 끝", "en": "Write your notes in the *margin* of the page.", "ko": "페이지 *여백*에 메모를 써라."},
+ {"id": "b", "m": "[명] (득표 등의) 차이", "en": "She won the election by a small *margin*.", "ko": "그녀는 근소한 *차이*로 선거에서 이겼다."},
+ {"id": "c", "m": "[명] 이윤", "en": "The shop sells cheap items with low profit *margins*.", "ko": "그 가게는 *이윤*이 적은 싼 물건을 판다."}]},
+{"n":"0671","w":"itinerary","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 여행 일정표, 여행 계획", "en": "Our *itinerary* includes three days in Rome.", "ko": "우리 *여행 일정표*에는 로마에서의 3일이 들어 있다."}]},
+{"n":"0672","w":"fascinating","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 매력적인, 흥미로운", "en": "The documentary about whales was *fascinating*.", "ko": "고래에 관한 다큐멘터리는 *흥미로웠다*."}]},
+{"n":"0673","w":"intermediate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 중급의 / [명] 중급자", "en": "She is taking an *intermediate* Spanish class.", "ko": "그녀는 *중급* 스페인어 수업을 듣고 있다."},
+ {"id": "b", "m": "[형] 중간의", "en": "A tadpole is an *intermediate* stage between egg and frog.", "ko": "올챙이는 알과 개구리 사이의 *중간* 단계다."}]},
+{"n":"0674","w":"reign","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 통치 기간 / [동] 다스리다, 군림하다", "en": "Queen Victoria *reigned* for 63 years, a long *reign*.", "ko": "빅토리아 여왕은 63년간 *다스렸는데*, 긴 *통치 기간*이었다."}]},
+{"n":"0675","w":"manipulate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (부정하게) 조작하다, 조종하다", "en": "He *manipulated* the data to hide his mistake.", "ko": "그는 실수를 숨기려고 데이터를 *조작했다*."},
+ {"id": "b", "m": "[동] 잘 다루다", "en": "Surgeons *manipulate* tiny tools with great skill.", "ko": "외과 의사는 아주 작은 도구를 능숙하게 *잘 다룬다*."}]},
+{"n":"0676","w":"apparatus","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기구, 장치 (=equipment)", "en": "Divers carry breathing *apparatus* under the water.", "ko": "잠수부들은 물속에서 호흡 *장치*를 가지고 다닌다."},
+ {"id": "b", "m": "[명] (정부 등의) 조직체", "en": "The whole state *apparatus* worked to stop the virus.", "ko": "국가 *조직체* 전체가 바이러스를 막으려고 움직였다."}]},
+{"n":"0677","w":"capability","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 능력, 재능, 역량", "en": "This robot has the *capability* to learn from mistakes.", "ko": "이 로봇은 실수에서 배우는 *능력*이 있다."}]},
+{"n":"0678","w":"capacity","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 수용력; 용적, 용량", "en": "The stadium has a *capacity* of 50,000 people.", "ko": "그 경기장의 *수용력*은 5만 명이다."},
+ {"id": "b", "m": "[명] 능력", "en": "Its *capacity* for learning amazed the scientists.", "ko": "그것의 학습 *능력*은 과학자들을 놀라게 했다."}]},
+{"n":"0679","w":"confident","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 확신하는; 자신감 있는", "en": "I'm *confident* that we will win the game.", "ko": "나는 우리가 경기에서 이길 거라고 *확신한다*."}]},
+{"n":"0680","w":"confidential","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 비밀의, 기밀의", "en": "The coach kept our game plan strictly *confidential*.", "ko": "감독은 우리 경기 계획을 철저히 *비밀*로 했다."}]}]}
