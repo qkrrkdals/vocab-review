@@ -1,0 +1,98 @@
+{"day":8,"range":"0281–0320","words":[
+{"n":"0281","w":"equilibrium","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 균형, 평정", "en": "The gymnast kept her *equilibrium* on the narrow beam.", "ko": "그 체조 선수는 좁은 평균대 위에서 *균형*을 유지했다."}]},
+{"n":"0282","w":"integrate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 통합하다, 통합되다; 융합하다", "en": "The new students quickly *integrated* into the class.", "ko": "새 학생들은 반에 빠르게 *융합되었다*."}]},
+{"n":"0283","w":"summon","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 호출하다; 소환하다", "en": "The principal *summoned* the two boys to her office.", "ko": "교장 선생님은 두 소년을 교장실로 *호출했다*."}]},
+{"n":"0284","w":"dominate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 지배하다, 주도하다; 우세하다, 우위를 차지하다", "en": "One big company *dominates* the phone market.", "ko": "한 대기업이 휴대폰 시장을 *지배한다*."}]},
+{"n":"0285","w":"factor","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 요소, 요인", "en": "Price is a key *factor* when people buy a car.", "ko": "가격은 사람들이 차를 살 때 핵심 *요인*이다."},
+ {"id": "b", "m": "[명] (정도를 나타내는) 지수", "en": "Use sunscreen with a high protection *factor*.", "ko": "차단 *지수*가 높은 자외선 차단제를 써라."}]},
+{"n":"0286","w":"recipient","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 받는 사람, 수령인", "en": "Write the *recipient's* address on the front of the letter.", "ko": "편지 앞면에 *받는 사람*의 주소를 써라."}]},
+{"n":"0287","w":"gradually","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 점차적으로, 서서히 (↔suddenly)", "en": "The ice *gradually* melted in the warm sun.", "ko": "따뜻한 햇볕에 얼음이 *서서히* 녹았다."}]},
+{"n":"0288","w":"compare","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 비교하다", "en": "*Compare* the prices before you buy.", "ko": "사기 전에 가격을 *비교해라*."},
+ {"id": "b", "m": "[동] 비유하다", "en": "Poets often *compare* love to a rose.", "ko": "시인들은 흔히 사랑을 장미에 *비유한다*."},
+ {"id": "c", "m": "[동] 필적하다, 비교가 되다", "en": "No pizza *compares* with my mom's.", "ko": "어떤 피자도 우리 엄마 피자에 *필적하지* 못한다."}]},
+{"n":"0289","w":"blend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 섞다, 섞이다, 혼합하다 / [명] 혼합, 조합", "en": "*Blend* milk and bananas for a sweet *blend*.", "ko": "우유와 바나나를 *섞어서* 달콤한 *혼합* 음료를 만들어라."}]},
+{"n":"0290","w":"surge","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 밀려들다, 급증하다 / [명] 급증, 급등 (=rush)", "en": "Fans *surged* toward the stage when the band appeared.", "ko": "밴드가 나타나자 팬들이 무대로 *밀려들었다*."}]},
+{"n":"0291","w":"displace","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 대신하다, 대체하다 (=replace)", "en": "Robots may *displace* many factory workers.", "ko": "로봇이 많은 공장 노동자를 *대체할지도* 모른다."},
+ {"id": "b", "m": "[동] 쫓아내다", "en": "The war *displaced* thousands of families from their homes.", "ko": "전쟁은 수천 가구를 집에서 *쫓아냈다*."}]},
+{"n":"0292","w":"derive","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ((from)) 얻다", "en": "She *derives* great joy from painting.", "ko": "그녀는 그림 그리기에서 큰 기쁨을 *얻는다*."},
+ {"id": "b", "m": "[동] ((from)) 기인하다, 유래하다", "en": "Many English words *derive* from Latin.", "ko": "많은 영어 단어는 라틴어에서 *유래한다*."}]},
+{"n":"0293","w":"supplement","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 보충(물), 보완 / [동] 보충하다", "en": "He takes vitamin *supplements* to *supplement* his diet.", "ko": "그는 식단을 *보충하려고* 비타민 *보충물*을 먹는다."},
+ {"id": "b", "m": "[명] 추가 요금", "en": "There's a $20 *supplement* for a room with a sea view.", "ko": "바다가 보이는 방은 20달러의 *추가 요금*이 있다."}]},
+{"n":"0294","w":"collide","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 충돌하다, 부딪치다", "en": "Two cars *collided* at the corner.", "ko": "두 차가 모퉁이에서 *충돌했다*."},
+ {"id": "b", "m": "[동] (의견 등이) 상충하다", "en": "Their ideas often *collide*, so they argue a lot.", "ko": "그들의 생각은 자주 *상충해서* 많이 다툰다."}]},
+{"n":"0295","w":"nurture","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 보살피다, 양육하다; 육성[양성]하다 / [명] 양육, 양성", "en": "Good teachers *nurture* each child's talent.", "ko": "좋은 교사는 아이마다 재능을 *육성한다*."}]},
+{"n":"0296","w":"foster","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 촉진하다, 조성하다 (=promote)", "en": "Team sports *foster* friendship among students.", "ko": "단체 운동은 학생들 사이의 우정을 *촉진한다*."},
+ {"id": "b", "m": "[동] 기르다 / [형] 보살펴주는", "en": "The couple *fostered* a child, and she lived with her *foster* parents.", "ko": "그 부부는 아이를 *길렀고*, 아이는 *보살펴주는* 부모와 함께 살았다."}]},
+{"n":"0297","w":"awkward","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 난처한, 곤란한 (=difficult); 어색한", "en": "There was an *awkward* silence after his joke.", "ko": "그의 농담 뒤에 *어색한* 침묵이 흘렀다."},
+ {"id": "b", "m": "[형] 서투른", "en": "The baby took a few *awkward* steps.", "ko": "아기는 몇 걸음 *서투르게* 걸었다."}]},
+{"n":"0298","w":"conform","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (법·규칙 등에) 따르다, 순응하다", "en": "Students must *conform* to the school's dress code.", "ko": "학생들은 학교 복장 규정을 *따라야* 한다."},
+ {"id": "b", "m": "[동] ~에 일치하다, 같아지다", "en": "The building does not *conform* to safety standards.", "ko": "그 건물은 안전 기준*에 일치하지* 않는다."}]},
+{"n":"0299","w":"depend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ((on)) 의존하다, 의지하다", "en": "Babies *depend* on their parents for everything.", "ko": "아기는 모든 것을 부모에게 *의존한다*."},
+ {"id": "b", "m": "[동] ((on)) ~에 달려있다", "en": "Our picnic *depends* on the weather.", "ko": "우리 소풍은 날씨*에 달려 있다*."}]},
+{"n":"0300","w":"aggressive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 공격적인", "en": "The *aggressive* dog barked and bit the mailman.", "ko": "그 *공격적인* 개는 짖으며 집배원을 물었다."},
+ {"id": "b", "m": "[형] (원하는 것을 이루기 위해) 매우 적극적인", "en": "The company ran an *aggressive* ad campaign to win customers.", "ko": "그 회사는 고객을 얻으려고 *매우 적극적인* 광고를 펼쳤다."}]},
+{"n":"0301","w":"token","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (화폐 대용의) 토큰", "en": "Put a *token* in the machine to play the game.", "ko": "게임을 하려면 기계에 *토큰*을 넣어라."},
+ {"id": "b", "m": "[명] 징표, 상징", "en": "He gave her a ring as a *token* of his love.", "ko": "그는 사랑의 *징표*로 그녀에게 반지를 주었다."}]},
+{"n":"0302","w":"occupy","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 차지하다", "en": "The big sofa *occupies* half of the room.", "ko": "큰 소파가 방의 절반을 *차지한다*."},
+ {"id": "b", "m": "[동] 거주하다; (군대 등이) 점령하다", "en": "Enemy soldiers *occupied* the city for three years.", "ko": "적군이 3년 동안 그 도시를 *점령했다*."}]},
+{"n":"0303","w":"perspective","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 관점, 시각; 전망", "en": "Living abroad gave me a new *perspective* on life.", "ko": "해외 생활은 내게 삶에 대한 새로운 *관점*을 주었다."},
+ {"id": "b", "m": "[명] 원근법", "en": "In *perspective* drawing, far things look smaller.", "ko": "*원근법* 그림에서는 먼 것이 더 작아 보인다."}]},
+{"n":"0304","w":"unity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 통합, 결속; 통일성", "en": "After the disaster, there was a strong sense of *unity* in the town.", "ko": "재난 뒤 마을에는 강한 *결속*감이 생겼다."}]},
+{"n":"0305","w":"hazard","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 위험 (요소) / [동] 위태롭게 하다", "en": "Wet floors are a *hazard* for old people.", "ko": "젖은 바닥은 노인들에게 *위험 요소*다."}]},
+{"n":"0306","w":"context","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (어떤 일의) 전후 상황, 맥락; (글의) 맥락, 문맥", "en": "Guess the word's meaning from the *context*.", "ko": "*문맥*에서 그 단어의 뜻을 추측해라."}]},
+{"n":"0307","w":"meaningful","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 의미 있는, 유의미한 (↔meaningless)", "en": "Volunteering gave her a *meaningful* summer.", "ko": "봉사 활동으로 그녀는 *의미 있는* 여름을 보냈다."}]},
+{"n":"0308","w":"abrupt","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 돌연한, 갑작스러운", "en": "The bus came to an *abrupt* stop, and we fell.", "ko": "버스가 *갑작스럽게* 멈춰서 우리는 넘어졌다."},
+ {"id": "b", "m": "[형] 퉁명스러운", "en": "His *abrupt* reply made me feel unwelcome.", "ko": "그의 *퉁명스러운* 대답에 나는 환영받지 못한다고 느꼈다."}]},
+{"n":"0309","w":"distinct","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 뚜렷이 다른, 별개의", "en": "Lions and tigers are *distinct* species.", "ko": "사자와 호랑이는 *별개의* 종이다."},
+ {"id": "b", "m": "[형] 뚜렷한, 분명한 (↔indistinct)", "en": "There's a *distinct* smell of gas in here.", "ko": "여기에서 *뚜렷한* 가스 냄새가 난다."}]},
+{"n":"0310","w":"paradox","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 역설적인 것[상황]; 역설(逆說), 모순", "en": "It's a *paradox*: the more choices we have, the less happy we are.", "ko": "선택지가 많을수록 덜 행복하다는 것은 *역설*이다."}]},
+{"n":"0311","w":"offset","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 상쇄하다, 벌충하다", "en": "Higher pay will *offset* the rising cost of living.", "ko": "임금 인상이 오르는 생활비를 *상쇄할* 것이다."}]},
+{"n":"0312","w":"incentive","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 장려(책), 보상물; 자극, 동기", "en": "Bonuses give workers an *incentive* to work harder.", "ko": "보너스는 노동자들에게 더 열심히 일할 *동기*를 준다."}]},
+{"n":"0313","w":"function","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기능, 작용, 역할 / [동] 기능하다, 작용하다", "en": "The heart's *function* is to pump blood.", "ko": "심장의 *기능*은 피를 내보내는 것이다."}]},
+{"n":"0314","w":"profound","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (영향·느낌 등이) 엄청난; 깊은, 심오한 (=deep)", "en": "His death had a *profound* effect on her.", "ko": "그의 죽음은 그녀에게 *엄청난* 영향을 미쳤다."}]},
+{"n":"0315","w":"brutal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 잔혹한, 악랄한, 잔인할 정도의", "en": "The *brutal* king killed anyone who disagreed with him.", "ko": "그 *잔혹한* 왕은 반대하는 사람은 누구든 죽였다."}]},
+{"n":"0316","w":"rural","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 시골의, 지방의, 전원의 (↔urban)", "en": "My grandparents live in a quiet *rural* area with farms.", "ko": "조부모님은 농장이 있는 조용한 *시골* 지역에 사신다."}]},
+{"n":"0317","w":"attract","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 끌다, 끌어모으다; 마음을 끌다, 매혹시키다", "en": "Bright flowers *attract* bees.", "ko": "밝은 꽃은 벌을 *끌어모은다*."}]},
+{"n":"0318","w":"distract","confusable":true,"ex":[
+ {"id": "a", "m": "[동] (마음·주의를) 흐트러뜨리다, 산만하게 하다", "en": "But the buzzing bees *distracted* me from my book.", "ko": "하지만 윙윙대는 벌들이 책 읽는 내 주의를 *흐트러뜨렸다*."}]},
+{"n":"0319","w":"conceal","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 감추다, 숨기다; 비밀로 하다", "en": "He *concealed* the broken vase under his bed.", "ko": "그는 깨진 꽃병을 침대 밑에 *숨겼다*."}]},
+{"n":"0320","w":"reveal","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 밝히다, 폭로하다; 보이다, 드러내다", "en": "Later, he *revealed* the truth to his mother.", "ko": "나중에 그는 엄마에게 진실을 *밝혔다*."}]}]}

@@ -1,0 +1,95 @@
+{"day":9,"range":"0321–0360","words":[
+{"n":"0321","w":"biodiversity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 생물의 다양성", "en": "Rainforests have rich *biodiversity*, with millions of species.", "ko": "열대우림은 수백만 종이 사는 풍부한 *생물의 다양성*을 지닌다."}]},
+{"n":"0322","w":"rigorous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 철저한, 엄격한 (=thorough); 엄한, 혹독한", "en": "Pilots go through *rigorous* training for years.", "ko": "조종사들은 수년간 *혹독한* 훈련을 거친다."}]},
+{"n":"0323","w":"postpone","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 연기하다, 미루다 (=put back)", "en": "The game was *postponed* until next week because of rain.", "ko": "비 때문에 경기가 다음 주로 *연기되었다*."}]},
+{"n":"0324","w":"avoid","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 피하다, 회피하다; 막다", "en": "Leave early to *avoid* heavy traffic.", "ko": "교통 체증을 *피하려면* 일찍 떠나라."}]},
+{"n":"0325","w":"embarrassed","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 당황스러운, 창피한, 쑥스러운", "en": "I was *embarrassed* when I fell in front of everyone.", "ko": "모두 앞에서 넘어졌을 때 나는 *창피했다*."}]},
+{"n":"0326","w":"nerve","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 신경", "en": "The *nerves* in your fingers sense heat and pain.", "ko": "손가락의 *신경*은 열과 통증을 느낀다."},
+ {"id": "b", "m": "[명] ((~s)) 긴장, 불안", "en": "I always get *nerves* before a big test.", "ko": "나는 큰 시험 전에 늘 *긴장*한다."},
+ {"id": "c", "m": "[명] 용기 / [동] 용기를 내어 ~하다", "en": "He finally found the *nerve* to ask her out.", "ko": "그는 마침내 그녀에게 데이트를 청할 *용기*를 냈다."}]},
+{"n":"0327","w":"sweep","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (휩)쓸다; 청소하다 / [명] 쓸기", "en": "She *swept* the floor with a broom.", "ko": "그녀는 빗자루로 바닥을 *쓸었다*."},
+ {"id": "b", "m": "[동] 퍼지다 / [명] 휩쓺", "en": "A new dance *swept* across the country.", "ko": "새로운 춤이 전국으로 *퍼졌다*."}]},
+{"n":"0328","w":"underlying","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 근본적인; (다른 것의) 밑에 있는", "en": "Stress was the *underlying* cause of his headaches.", "ko": "스트레스가 그의 두통의 *근본적인* 원인이었다."}]},
+{"n":"0329","w":"preconceived","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 사전에 형성된, 선입견의", "en": "Meet new people without *preconceived* ideas about them.", "ko": "새로운 사람을 *선입견의* 생각 없이 만나라."}]},
+{"n":"0330","w":"reluctant","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 꺼리는, 마지못한, 망설이는", "en": "He was *reluctant* to lend me money again.", "ko": "그는 나에게 다시 돈을 빌려주기를 *꺼렸다*."}]},
+{"n":"0331","w":"impress","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 깊은 인상을 주다, 감명을 주다", "en": "Her kindness *impressed* everyone at the party.", "ko": "그녀의 친절함은 파티의 모든 사람에게 *깊은 인상을 주었다*."}]},
+{"n":"0332","w":"theoretical","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 이론의, 이론적인 (↔experimental)", "en": "His idea is only *theoretical*; no one has tested it.", "ko": "그의 생각은 *이론적일* 뿐이다. 아무도 실험해 보지 않았다."}]},
+{"n":"0333","w":"converse","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 대화를 나누다 (=talk)", "en": "The two leaders *conversed* in English.", "ko": "두 지도자는 영어로 *대화를 나누었다*."},
+ {"id": "b", "m": "[형] 정반대의 / [명] ((the)) 정반대", "en": "He says money brings joy, but I believe the *converse*.", "ko": "그는 돈이 기쁨을 가져온다고 하지만 나는 *정반대*를 믿는다."}]},
+{"n":"0334","w":"international","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 국제적인, 국가 간의", "en": "The Olympics are a big *international* event.", "ko": "올림픽은 큰 *국제적인* 행사다."}]},
+{"n":"0335","w":"impair","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 손상하다, 악화시키다", "en": "Loud music can *impair* your hearing.", "ko": "시끄러운 음악은 청력을 *손상할* 수 있다."}]},
+{"n":"0336","w":"compression","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 압축, 압박; (데이터) 압축", "en": "File *compression* makes large videos smaller.", "ko": "파일 *압축*은 큰 동영상을 작게 만든다."}]},
+{"n":"0337","w":"breakthrough","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 돌파구, 큰 발전, 새 발견", "en": "The vaccine was a major *breakthrough* in medicine.", "ko": "그 백신은 의학의 *큰 발전*이었다."}]},
+{"n":"0338","w":"option","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 선택(권)", "en": "We have two *options*: take the bus or walk.", "ko": "우리에겐 버스를 타거나 걷는 두 가지 *선택*이 있다."},
+ {"id": "b", "m": "[명] 선택 과목", "en": "French is an *option* at our school, not a must.", "ko": "우리 학교에서 프랑스어는 필수가 아니라 *선택 과목*이다."}]},
+{"n":"0339","w":"semester","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 학기", "en": "The fall *semester* starts in September.", "ko": "가을 *학기*는 9월에 시작한다."}]},
+{"n":"0340","w":"penetrate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 뚫고 들어가다, 관통하다", "en": "Sunlight can't *penetrate* the thick forest.", "ko": "햇빛은 울창한 숲을 *뚫고 들어가지* 못한다."},
+ {"id": "b", "m": "[동] (적진 등에) 침투하다", "en": "Spies *penetrated* the enemy's base.", "ko": "스파이들이 적의 기지에 *침투했다*."}]},
+{"n":"0341","w":"division","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 분할; 분열", "en": "The *division* of the cake into eight pieces was fair.", "ko": "케이크를 여덟 조각으로 *분할*한 것은 공평했다."},
+ {"id": "b", "m": "[명] 분과", "en": "She works in the sales *division* of the company.", "ko": "그녀는 회사의 영업 *분과*에서 일한다."},
+ {"id": "c", "m": "[명] 나눗셈", "en": "Kids learn *division* after multiplication.", "ko": "아이들은 곱셈 다음에 *나눗셈*을 배운다."}]},
+{"n":"0342","w":"comprise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~으로 구성되다 (=consist of); 구성[차지]하다 (=constitute)", "en": "The team *comprises* ten players and a coach.", "ko": "그 팀은 선수 열 명과 감독 한 명*으로 구성된다*."}]},
+{"n":"0343","w":"solitary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 외딴, 고독한; 혼자의, 혼자서 하는; 혼자 있기를 좋아하는 (↔sociable)", "en": "Reading is a *solitary* hobby, unlike team sports.", "ko": "독서는 단체 운동과 달리 *혼자서 하는* 취미다."}]},
+{"n":"0344","w":"pollution","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 오염, 공해; 오염 물질", "en": "Air *pollution* from cars makes it hard to breathe.", "ko": "자동차의 대기 *오염*으로 숨쉬기가 힘들다."}]},
+{"n":"0345","w":"instance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 사례, 경우 (=example)", "en": "Bats are one *instance* of animals that sleep upside down.", "ko": "박쥐는 거꾸로 매달려 자는 동물의 한 *사례*다."}]},
+{"n":"0346","w":"storage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 저장, 보관; 저장소, 보관소", "en": "We put our winter clothes in *storage* in the basement.", "ko": "우리는 겨울옷을 지하실에 *보관*해 두었다."}]},
+{"n":"0347","w":"patron","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 후원자, 후원 단체", "en": "A rich *patron* paid for the young artist's studio.", "ko": "한 부유한 *후원자*가 젊은 화가의 작업실 비용을 댔다."}]},
+{"n":"0348","w":"auditorium","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 객석, 강당", "en": "The whole school gathered in the *auditorium* for the concert.", "ko": "전교생이 음악회를 위해 *강당*에 모였다."}]},
+{"n":"0349","w":"measure","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 측정하다, 재다; 평가하다 (=assess) / [명] 단위, 척도", "en": "The nurse *measured* my height and weight.", "ko": "간호사가 내 키와 몸무게를 *측정했다*."},
+ {"id": "b", "m": "[명] 조치", "en": "The city took *measures* to reduce traffic.", "ko": "시는 교통량을 줄이려고 *조치*를 취했다."}]},
+{"n":"0350","w":"persuade","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 설득하다", "en": "I *persuaded* my dad to buy a dog.", "ko": "나는 아빠를 *설득해서* 개를 사게 했다."}]},
+{"n":"0351","w":"passive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 소극적인, 수동적인 (↔active); 순종적인", "en": "Watching TV is a *passive* activity.", "ko": "TV 시청은 *수동적인* 활동이다."},
+ {"id": "b", "m": "[명] 수동태", "en": "\"The cake was eaten\" is in the *passive*.", "ko": "'케이크가 먹혔다'는 *수동태*다."}]},
+{"n":"0352","w":"frequent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 잦은, 빈번한 / [동] (장소에) 자주 다니다", "en": "He is a *frequent* visitor who *frequents* this cafe.", "ko": "그는 이 카페에 *자주 다니는* *잦은* 손님이다."}]},
+{"n":"0353","w":"descend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 내려오다, 내려가다, 하강하다 (↔ascend)", "en": "The plane began to *descend* toward the airport.", "ko": "비행기가 공항을 향해 *하강하기* 시작했다."},
+ {"id": "b", "m": "[동] (어둠이) 내려앉다", "en": "Darkness *descended* on the village.", "ko": "마을에 어둠이 *내려앉았다*."}]},
+{"n":"0354","w":"escalate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 확대하다, 증가하다 (=increase, expand)", "en": "The small argument *escalated* into a big fight.", "ko": "작은 말다툼이 큰 싸움으로 *확대되었다*."}]},
+{"n":"0355","w":"institute","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기관, 협회, (전문)학교", "en": "She studies at a famous science *institute*.", "ko": "그녀는 유명한 과학 *기관*에서 공부한다."},
+ {"id": "b", "m": "[동] (제도·정책 등을) 도입하다", "en": "The school *instituted* a new rule on phones.", "ko": "학교는 휴대폰에 관한 새 규칙을 *도입했다*."}]},
+{"n":"0356","w":"discern","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 알아차리다, 파악하다 (=detect); 식별하다, 분간하다", "en": "In the dark, I could barely *discern* his face.", "ko": "어둠 속에서 나는 그의 얼굴을 거의 *분간할* 수 없었다."}]},
+{"n":"0357","w":"detach","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 떼다", "en": "*Detach* the form from the page and mail it.", "ko": "페이지에서 양식을 *떼어* 우편으로 보내라."},
+ {"id": "b", "m": "[동] ~으로부터 거리를 두다, (상황에) 개입하지 않다", "en": "Doctors learn to *detach* themselves from patients' pain.", "ko": "의사들은 환자의 고통*으로부터 거리를 두는* 법을 배운다."}]},
+{"n":"0358","w":"attach","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 붙이다, 첨부하다", "en": "Then *attach* a photo of yourself to it.", "ko": "그리고 거기에 네 사진을 *붙여라*."},
+ {"id": "b", "m": "[동] ~에 애착을 느끼다; 연관되다, 연관 짓다", "en": "Kids get *attached* to their teddy bears.", "ko": "아이들은 곰 인형*에 애착을 느낀다*."}]},
+{"n":"0359","w":"superior","confusable":true,"ex":[
+ {"id": "a", "m": "[형] (~보다) 우수한, 우세한; 상급의, 상관의", "en": "This phone's camera is *superior* to that one's.", "ko": "이 휴대폰 카메라가 저것보다 *우수하다*."}]},
+{"n":"0360","w":"inferior","confusable":true,"ex":[
+ {"id": "a", "m": "[형] (~보다) 못한, 열등한; 하급의, 지위가 낮은", "en": "That one is cheaper, but its quality is *inferior*.", "ko": "저것은 더 싸지만 품질이 *못하다*."}]}]}
