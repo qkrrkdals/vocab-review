@@ -1,0 +1,105 @@
+{"day":10,"range":"0361–0400","words":[
+{"n":"0361","w":"endow","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 기부하다", "en": "A rich woman *endowed* the hospital with a million dollars.", "ko": "한 부유한 여성이 병원에 백만 달러를 *기부했다*."}]},
+{"n":"0362","w":"inform","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 알려주다", "en": "Please *inform* us if you change your address.", "ko": "주소가 바뀌면 저희에게 *알려주세요*."},
+ {"id": "b", "m": "[동] 영향을 미치다", "en": "Her childhood in the countryside *informs* all her paintings.", "ko": "시골에서 보낸 어린 시절이 그녀의 모든 그림에 *영향을 미친다*."}]},
+{"n":"0363","w":"fallacy","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 틀린 생각[믿음] (=misconception); (인식 상의) 오류", "en": "It's a *fallacy* that we use only 10% of our brains.", "ko": "우리가 뇌의 10%만 쓴다는 것은 *틀린 생각*이다."}]},
+{"n":"0364","w":"compound","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 혼합물, 화합물; 복합체 / [형] 복합의, 합성의", "en": "Water is a *compound* of hydrogen and oxygen.", "ko": "물은 수소와 산소의 *화합물*이다."},
+ {"id": "b", "m": "[동] (상황을) 악화시키다; 혼합하다", "en": "Lying only *compounded* his problems.", "ko": "거짓말은 그의 문제를 *악화시켰을* 뿐이다."}]},
+{"n":"0365","w":"combine","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 결합하다, 결합시키다", "en": "*Combine* the flour and eggs in a bowl.", "ko": "그릇에 밀가루와 달걀을 *결합해라*."},
+ {"id": "b", "m": "[동] (두 가지 이상의 특징을) 갖추다, 겸비하다", "en": "This phone *combines* good looks with a low price.", "ko": "이 휴대폰은 좋은 외관과 낮은 가격을 *겸비했다*."}]},
+{"n":"0366","w":"impulse","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 충동, 욕구 (=urge)", "en": "I bought the shoes on *impulse* and later regretted it.", "ko": "나는 *충동*적으로 신발을 사고 나중에 후회했다."},
+ {"id": "b", "m": "[명] 충격, 자극", "en": "Nerves carry electrical *impulses* to the brain.", "ko": "신경은 전기 *자극*을 뇌로 전달한다."}]},
+{"n":"0367","w":"cope","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 잘 대처하다, 잘 처리하다 (=manage)", "en": "She *copes* well with stress by exercising.", "ko": "그녀는 운동으로 스트레스에 *잘 대처한다*."}]},
+{"n":"0368","w":"register","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 등록하다, 신고하다 / [명] 명부", "en": "*Register* for the class online, and your name goes on the *register*.", "ko": "온라인으로 수업에 *등록하면* 네 이름이 *명부*에 오른다."},
+ {"id": "b", "m": "[동] (수치 등을) 기록하다", "en": "The thermometer *registered* 40 degrees today.", "ko": "오늘 온도계는 40도를 *기록했다*."}]},
+{"n":"0369","w":"carve","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 조각하다, 깎아 만들다; 새기다", "en": "He *carved* a bear out of wood.", "ko": "그는 나무로 곰을 *깎아 만들었다*."},
+ {"id": "b", "m": "[동] (고기를) 썰다", "en": "Dad *carved* the turkey at dinner.", "ko": "아빠가 저녁 식사 때 칠면조를 *썰었다*."}]},
+{"n":"0370","w":"magnitude","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (엄청난) 규모, 중요도", "en": "Nobody understood the *magnitude* of the problem at first.", "ko": "처음에는 아무도 그 문제의 *규모*를 이해하지 못했다."},
+ {"id": "b", "m": "[명] (지진의) 강도", "en": "The earthquake had a *magnitude* of 7.0.", "ko": "그 지진의 *강도*는 7.0이었다."}]},
+{"n":"0371","w":"commission","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 위원회", "en": "A *commission* was set up to study the accident.", "ko": "그 사고를 조사하려고 *위원회*가 세워졌다."},
+ {"id": "b", "m": "[명] 수수료", "en": "The salesman gets a 5% *commission* on each car.", "ko": "그 판매원은 차 한 대마다 5%의 *수수료*를 받는다."},
+ {"id": "c", "m": "[명] 의뢰, 주문 / [동] 의뢰하다", "en": "The city *commissioned* an artist to paint a mural.", "ko": "시는 한 화가에게 벽화를 *의뢰했다*."}]},
+{"n":"0372","w":"structure","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 구조; 체계 / [동] 구조화하다, 조직하다 (=organize)", "en": "*Structure* your essay with a clear beginning and end.", "ko": "처음과 끝이 분명하게 에세이를 *구조화해라*."},
+ {"id": "b", "m": "[명] 건축[구조]물", "en": "The Eiffel Tower is a famous iron *structure*.", "ko": "에펠탑은 유명한 철 *구조물*이다."}]},
+{"n":"0373","w":"colleague","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 동료", "en": "My *colleagues* and I eat lunch together at work.", "ko": "나와 *동료*들은 직장에서 함께 점심을 먹는다."}]},
+{"n":"0374","w":"transcribe","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 필기하다, 받아 적다; 베껴 쓰다", "en": "The reporter *transcribed* the interview word for word.", "ko": "기자는 인터뷰를 한 마디 한 마디 *받아 적었다*."},
+ {"id": "b", "m": "[동] 편곡하다", "en": "He *transcribed* the piano piece for guitar.", "ko": "그는 그 피아노곡을 기타용으로 *편곡했다*."}]},
+{"n":"0375","w":"disorder","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (신체 기능의) 장애, 질환", "en": "She has a sleep *disorder* and wakes up often.", "ko": "그녀는 수면 *장애*가 있어서 자주 깬다."},
+ {"id": "b", "m": "[명] 무질서, 혼란 (↔order)", "en": "After the party, the house was in *disorder*.", "ko": "파티 후 집은 *무질서* 상태였다."}]},
+{"n":"0376","w":"index","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 색인 / [동] 색인을 만들다", "en": "Look up the word in the *index* at the back of the book.", "ko": "책 뒤쪽의 *색인*에서 그 단어를 찾아라."},
+ {"id": "b", "m": "[명] (물가 등의) 지수 / [동] (임금 등을) 물가와 연계시키다", "en": "The price *index* shows food costs rose 5%.", "ko": "물가 *지수*는 식비가 5% 올랐음을 보여 준다."}]},
+{"n":"0377","w":"overtake","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 앞지르다, 능가하다, 추월하다", "en": "The red car *overtook* us on the highway.", "ko": "빨간 차가 고속도로에서 우리를 *추월했다*."}]},
+{"n":"0378","w":"alert","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 기민한, 방심하지 않는, 경계하는", "en": "Drivers must stay *alert* at night.", "ko": "운전자는 밤에 *방심하지 않아야* 한다."},
+ {"id": "b", "m": "[동] (위험 등을) 알리다 / [명] 경계, 경보", "en": "A neighbor *alerted* the police, who raised an *alert*.", "ko": "한 이웃이 경찰에 *알렸고*, 경찰은 *경보*를 내렸다."}]},
+{"n":"0379","w":"struggle","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 애쓰다, 분투하다 / [명] 노력, 분투", "en": "He *struggled* to learn Chinese, but the *struggle* paid off.", "ko": "그는 중국어를 배우려고 *애썼고*, 그 *노력*은 결실을 맺었다."},
+ {"id": "b", "m": "[동] 싸우다 / [명] 싸움", "en": "The two boys *struggled* over the ball.", "ko": "두 소년은 공을 두고 *싸웠다*."}]},
+{"n":"0380","w":"linguistic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 언어의; 언어학의", "en": "Children have amazing *linguistic* abilities.", "ko": "아이들은 놀라운 *언어* 능력을 가지고 있다."}]},
+{"n":"0381","w":"gravity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 중력", "en": "*Gravity* makes apples fall to the ground.", "ko": "*중력*은 사과가 땅에 떨어지게 한다."},
+ {"id": "b", "m": "[명] 심각성, 중대성 (=seriousness)", "en": "He didn't understand the *gravity* of his mistake.", "ko": "그는 자기 실수의 *심각성*을 이해하지 못했다."}]},
+{"n":"0382","w":"appoint","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 임명하다, 지명하다", "en": "The president *appointed* her as the new minister.", "ko": "대통령은 그녀를 새 장관으로 *임명했다*."},
+ {"id": "b", "m": "[동] (시간·장소 등을) 정하다", "en": "We met at the *appointed* time and place.", "ko": "우리는 *정한* 시간과 장소에서 만났다."}]},
+{"n":"0383","w":"insight","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 통찰력, 식견, 통찰", "en": "The book gives great *insight* into how children think.", "ko": "그 책은 아이들이 생각하는 방식에 대한 훌륭한 *통찰*을 준다."}]},
+{"n":"0384","w":"alliance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 동맹, 협정; 동맹 단체, 연합회", "en": "The two countries formed an *alliance* against the enemy.", "ko": "두 나라는 적에 맞서 *동맹*을 맺었다."}]},
+{"n":"0385","w":"deficiency","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 결핍, 부족; 결함", "en": "A *deficiency* of vitamin D can weaken your bones.", "ko": "비타민 D *결핍*은 뼈를 약하게 할 수 있다."}]},
+{"n":"0386","w":"potential","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 잠재적인, 가능성이 있는 (=possible) / [명] 가능성, 잠재력", "en": "The coach saw great *potential* in the young player.", "ko": "감독은 그 어린 선수에게서 큰 *잠재력*을 보았다."}]},
+{"n":"0387","w":"declare","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 선언하다, 발표하다; 분명히 말하다", "en": "The country *declared* independence in 1945.", "ko": "그 나라는 1945년에 독립을 *선언했다*."},
+ {"id": "b", "m": "[동] (세관 등에) 신고하다", "en": "You must *declare* any cash over $10,000 at customs.", "ko": "세관에서 1만 달러가 넘는 현금은 *신고해야* 한다."}]},
+{"n":"0388","w":"pastime","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 취미, 오락, 기분 전환", "en": "Fishing is my grandfather's favorite *pastime*.", "ko": "낚시는 할아버지가 가장 좋아하시는 *취미*다."}]},
+{"n":"0389","w":"compose","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 구성하다 (=constitute)", "en": "The class is *composed* of 20 boys and 10 girls.", "ko": "그 반은 남학생 20명과 여학생 10명으로 *구성되어* 있다."},
+ {"id": "b", "m": "[동] 작곡하다; 쓰다, 작문하다", "en": "Mozart *composed* his first song at age five.", "ko": "모차르트는 다섯 살에 첫 곡을 *작곡했다*."}]},
+{"n":"0390","w":"extract","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 뽑다, 추출하다 / [명] 추출물", "en": "The dentist *extracted* my bad tooth.", "ko": "치과 의사가 내 썩은 이를 *뽑았다*."},
+ {"id": "b", "m": "[동] 발췌하다 / [명] 발췌", "en": "The teacher read an *extract* from the novel.", "ko": "선생님은 그 소설의 *발췌* 부분을 읽어 주셨다."}]},
+{"n":"0391","w":"iconic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] ~의 상징이 되는, 우상의", "en": "The Statue of Liberty is *iconic* of New York.", "ko": "자유의 여신상은 뉴욕*의 상징이 된다*."}]},
+{"n":"0392","w":"profile","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (얼굴의) 옆모습", "en": "The coin shows the king's face in *profile*.", "ko": "그 동전에는 왕의 얼굴이 *옆모습*으로 새겨져 있다."},
+ {"id": "b", "m": "[명] 프로필, 간략한 소개", "en": "Update your *profile* with a new photo.", "ko": "새 사진으로 네 *프로필*을 바꿔라."}]},
+{"n":"0393","w":"extreme","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 극도의, 극심한; 극단적인; 맨 끝의 / [명] 극단(적인 상황)", "en": "Few animals can survive the *extreme* cold of Antarctica.", "ko": "남극의 *극심한* 추위에서 살아남을 수 있는 동물은 거의 없다."}]},
+{"n":"0394","w":"panel","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (사각형) 판", "en": "Solar *panels* on the roof make electricity.", "ko": "지붕 위의 태양광 *판*이 전기를 만든다."},
+ {"id": "b", "m": "[명] (공청회 등의) 토론인단", "en": "A *panel* of experts answered questions from the audience.", "ko": "전문가 *토론인단*이 청중의 질문에 답했다."}]},
+{"n":"0395","w":"scroll","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 두루마리", "en": "Ancient books were written on long paper *scrolls*.", "ko": "고대 책은 긴 종이 *두루마리*에 쓰였다."},
+ {"id": "b", "m": "[동] (컴퓨터 화면을) 스크롤하다", "en": "*Scroll* down to see more photos.", "ko": "사진을 더 보려면 아래로 *스크롤해라*."}]},
+{"n":"0396","w":"exaggerate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 과장하다", "en": "He *exaggerated*, saying the fish was as big as a car.", "ko": "그는 물고기가 차만큼 컸다고 *과장했다*."}]},
+{"n":"0397","w":"simulate","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 흉내 내다, 가장하다, 모방하다; 모의실험을 하다", "en": "Pilots train in machines that *simulate* real flights.", "ko": "조종사들은 실제 비행을 *흉내 내는* 기계에서 훈련한다."}]},
+{"n":"0398","w":"stimulate","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 자극하다 (↔suppress); 활성화하다", "en": "The training *stimulates* their brains to react faster.", "ko": "그 훈련은 그들의 뇌를 *자극해* 더 빨리 반응하게 한다."},
+ {"id": "b", "m": "[동] 흥미를 불러일으키다", "en": "The museum trip *stimulated* her interest in history.", "ko": "박물관 견학은 그녀의 역사에 대한 *흥미를 불러일으켰다*."}]},
+{"n":"0399","w":"credible","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 믿을 수 있는, 신빙성 있는 (↔incredible)", "en": "The news came from a *credible* source, a top scientist.", "ko": "그 뉴스는 일류 과학자라는 *믿을 수 있는* 출처에서 나왔다."}]},
+{"n":"0400","w":"credulous","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 잘 믿는, 잘 속는 (↔incredulous)", "en": "But *credulous* readers believed a fake story too.", "ko": "하지만 *잘 속는* 독자들은 가짜 이야기도 믿었다."}]}]}

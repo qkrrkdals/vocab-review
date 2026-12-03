@@ -1,0 +1,99 @@
+{"day":11,"range":"0401–0440","words":[
+{"n":"0401","w":"pretend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~인 체하다; (사실이 아닌 것을) 주장하다", "en": "He *pretended* to be asleep when Mom came in.", "ko": "엄마가 들어오자 그는 자는 *체했다*."}]},
+{"n":"0402","w":"align","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 일직선으로 하다, 나란히 하다, 정렬시키다", "en": "*Align* the chairs in straight rows.", "ko": "의자를 곧은 줄로 *나란히 해라*."},
+ {"id": "b", "m": "[동] ~와 제휴하다", "en": "The small party *aligned* itself with the larger one.", "ko": "그 작은 정당은 더 큰 정당*과 제휴했다*."}]},
+{"n":"0403","w":"hesitate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 망설이다, 머뭇거리다", "en": "Don't *hesitate* to ask if you need help.", "ko": "도움이 필요하면 *망설이지* 말고 물어봐."}]},
+{"n":"0404","w":"assess","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 평가하다, 사정하다; 재다, 가늠하다 (=judge)", "en": "Teachers *assess* students' progress through tests.", "ko": "교사들은 시험으로 학생들의 발전을 *평가한다*."}]},
+{"n":"0405","w":"stare","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 빤히 쳐다보다, 응시하다 / [명] 빤히 쳐다봄, 응시", "en": "It's rude to *stare* at strangers.", "ko": "낯선 사람을 *빤히 쳐다보는* 것은 무례하다."}]},
+{"n":"0406","w":"persevere","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 인내하며 계속하다, 끈기 있게 노력하다", "en": "She failed many times but *persevered* until she won.", "ko": "그녀는 여러 번 실패했지만 이길 때까지 *끈기 있게 노력했다*."}]},
+{"n":"0407","w":"intrinsic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 본질적인, 고유한 (↔extrinsic)", "en": "Curiosity is *intrinsic* to children; they're born with it.", "ko": "호기심은 아이들에게 *본질적인* 것이다. 타고난다."}]},
+{"n":"0408","w":"lyric","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (노래의) 가사 / [형] 가사의", "en": "I know the *lyrics* of every song on this album.", "ko": "나는 이 앨범의 모든 노래 *가사*를 안다."},
+ {"id": "b", "m": "[명] 서정시 / [형] 서정시의", "en": "Her *lyric* poems express deep feelings of love.", "ko": "그녀의 *서정시*는 깊은 사랑의 감정을 표현한다."}]},
+{"n":"0409","w":"refugee","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 난민, 망명자", "en": "Millions of *refugees* fled the war in their country.", "ko": "수백만 명의 *난민*이 자기 나라의 전쟁을 피해 달아났다."}]},
+{"n":"0410","w":"offense","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 위반, 범죄", "en": "Driving without a license is a serious *offense*.", "ko": "무면허 운전은 심각한 *위반*이다."},
+ {"id": "b", "m": "[명] 무례", "en": "I meant no *offense* by my joke.", "ko": "내 농담에 *무례*하려는 뜻은 없었어."},
+ {"id": "c", "m": "[명] [스포츠] 공격", "en": "Our team has a strong *offense* but a weak defense.", "ko": "우리 팀은 *공격*은 강하지만 수비는 약하다."}]},
+{"n":"0411","w":"profession","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 직업, 전문직; (특정 직종) 종사자들", "en": "Teaching is a rewarding *profession*.", "ko": "가르치는 일은 보람 있는 *직업*이다."}]},
+{"n":"0412","w":"inquire","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 묻다, 문의하다", "en": "I called to *inquire* about the job opening.", "ko": "나는 일자리 공고에 대해 *문의하려고* 전화했다."},
+ {"id": "b", "m": "[동] ((into)) 조사하다", "en": "The police will *inquire* into the cause of the fire.", "ko": "경찰은 화재 원인을 *조사할* 것이다."}]},
+{"n":"0413","w":"trivial","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 하찮은, 사소한, 시시한 (=unimportant)", "en": "Don't fight over such a *trivial* thing.", "ko": "그런 *사소한* 일로 싸우지 마."}]},
+{"n":"0414","w":"aspect","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 면(面), 측면; (사물의) 방향", "en": "Money is only one *aspect* of a good job.", "ko": "돈은 좋은 직업의 한 *측면*일 뿐이다."}]},
+{"n":"0415","w":"suspect","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 의심하다, 혐의를 두다 / [명] 용의자", "en": "Police *suspect* the man, their main *suspect*, of stealing.", "ko": "경찰은 주요 *용의자*인 그 남자에게 절도 *혐의를 두고* 있다."},
+ {"id": "b", "m": "[동] 짐작하다, 생각하다", "en": "I *suspect* she's angry because she isn't answering.", "ko": "그녀가 대답이 없는 걸 보니 화가 났다고 *생각한다*."}]},
+{"n":"0416","w":"transnational","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 초국가적인, 다국적의", "en": "*Transnational* companies operate in many countries at once.", "ko": "*다국적* 기업은 여러 나라에서 동시에 운영된다."}]},
+{"n":"0417","w":"quarter","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 4분의 1 / [동] 4등분하다", "en": "*Quarter* the apple and give each child a *quarter*.", "ko": "사과를 *4등분해서* 아이마다 *4분의 1*씩 줘라."},
+ {"id": "b", "m": "[명] 15분; 25센트 동전", "en": "At a *quarter* past seven, I put a *quarter* in the machine.", "ko": "7시 *15분*에 나는 기계에 *25센트 동전*을 넣었다."},
+ {"id": "c", "m": "[명] 분기", "en": "Sales grew in the first *quarter* of the year.", "ko": "그해 1*분기*에 매출이 늘었다."}]},
+{"n":"0418","w":"purchase","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 구입하다, 구매하다 / [명] 구입, 구매; 구입품", "en": "He *purchased* a laptop and was happy with the *purchase*.", "ko": "그는 노트북을 *구입했고* 그 *구입품*에 만족했다."}]},
+{"n":"0419","w":"implement","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 이행하다, 실행하다", "en": "The school will *implement* the new rules next month.", "ko": "학교는 다음 달에 새 규칙을 *실행할* 것이다."},
+ {"id": "b", "m": "[명] 도구, 용구", "en": "Farmers used simple *implements* like hoes.", "ko": "농부들은 괭이 같은 간단한 *도구*를 썼다."}]},
+{"n":"0420","w":"excavate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 발굴하다; 파다, 파내다", "en": "Archaeologists *excavated* an ancient city buried in sand.", "ko": "고고학자들은 모래에 묻힌 고대 도시를 *발굴했다*."}]},
+{"n":"0421","w":"squeeze","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 꽉 짜다, 짜내다 / [명] 꽉 쥐기", "en": "*Squeeze* the lemon to get its juice.", "ko": "즙을 얻으려면 레몬을 *꽉 짜라*."},
+ {"id": "b", "m": "[동] 밀어 넣다, 집어넣다", "en": "We *squeezed* five people into the small car.", "ko": "우리는 작은 차에 다섯 명을 *밀어 넣었다*."},
+ {"id": "c", "m": "[명] (재정적인) 압박", "en": "High prices put a *squeeze* on family budgets.", "ko": "높은 물가가 가계에 *압박*을 준다."}]},
+{"n":"0422","w":"bound","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 꼭 ~할 것 같은", "en": "You studied hard, so you're *bound* to pass.", "ko": "열심히 공부했으니 너는 *꼭* 합격*할 것 같다*."},
+ {"id": "b", "m": "[형] ~할 (법적) 의무가 있는", "en": "Doctors are *bound* by law to keep secrets.", "ko": "의사는 법적으로 비밀을 지킬 *의무가 있다*."},
+ {"id": "c", "m": "[형] ~ 행(行)의 / [동] 껑충 뛰다 / [명] 도약, 껑충 뜀", "en": "The dog *bounded* onto the train *bound* for Busan.", "ko": "개가 부산*행* 기차에 *껑충 뛰어* 올랐다."}]},
+{"n":"0423","w":"allot","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 할당하다, 배당하다 (=allocate)", "en": "Each student was *allotted* ten minutes to speak.", "ko": "학생마다 10분의 발표 시간이 *할당되었다*."}]},
+{"n":"0424","w":"sack","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 자루", "en": "He carried a heavy *sack* of rice on his back.", "ko": "그는 무거운 쌀 *자루*를 등에 졌다."},
+ {"id": "b", "m": "[명] 해고, 파면 / [동] 해고하다", "en": "The boss *sacked* him for being late every day.", "ko": "사장은 매일 지각한다는 이유로 그를 *해고했다*."}]},
+{"n":"0425","w":"significant","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 중요한 (↔insignificant); (수량·비율이) 상당한", "en": "There was a *significant* rise in prices this year.", "ko": "올해 가격이 *상당히* 올랐다."}]},
+{"n":"0426","w":"attain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 획득하다, 이루다; (특정 수준 등에) 도달하다", "en": "She *attained* her goal of running 10 km.", "ko": "그녀는 10km를 달리겠다는 목표를 *이루었다*."}]},
+{"n":"0427","w":"inventory","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 물품 목록; 재고 (=stock)", "en": "The store checks its *inventory* every month to see what's left.", "ko": "그 가게는 남은 것을 보려고 매달 *재고*를 확인한다."}]},
+{"n":"0428","w":"royal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 왕의, 왕실의; 왕립의 / [명] 왕족", "en": "The *royal* family lives in a huge palace.", "ko": "*왕실의* 가족은 거대한 궁전에 산다."}]},
+{"n":"0429","w":"charity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 자선 단체; 구호품", "en": "She gives money to a *charity* that helps children.", "ko": "그녀는 아이들을 돕는 *자선 단체*에 돈을 낸다."},
+ {"id": "b", "m": "[명] 자선(행위), 자비심", "en": "He showed *charity* by feeding the homeless.", "ko": "그는 노숙자들에게 음식을 주며 *자비심*을 보였다."}]},
+{"n":"0430","w":"desirable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 바람직한, 가치 있는 (↔undesirable)", "en": "A house near a good school is very *desirable*.", "ko": "좋은 학교 근처의 집은 매우 *가치 있다*."}]},
+{"n":"0431","w":"authoritative","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 권위 있는", "en": "This is the most *authoritative* dictionary of English.", "ko": "이것은 가장 *권위 있는* 영어 사전이다."},
+ {"id": "b", "m": "[형] 권위적인, 위압적인", "en": "He spoke in an *authoritative* voice, and everyone obeyed.", "ko": "그가 *위압적인* 목소리로 말하자 모두가 따랐다."}]},
+{"n":"0432","w":"obvious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 명백한, 분명한", "en": "It's *obvious* that he's lying; his face is red.", "ko": "그가 거짓말을 하는 게 *분명하다*. 얼굴이 빨갛다."}]},
+{"n":"0433","w":"complicated","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 복잡한, 복잡하게 얽힌 (=complex ↔uncomplicated)", "en": "The rules of this game are too *complicated* to learn quickly.", "ko": "이 게임 규칙은 너무 *복잡해서* 빨리 배울 수 없다."}]},
+{"n":"0434","w":"wrinkle","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (피부·옷의) 주름 / [동] 주름지다, 주름지게 하다", "en": "My shirt *wrinkled* in the bag, so I ironed out the *wrinkles*.", "ko": "셔츠가 가방 안에서 *주름져서* 나는 *주름*을 다림질로 폈다."}]},
+{"n":"0435","w":"argue","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 주장하다", "en": "Scientists *argue* that sleep helps memory.", "ko": "과학자들은 잠이 기억을 돕는다고 *주장한다*."},
+ {"id": "b", "m": "[동] 말다툼하다, 언쟁하다", "en": "My brother and I often *argue* about the TV.", "ko": "형과 나는 TV 때문에 자주 *말다툼한다*."}]},
+{"n":"0436","w":"unrivaled","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 경쟁자가 없는, 무적의 (=unsurpassed)", "en": "His skill at chess is *unrivaled*; no one can beat him.", "ko": "그의 체스 실력은 *경쟁자가 없다*. 아무도 그를 이길 수 없다."}]},
+{"n":"0437","w":"numerous","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 많은", "en": "The singer has won *numerous* awards.", "ko": "그 가수는 *많은* 상을 받았다."}]},
+{"n":"0438","w":"numerical","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 수의, 수와 관련된, 숫자로 나타낸", "en": "The awards are listed in *numerical* order by year.", "ko": "그 상들은 연도별 *숫자* 순서로 나열되어 있다."}]},
+{"n":"0439","w":"induce","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 설득하여 ~하게 하다, 유도하다", "en": "Nothing could *induce* him to change his mind.", "ko": "어떤 것도 그를 *설득하여* 마음을 바꾸*게 할* 수 없었다."},
+ {"id": "b", "m": "[동] 유발하다, 야기하다", "en": "This medicine may *induce* sleep.", "ko": "이 약은 졸음을 *유발할* 수 있다."}]},
+{"n":"0440","w":"deduce","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 추론[추정]하다, 연역하다", "en": "From the wet streets, I *deduced* that it had rained.", "ko": "젖은 거리를 보고 나는 비가 왔다고 *추론했다*."}]}]}
