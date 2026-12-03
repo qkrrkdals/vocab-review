@@ -1,0 +1,107 @@
+{"day":6,"range":"0201–0240","words":[
+{"n":"0201","w":"applaud","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 박수갈채 하다 (=clap)", "en": "The audience stood up and *applauded* the singer.", "ko": "관객들은 일어나서 가수에게 *박수갈채 했다*."}]},
+{"n":"0202","w":"refer","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ((to)) 언급하다, 지칭하다", "en": "In his speech, he *referred* to his late father.", "ko": "연설에서 그는 돌아가신 아버지를 *언급했다*."},
+ {"id": "b", "m": "[동] ((to)) 참조하다", "en": "*Refer* to the dictionary if you don't know a word.", "ko": "모르는 단어가 있으면 사전을 *참조해라*."}]},
+{"n":"0203","w":"exert","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (있는 힘껏) 노력하다", "en": "He *exerted* himself to lift the heavy box.", "ko": "그는 무거운 상자를 들려고 *있는 힘껏 노력했다*."},
+ {"id": "b", "m": "[동] (영향력을) 행사하다, 발휘하다", "en": "Parents *exert* great influence on their children.", "ko": "부모는 자녀에게 큰 영향력을 *행사한다*."}]},
+{"n":"0204","w":"mutual","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 상호 간의, 서로의; 공통의, 공동의", "en": "Their friendship is built on *mutual* respect.", "ko": "그들의 우정은 *서로의* 존중 위에 세워져 있다."}]},
+{"n":"0205","w":"interpret","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (의미를) 해석하다, 이해하다", "en": "How do you *interpret* the ending of this poem?", "ko": "이 시의 결말을 어떻게 *해석하니*?"},
+ {"id": "b", "m": "[동] 통역하다", "en": "She *interpreted* for the Korean president in Paris.", "ko": "그녀는 파리에서 한국 대통령을 위해 *통역했다*."}]},
+{"n":"0206","w":"rotate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 회전하다, 회전시키다", "en": "The Earth *rotates* once every 24 hours.", "ko": "지구는 24시간마다 한 번 *회전한다*."},
+ {"id": "b", "m": "[동] 교대하다, 교대시키다", "en": "The nurses *rotate* between day and night shifts.", "ko": "간호사들은 낮 근무와 밤 근무를 *교대한다*."}]},
+{"n":"0207","w":"clinical","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 임상의, 임상적인", "en": "The new drug is being tested in *clinical* trials on patients.", "ko": "그 신약은 환자를 대상으로 한 *임상* 시험 중이다."}]},
+{"n":"0208","w":"appear","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 나타나다 (↔disappear)", "en": "A rainbow *appeared* after the rain.", "ko": "비가 그친 뒤 무지개가 *나타났다*."},
+ {"id": "b", "m": "[동] ~인 것 같다", "en": "He *appears* to be tired today.", "ko": "그는 오늘 피곤*한 것 같다*."},
+ {"id": "c", "m": "[동] (TV 등에) 출연하다", "en": "The singer *appeared* on a TV show last night.", "ko": "그 가수는 어젯밤 TV 쇼에 *출연했다*."}]},
+{"n":"0209","w":"sustain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 유지하다, 지속하다", "en": "We can't *sustain* this speed for long.", "ko": "우리는 이 속도를 오래 *유지할* 수 없다."},
+ {"id": "b", "m": "[동] (무게를) 지탱하다", "en": "The old bridge can't *sustain* heavy trucks.", "ko": "그 낡은 다리는 무거운 트럭을 *지탱할* 수 없다."},
+ {"id": "c", "m": "[동] (손해·부상을) 겪다, 입다", "en": "He *sustained* a head injury in the crash.", "ko": "그는 충돌 사고로 머리 부상을 *입었다*."}]},
+{"n":"0210","w":"secrete","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 분비하다", "en": "Your stomach *secretes* acid to break down food.", "ko": "위는 음식을 분해하려고 산을 *분비한다*."},
+ {"id": "b", "m": "[동] 감추다, 은닉하다", "en": "The thief *secreted* the jewels under the floor.", "ko": "도둑은 보석을 마룻바닥 밑에 *감추었다*."}]},
+{"n":"0211","w":"astronomy","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 천문학", "en": "She studies *astronomy* to learn about stars and planets.", "ko": "그녀는 별과 행성에 대해 배우려고 *천문학*을 공부한다."}]},
+{"n":"0212","w":"interact","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 소통하다, 교류하다; 상호작용하다", "en": "Teachers should *interact* with students, not just lecture.", "ko": "교사는 강의만 할 게 아니라 학생들과 *소통해야* 한다."}]},
+{"n":"0213","w":"universal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 보편적인, 일반적인; 전 세계적인, 전반적인", "en": "Music is a *universal* language that everyone understands.", "ko": "음악은 모두가 이해하는 *보편적인* 언어다."}]},
+{"n":"0214","w":"acquaintance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 지인, 아는 사람", "en": "He's not a close friend, just an *acquaintance*.", "ko": "그는 친한 친구가 아니라 그냥 *아는 사람*이다."},
+ {"id": "b", "m": "[명] 지식", "en": "She has some *acquaintance* with Chinese history.", "ko": "그녀는 중국 역사에 대해 어느 정도 *지식*이 있다."}]},
+{"n":"0215","w":"counsel","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 조언하다; 상담하다 / [명] 충고, 조언", "en": "The teacher *counseled* me, and I followed her *counsel*.", "ko": "선생님이 나에게 *조언해* 주셨고, 나는 그 *충고*를 따랐다."},
+ {"id": "b", "m": "[명] 변호인", "en": "The judge asked the *counsel* for the defense to speak.", "ko": "판사는 피고 측 *변호인*에게 발언하라고 했다."}]},
+{"n":"0216","w":"variation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 변화; 변형", "en": "There is little *variation* in the weather here all year.", "ko": "이곳은 일 년 내내 날씨에 *변화*가 거의 없다."},
+ {"id": "b", "m": "[명] 변주곡", "en": "The pianist played *variations* on a famous tune.", "ko": "피아니스트는 유명한 곡의 *변주곡*을 연주했다."}]},
+{"n":"0217","w":"toll","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 통행료", "en": "We paid a *toll* to drive on the highway.", "ko": "우리는 고속도로를 달리려고 *통행료*를 냈다."},
+ {"id": "b", "m": "[명] 사상자 수", "en": "The death *toll* from the earthquake rose to 300.", "ko": "지진으로 인한 *사상자 수*가 300명으로 늘었다."}]},
+{"n":"0218","w":"dedicate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 바치다, 전념하다, 헌신하다", "en": "She *dedicated* her life to helping the poor.", "ko": "그녀는 가난한 이들을 돕는 데 평생을 *바쳤다*."},
+ {"id": "b", "m": "[동] 헌정하다", "en": "The writer *dedicated* the book to his mother.", "ko": "작가는 그 책을 어머니께 *헌정했다*."}]},
+{"n":"0219","w":"associate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ((with)) 연상하다, 관련 짓다", "en": "Most people *associate* summer with the beach.", "ko": "대부분의 사람들은 여름을 해변과 *연상한다*."},
+ {"id": "b", "m": "[동] 어울리다, 교제하다 / [명] 동료", "en": "He *associates* with his business *associates* after work.", "ko": "그는 퇴근 후 사업 *동료*들과 *어울린다*."}]},
+{"n":"0220","w":"withdraw","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 탈퇴하다, 물러나다, 철수하다; 철회[취소]하다", "en": "The army *withdrew* from the town after the war.", "ko": "전쟁 후 군대는 그 마을에서 *철수했다*."},
+ {"id": "b", "m": "[동] (돈을) 인출하다", "en": "I *withdrew* $100 from the bank machine.", "ko": "나는 현금 인출기에서 100달러를 *인출했다*."}]},
+{"n":"0221","w":"equity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 공평, 공정 (=fairness ↔inequity)", "en": "The law should treat rich and poor with *equity*.", "ko": "법은 부자와 가난한 사람을 *공평*하게 대해야 한다."}]},
+{"n":"0222","w":"educational","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 교육의, 교육적인", "en": "This TV show is fun and *educational* for kids.", "ko": "이 TV 쇼는 아이들에게 재미있고 *교육적이다*."}]},
+{"n":"0223","w":"support","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 지지하다; 지원[후원]하다 / [명] 지지; 지원", "en": "Thanks to her parents' *support*, she *supported* the poor.", "ko": "부모님의 *지원* 덕분에 그녀는 가난한 이들을 *후원했다*."},
+ {"id": "b", "m": "[동] 지탱하다 / [명] 지탱함", "en": "Four thick pillars *support* the roof.", "ko": "굵은 기둥 네 개가 지붕을 *지탱한다*."},
+ {"id": "c", "m": "[동] 부양하다", "en": "He works two jobs to *support* his family.", "ko": "그는 가족을 *부양하려고* 두 가지 일을 한다."}]},
+{"n":"0224","w":"antique","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 골동품 / [형] 골동품인", "en": "This *antique* clock is over 200 years old.", "ko": "이 *골동품인* 시계는 200년이 넘었다."}]},
+{"n":"0225","w":"fabric","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 직물, 천", "en": "This shirt is made of soft cotton *fabric*.", "ko": "이 셔츠는 부드러운 면 *직물*로 만들어졌다."},
+ {"id": "b", "m": "[명] 구조", "en": "Crime is destroying the *fabric* of our society.", "ko": "범죄가 우리 사회의 *구조*를 무너뜨리고 있다."}]},
+{"n":"0226","w":"account","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 설명 / [동] 설명하다", "en": "He gave an *account* of the accident to the police.", "ko": "그는 경찰에게 사고에 대한 *설명*을 했다."},
+ {"id": "b", "m": "[명] 계좌, 계정", "en": "I opened a bank *account* to save money.", "ko": "나는 저축하려고 은행 *계좌*를 열었다."},
+ {"id": "c", "m": "[동] (비율을) 차지하다 / [명] 고려", "en": "Women *account* for half of the workers here.", "ko": "여기서 여성이 노동자의 절반을 *차지한다*."}]},
+{"n":"0227","w":"barrier","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 장애물, 장벽", "en": "Language can be a *barrier* to making friends abroad.", "ko": "언어는 외국에서 친구를 사귀는 데 *장벽*이 될 수 있다."}]},
+{"n":"0228","w":"canal","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수로, 운하", "en": "Ships use the Panama *Canal* to cross between two oceans.", "ko": "배들은 두 대양 사이를 건너려고 파나마 *운하*를 이용한다."}]},
+{"n":"0229","w":"license","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 면허(증), 인가(증) / [동] 허가하다", "en": "You need a *license* to drive a car.", "ko": "차를 운전하려면 *면허증*이 필요하다."}]},
+{"n":"0230","w":"craft","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (수)공예; 기교, 기술 / [동] 정교하게 만들다", "en": "She *crafted* a wooden bowl; pottery is also her *craft*.", "ko": "그녀는 나무 그릇을 *정교하게 만들었다*. 도자기도 그녀의 *기술*이다."},
+ {"id": "b", "m": "[명] 보트, 배", "en": "Small *craft* should stay in port during the storm.", "ko": "작은 *배*들은 폭풍 동안 항구에 머물러야 한다."}]},
+{"n":"0231","w":"intrude","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 침입하다, 침해하다; 방해하다", "en": "I'm sorry to *intrude*, but you have a phone call.", "ko": "*방해해서* 죄송하지만 전화가 왔어요."}]},
+{"n":"0232","w":"beverage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 음료", "en": "Coffee is the most popular *beverage* in our office.", "ko": "커피는 우리 사무실에서 가장 인기 있는 *음료*다."}]},
+{"n":"0233","w":"range","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 범위, 폭; 다양성 / [동] (범위가 ~에) 이르다", "en": "Prices *range* from $5 to $50, a wide *range*.", "ko": "가격은 5달러에서 50달러에 *이르러* *폭*이 넓다."},
+ {"id": "b", "m": "[명] 산맥", "en": "The Rocky Mountains are a long mountain *range*.", "ko": "로키산맥은 긴 *산맥*이다."}]},
+{"n":"0234","w":"authentic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 정통의, 진정한; 진품인, 진본인 (=genuine)", "en": "This restaurant serves *authentic* Italian pizza.", "ko": "이 식당은 *정통* 이탈리아 피자를 판다."}]},
+{"n":"0235","w":"mutation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 돌연변이; 변화, 변형", "en": "A *mutation* in its genes gave the frog six legs.", "ko": "유전자 *돌연변이*로 그 개구리는 다리가 여섯 개가 되었다."}]},
+{"n":"0236","w":"slight","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 약간의, 조금의", "en": "I have a *slight* headache, but I'm OK.", "ko": "머리가 *약간* 아프지만 괜찮다."}]},
+{"n":"0237","w":"wander","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 돌아다니다, 헤매다 / [명] 거닐기", "en": "We *wandered* around the old town without a map.", "ko": "우리는 지도 없이 옛 시가지를 *돌아다녔다*."},
+ {"id": "b", "m": "[동] (생각이) 다른 데로 흐르다, 산만해지다", "en": "During the long lecture, my mind *wandered*.", "ko": "긴 강의 동안 내 생각은 *다른 데로 흘렀다*."}]},
+{"n":"0238","w":"wonder","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 궁금하다", "en": "I *wonder* what the castle looked like long ago.", "ko": "오래전 그 성이 어떤 모습이었을지 *궁금하다*."},
+ {"id": "b", "m": "[동] 놀라다 / [명] 경이; 불가사의", "en": "The pyramids are one of the *wonders* of the world.", "ko": "피라미드는 세계 *불가사의* 중 하나다."}]},
+{"n":"0239","w":"expand","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 커지다, 팽창하다, 팽창시키다 (↔contract)", "en": "Metal *expands* when it gets hot.", "ko": "금속은 뜨거워지면 *팽창한다*."},
+ {"id": "b", "m": "[동] (사업 등을) 확장하다", "en": "The cafe *expanded* and opened three new shops.", "ko": "그 카페는 사업을 *확장해서* 새 가게를 세 곳 열었다."}]},
+{"n":"0240","w":"expend","confusable":true,"ex":[
+ {"id": "a", "m": "[동] (많은 돈·시간·에너지를) 쓰다, 들이다", "en": "It *expended* a lot of money on the new shops.", "ko": "그 카페는 새 가게에 많은 돈을 *들였다*."}]}]}

@@ -1,0 +1,98 @@
+{"day":7,"range":"0241–0280","words":[
+{"n":"0241","w":"trigger","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 촉발하다, 일으키다 / [명] 도화선, 계기", "en": "Dust can *trigger* sneezing; it's a common *trigger*.", "ko": "먼지는 재채기를 *일으킬* 수 있다. 흔한 *계기*다."},
+ {"id": "b", "m": "[동] 작동시키다 / [명] 방아쇠", "en": "Smoke *triggered* the fire alarm.", "ko": "연기가 화재경보기를 *작동시켰다*."}]},
+{"n":"0242","w":"replicate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 모사하다, 복사하다", "en": "Other labs could not *replicate* his results.", "ko": "다른 연구소들은 그의 결과를 *복사해 내지* 못했다."},
+ {"id": "b", "m": "[동] (바이러스 등이) 자기 복제를 하다", "en": "Viruses *replicate* quickly inside our cells.", "ko": "바이러스는 우리 세포 안에서 빠르게 *자기 복제를 한다*."}]},
+{"n":"0243","w":"deprive","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 빼앗다, 박탈하다", "en": "The noise *deprived* me of sleep all night.", "ko": "소음이 밤새 내 잠을 *빼앗았다*."}]},
+{"n":"0244","w":"complex","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 복잡한 (=complicated); 복합의", "en": "The human brain is a very *complex* organ.", "ko": "인간의 뇌는 아주 *복잡한* 기관이다."},
+ {"id": "b", "m": "[명] 복합 건물", "en": "The new sports *complex* has a pool and a gym.", "ko": "새 스포츠 *복합 건물*에는 수영장과 체육관이 있다."},
+ {"id": "c", "m": "[명] 콤플렉스", "en": "She has a *complex* about her height.", "ko": "그녀는 키에 *콤플렉스*가 있다."}]},
+{"n":"0245","w":"refund","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 환불(액) / [동] 환불하다", "en": "The shoes were broken, so the store *refunded* me; I got a full *refund*.", "ko": "신발이 망가져서 가게가 *환불해* 주었고, 나는 전액 *환불*을 받았다."}]},
+{"n":"0246","w":"discard","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 버리다, 폐기하다 (=throw away)", "en": "*Discard* the old milk; it smells bad.", "ko": "오래된 우유는 *버려라*. 냄새가 고약해."}]},
+{"n":"0247","w":"overload","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 과적하다, 너무 많이 부과하다 / [명] 지나치게 많음", "en": "Don't *overload* the boat, or it will sink.", "ko": "배에 *과적하지* 마라, 안 그러면 가라앉는다."}]},
+{"n":"0248","w":"astonished","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 깜짝 놀란 (=amazed)", "en": "We were *astonished* to see snow in May.", "ko": "우리는 5월에 눈을 보고 *깜짝 놀랐다*."}]},
+{"n":"0249","w":"neuroscience","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 신경과학", "en": "*Neuroscience* studies how the brain and nerves work.", "ko": "*신경과학*은 뇌와 신경이 어떻게 작동하는지 연구한다."}]},
+{"n":"0250","w":"mammal","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 포유동물", "en": "Whales are *mammals*, so they feed their babies milk.", "ko": "고래는 *포유동물*이라서 새끼에게 젖을 먹인다."}]},
+{"n":"0251","w":"figure","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수치; 도표", "en": "The *figures* show that sales doubled this year.", "ko": "*수치*는 올해 매출이 두 배가 되었음을 보여 준다."},
+ {"id": "b", "m": "[명] (중요) 인물; 모습 / [동] 중요하다", "en": "King Sejong is a great *figure* in Korean history.", "ko": "세종대왕은 한국 역사에서 위대한 *인물*이다."},
+ {"id": "c", "m": "[동] 생각[판단]하다", "en": "I *figured* you'd be hungry, so I made dinner.", "ko": "네가 배고플 거라고 *생각해서* 저녁을 만들었어."}]},
+{"n":"0252","w":"regulate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 규제하다, 통제하다", "en": "The government *regulates* how much factories can pollute.", "ko": "정부는 공장이 오염시킬 수 있는 양을 *규제한다*."},
+ {"id": "b", "m": "[동] 조절하다, 조정하다", "en": "Sweating helps *regulate* body temperature.", "ko": "땀은 체온을 *조절하는* 데 도움이 된다."}]},
+{"n":"0253","w":"commute","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 통근하다 / [명] 통근 (거리)", "en": "He *commutes* by subway; his *commute* takes an hour.", "ko": "그는 지하철로 *통근하는데*, *통근*에 한 시간이 걸린다."}]},
+{"n":"0254","w":"isolate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 격리하다, 고립시키다", "en": "Sick patients were *isolated* to stop the virus.", "ko": "바이러스를 막으려고 아픈 환자들을 *격리했다*."},
+ {"id": "b", "m": "[동] 분리하다", "en": "Scientists *isolated* the gene that causes the disease.", "ko": "과학자들은 그 병을 일으키는 유전자를 *분리했다*."}]},
+{"n":"0255","w":"spatial","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 공간의, 공간적인", "en": "Pilots need good *spatial* skills to judge distance.", "ko": "조종사는 거리를 판단하는 좋은 *공간* 능력이 필요하다."}]},
+{"n":"0256","w":"advent","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 출현, 도래", "en": "The *advent* of the internet changed how we shop.", "ko": "인터넷의 *출현*은 우리가 쇼핑하는 방식을 바꾸었다."}]},
+{"n":"0257","w":"flip","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 홱 뒤집다 / [명] 톡 던지기; 공중제비", "en": "*Flip* the pancake when bubbles appear.", "ko": "거품이 생기면 팬케이크를 *홱 뒤집어라*."}]},
+{"n":"0258","w":"previous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 이전의, 앞의 (=prior)", "en": "My *previous* phone was slower than this one.", "ko": "*이전의* 내 휴대폰은 이것보다 느렸다."}]},
+{"n":"0259","w":"exclusive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 독점적인; 배타적인 / [명] 독점 기사", "en": "The paper got an *exclusive* interview with the star.", "ko": "그 신문은 그 스타와 *독점적인* 인터뷰를 따냈다."},
+ {"id": "b", "m": "[형] 고급의, 고가의", "en": "They stayed at an *exclusive* hotel by the sea.", "ko": "그들은 바닷가의 *고급* 호텔에 묵었다."},
+ {"id": "c", "m": "[형] ~을 제외하고 (↔inclusive)", "en": "The price is $50, *exclusive* of tax.", "ko": "가격은 세금*을 제외하고* 50달러다."}]},
+{"n":"0260","w":"misbehavior","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 버릇없는 태도, 불량한 행동", "en": "The boy was punished for his *misbehavior* in class.", "ko": "그 소년은 수업 중 *불량한 행동*으로 벌을 받았다."}]},
+{"n":"0261","w":"misleading","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 호도[오도]하는, 잘못된 정보[인상]를 주는", "en": "The ad was *misleading*; the toy was much smaller.", "ko": "그 광고는 *잘못된 인상을 주었다*. 장난감은 훨씬 작았다."}]},
+{"n":"0262","w":"metaphor","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 은유, 비유", "en": "\"Life is a journey\" is a common *metaphor*.", "ko": "'인생은 여행이다'는 흔한 *은유*다."}]},
+{"n":"0263","w":"tablet","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 알약", "en": "Take one *tablet* after each meal with water.", "ko": "매 식사 후 물과 함께 *알약*을 하나 드세요."},
+ {"id": "b", "m": "[명] 평판, 서판", "en": "Ancient laws were carved on stone *tablets*.", "ko": "고대의 법은 돌 *서판*에 새겨졌다."}]},
+{"n":"0264","w":"strengthen","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 강화하다, 강화되다 (↔weaken)", "en": "Swimming *strengthens* your back muscles.", "ko": "수영은 등 근육을 *강화한다*."}]},
+{"n":"0265","w":"instrument","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기구; 수단, 방법", "en": "A thermometer is an *instrument* for measuring heat.", "ko": "온도계는 열을 재는 *기구*다."},
+ {"id": "b", "m": "[명] 악기", "en": "She plays three *instruments*, including the violin.", "ko": "그녀는 바이올린을 포함해 세 가지 *악기*를 연주한다."}]},
+{"n":"0266","w":"thereby","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 그렇게 함으로써, 그것 때문에", "en": "He saved money, *thereby* buying a new bike.", "ko": "그는 돈을 모았고, *그렇게 함으로써* 새 자전거를 샀다."}]},
+{"n":"0267","w":"erupt","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 분출하다, 폭발하다", "en": "The volcano *erupted*, sending ash into the sky.", "ko": "화산이 *폭발해서* 하늘로 화산재를 내뿜었다."},
+ {"id": "b", "m": "[동] 일어나다, 발발하다; (감정을) 터뜨리다", "en": "Fighting *erupted* between the two groups.", "ko": "두 집단 사이에 싸움이 *발발했다*."}]},
+{"n":"0268","w":"entail","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 수반하다, 포함하다 (=involve)", "en": "Being a nurse *entails* working at night.", "ko": "간호사가 되는 것은 야간 근무를 *수반한다*."}]},
+{"n":"0269","w":"prefer","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (~을) 더 좋아하다, 선호하다", "en": "I *prefer* tea to coffee.", "ko": "나는 커피보다 차를 *더 좋아한다*."}]},
+{"n":"0270","w":"intuitive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 직감적인, 직관적인 (=instinctive)", "en": "This app is so *intuitive* that you need no manual.", "ko": "이 앱은 아주 *직관적이라* 설명서가 필요 없다."},
+ {"id": "b", "m": "[형] 직감력이 있는, 감이 뛰어난", "en": "An *intuitive* teacher knows when a student is sad.", "ko": "*감이 뛰어난* 교사는 학생이 슬플 때를 안다."}]},
+{"n":"0271","w":"diversify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 다각화하다, 다양화하다; 변화를 주다", "en": "The farm *diversified* by growing fruit as well as rice.", "ko": "그 농장은 쌀뿐 아니라 과일도 길러 *다각화했다*."}]},
+{"n":"0272","w":"reflect","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 반사하다; (거울 등에) 비치다, 비추다", "en": "The lake *reflected* the mountains like a mirror.", "ko": "호수는 거울처럼 산을 *비추었다*."},
+ {"id": "b", "m": "[동] 반영하다", "en": "Her face *reflected* her joy.", "ko": "그녀의 얼굴은 기쁨을 *반영했다*."},
+ {"id": "c", "m": "[동] 숙고하다", "en": "Take time to *reflect* on your mistakes.", "ko": "시간을 들여 네 실수를 *숙고해라*."}]},
+{"n":"0273","w":"gossip","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (남에 대한 좋지 못한) 소문, 험담 / [동] 험담을 하다", "en": "They *gossiped* about their boss, but it was just *gossip*.", "ko": "그들은 상사에 대해 *험담을 했지만* 그건 그냥 *소문*이었다."}]},
+{"n":"0274","w":"correlation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 연관성, 상관관계", "en": "There is a strong *correlation* between smoking and cancer.", "ko": "흡연과 암 사이에는 강한 *상관관계*가 있다."}]},
+{"n":"0275","w":"generate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 발생시키다, 만들어 내다 (=create)", "en": "Wind turbines *generate* electricity.", "ko": "풍력 발전기는 전기를 *만들어 낸다*."}]},
+{"n":"0276","w":"conceptualize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 개념화하다", "en": "Young kids find it hard to *conceptualize* time, like \"next year.\"", "ko": "어린아이들은 '내년' 같은 시간을 *개념화하기* 어려워한다."}]},
+{"n":"0277","w":"marvel","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 경이로워하다, 경탄하다 / [명] 경이(로운 사람[것])", "en": "Visitors *marvel* at the statue, a *marvel* of ancient art.", "ko": "방문객들은 고대 예술의 *경이*인 그 조각상에 *경탄한다*."}]},
+{"n":"0278","w":"marble","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 대리석", "en": "The statue was carved from white *marble*.", "ko": "그 조각상은 흰 *대리석*으로 깎아 만들었다."},
+ {"id": "b", "m": "[명] 구슬", "en": "The kids played with colorful glass *marbles*.", "ko": "아이들은 알록달록한 유리 *구슬*을 가지고 놀았다."}]},
+{"n":"0279","w":"permanent","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 영구적인", "en": "After years abroad, he found a *permanent* home in Seoul.", "ko": "해외에서 몇 년을 보낸 뒤 그는 서울에 *영구적인* 집을 마련했다."}]},
+{"n":"0280","w":"temporary","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 임시의; 일시적인", "en": "Before that, he lived in *temporary* housing.", "ko": "그전에 그는 *임시* 숙소에서 살았다."}]}]}
