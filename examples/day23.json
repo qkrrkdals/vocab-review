@@ -1,0 +1,95 @@
+{"day":23,"range":"0881–0920","words":[
+{"n":"0881","w":"render","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (어떤 상태가 되게) 하다, 만들다", "en": "The shock *rendered* him speechless.", "ko": "그 충격은 그를 말문이 막히게 *만들었다*."},
+ {"id": "b", "m": "[동] 주다, 제공하다", "en": "Thank you for the help you *rendered* us.", "ko": "우리에게 *제공해* 주신 도움에 감사드립니다."},
+ {"id": "c", "m": "[동] 표현하다", "en": "The artist *rendered* the sunset in bright colors.", "ko": "화가는 석양을 밝은 색으로 *표현했다*."}]},
+{"n":"0882","w":"neurological","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 신경의, 신경학의", "en": "Parkinson's is a *neurological* disease of the brain.", "ko": "파킨슨병은 뇌의 *신경* 질환이다."}]},
+{"n":"0883","w":"physiology","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 생리학; 생리(生理)", "en": "*Physiology* studies how the heart and lungs work.", "ko": "*생리학*은 심장과 폐가 어떻게 작동하는지 연구한다."}]},
+{"n":"0884","w":"assemble","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 모이다, 모으다", "en": "Students *assembled* in the hall for the meeting.", "ko": "학생들은 모임을 위해 강당에 *모였다*."},
+ {"id": "b", "m": "[동] 조립하다 (↔disassemble)", "en": "It took me an hour to *assemble* the desk.", "ko": "책상을 *조립하는* 데 한 시간이 걸렸다."}]},
+{"n":"0885","w":"premise","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (주장의) 전제", "en": "His argument is based on a false *premise*.", "ko": "그의 주장은 잘못된 *전제*에 바탕을 두고 있다."}]},
+{"n":"0886","w":"dramatize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 극화하다, 각색하다", "en": "The story of his life was *dramatized* for TV.", "ko": "그의 인생 이야기가 TV용으로 *극화되었다*."},
+ {"id": "b", "m": "[동] 과장하다, 극적으로 보이게 하다", "en": "Don't *dramatize*; it's only a small cut.", "ko": "*과장하지* 마. 작게 베인 것뿐이야."}]},
+{"n":"0887","w":"circular","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 원형의, 둥근", "en": "We sat around a *circular* table.", "ko": "우리는 *원형* 탁자에 둘러앉았다."},
+ {"id": "b", "m": "[형] 순환하는", "en": "Water moves in a *circular* path from sea to sky.", "ko": "물은 바다에서 하늘로 *순환하는* 경로를 따라 움직인다."}]},
+{"n":"0888","w":"interior","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 내부 / [형] 내부의 (↔exterior)", "en": "The *interior* of the house was painted white.", "ko": "그 집 *내부*는 흰색으로 칠해져 있었다."}]},
+{"n":"0889","w":"necessitate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~을 필요하게 만들다", "en": "The broken leg *necessitated* surgery.", "ko": "부러진 다리는 수술을 *필요하게 만들었다*."}]},
+{"n":"0890","w":"aquatic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 물속에 사는, 수생의", "en": "Fish and whales are *aquatic* animals.", "ko": "물고기와 고래는 *물속에 사는* 동물이다."}]},
+{"n":"0891","w":"ensure","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 확실하게 하다, 보장하다 (=make sure)", "en": "Wear a helmet to *ensure* your safety.", "ko": "안전을 *보장하려면* 헬멧을 써라."}]},
+{"n":"0892","w":"quest","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 탐구, 탐색; 추구", "en": "Humans continue their *quest* for life on other planets.", "ko": "인류는 다른 행성의 생명체 *탐색*을 계속하고 있다."}]},
+{"n":"0893","w":"arctic","confusable":false,"ex":[
+ {"id": "a", "m": "[명] ((the A~)) 북극 (지방) / [형] ((A~)) 북극의, 북극 지방의", "en": "Polar bears live in the *Arctic*.", "ko": "북극곰은 *북극 지방*에 산다."},
+ {"id": "b", "m": "[형] 몹시 추운", "en": "We stayed inside during the *arctic* winter.", "ko": "우리는 *몹시 추운* 겨울 동안 실내에 머물렀다."}]},
+{"n":"0894","w":"atmosphere","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 공기, 대기", "en": "The Earth's *atmosphere* protects us from the sun's rays.", "ko": "지구의 *대기*는 태양 광선으로부터 우리를 보호한다."},
+ {"id": "b", "m": "[명] 분위기, 환경", "en": "The café has a warm and friendly *atmosphere*.", "ko": "그 카페는 따뜻하고 친근한 *분위기*다."}]},
+{"n":"0895","w":"blueprint","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 청사진, 설계도, 계획", "en": "The architect showed us the *blueprint* of the house.", "ko": "건축가는 우리에게 그 집의 *설계도*를 보여 주었다."}]},
+{"n":"0896","w":"airborne","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 비행 중인, 공기로 운반되는", "en": "Some viruses are *airborne* and spread through the air.", "ko": "일부 바이러스는 *공기로 운반되어* 공중으로 퍼진다."}]},
+{"n":"0897","w":"soar","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 급등하다, 치솟다 (↔plunge)", "en": "House prices *soared* last year.", "ko": "작년에 집값이 *치솟았다*."},
+ {"id": "b", "m": "[동] 날아오르다; 솟아 있다", "en": "The eagle *soared* high above the mountains.", "ko": "독수리가 산 위로 높이 *날아올랐다*."}]},
+{"n":"0898","w":"confront","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (문제·어려움 등에) 직면하다; 맞서다", "en": "We must *confront* the problem, not hide from it.", "ko": "우리는 그 문제를 피하지 말고 *맞서야* 한다."}]},
+{"n":"0899","w":"primate","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 영장류", "en": "Monkeys, apes, and humans are all *primates*.", "ko": "원숭이, 유인원, 인간은 모두 *영장류*다."}]},
+{"n":"0900","w":"mischievous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 짓궂은, 말썽꾸러기의; 악의 있는", "en": "The *mischievous* boy hid his sister's shoes.", "ko": "그 *짓궂은* 소년은 누나의 신발을 숨겼다."}]},
+{"n":"0901","w":"constraint","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 강제, 제약, 속박 (=restriction)", "en": "Because of time *constraints*, we skipped lunch.", "ko": "시간 *제약* 때문에 우리는 점심을 걸렀다."}]},
+{"n":"0902","w":"arbitrary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 임의의", "en": "Pick an *arbitrary* number between 1 and 10.", "ko": "1에서 10 사이의 *임의의* 숫자를 골라라."},
+ {"id": "b", "m": "[형] 제멋대로의, 독단적인", "en": "The king made *arbitrary* laws without asking anyone.", "ko": "왕은 아무에게도 묻지 않고 *독단적인* 법을 만들었다."}]},
+{"n":"0903","w":"preview","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 시사회, 시연(試演); 예고편 / [동] 시연을 보이다, 시사회를 열다", "en": "We saw a *preview* of the movie before it opened.", "ko": "우리는 개봉 전에 그 영화 *시사회*를 봤다."}]},
+{"n":"0904","w":"clone","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 복제, 클론 / [동] (생물을) 복제하다", "en": "Scientists *cloned* a sheep named Dolly in 1996.", "ko": "과학자들은 1996년에 돌리라는 양을 *복제했다*."}]},
+{"n":"0905","w":"habitat","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 서식지", "en": "Cutting down forests destroys animals' *habitats*.", "ko": "숲을 베는 것은 동물의 *서식지*를 파괴한다."}]},
+{"n":"0906","w":"cosmetic","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 화장품", "en": "She buys *cosmetics* like lipstick online.", "ko": "그녀는 립스틱 같은 *화장품*을 온라인으로 산다."},
+ {"id": "b", "m": "[형] 겉치레의, 허울뿐인", "en": "The changes were only *cosmetic*; nothing really improved.", "ko": "변화는 *겉치레*일 뿐, 실제로 나아진 건 없었다."},
+ {"id": "c", "m": "[형] 성형의", "en": "She had *cosmetic* surgery on her nose.", "ko": "그녀는 코 *성형* 수술을 받았다."}]},
+{"n":"0907","w":"mash","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 으깨다 / [명] 으깬 감자", "en": "*Mash* the boiled potatoes with a fork.", "ko": "삶은 감자를 포크로 *으깨라*."}]},
+{"n":"0908","w":"tragedy","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 비극, 비극적인 일, 참사; 비극 작품 (↔comedy)", "en": "The plane crash was a terrible *tragedy*.", "ko": "그 비행기 추락은 끔찍한 *참사*였다."}]},
+{"n":"0909","w":"belong","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ((to)) (~에) 속하다, (~에) 소속되다", "en": "He *belongs* to the school soccer team.", "ko": "그는 학교 축구팀에 *소속되어* 있다."}]},
+{"n":"0910","w":"approximately","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 거의, 대략", "en": "The trip takes *approximately* two hours.", "ko": "그 여행은 *대략* 두 시간 걸린다."}]},
+{"n":"0911","w":"hollow","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 속이 빈; 움푹한, 우묵한 / [명] 움푹 들어간 곳 (=dip)", "en": "The owl lives in a *hollow* tree.", "ko": "그 올빼미는 *속이 빈* 나무에 산다."}]},
+{"n":"0912","w":"sufficient","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 충분한 (=enough ↔insufficient)", "en": "We have *sufficient* food for a week.", "ko": "우리에게는 일주일 동안 *충분한* 식량이 있다."}]},
+{"n":"0913","w":"reckless","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 무모한, 신중하지 못한 (=rash)", "en": "*Reckless* driving causes many accidents.", "ko": "*무모한* 운전은 많은 사고를 일으킨다."}]},
+{"n":"0914","w":"deforestation","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 삼림 벌채", "en": "*Deforestation* is destroying the rainforests.", "ko": "*삼림 벌채*가 열대 우림을 파괴하고 있다."}]},
+{"n":"0915","w":"recall","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 기억해 내다 / [명] 기억", "en": "I can't *recall* her name.", "ko": "나는 그녀의 이름을 *기억해 낼* 수 없다."},
+ {"id": "b", "m": "[동] 소환하다 / [명] 소환", "en": "The country *recalled* its ambassador from Japan.", "ko": "그 나라는 일본에서 자국 대사를 *소환했다*."},
+ {"id": "c", "m": "[동] 회수하다 / [명] 회수", "en": "The company *recalled* cars with bad brakes.", "ko": "회사는 브레이크가 불량한 차들을 *회수했다*."}]},
+{"n":"0916","w":"atypical","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 이례적인 (↔typical)", "en": "Snow in May is *atypical* here.", "ko": "이곳에서 5월에 눈이 오는 건 *이례적이다*."}]},
+{"n":"0917","w":"elect","confusable":true,"ex":[
+ {"id": "a", "m": "[동] (투표로) 선출하다 / [형] 당선된", "en": "The town *elected* a new mayor, who erected a statue.", "ko": "마을은 새 시장을 *선출했고*, 그는 동상을 세웠다."}]},
+{"n":"0918","w":"erect","confusable":true,"ex":[
+ {"id": "a", "m": "[동] (건조물을) 세우다; 확립하다 / [형] 똑바로 선", "en": "The new mayor *erected* a statue in the park.", "ko": "새 시장은 공원에 동상을 *세웠다*."}]},
+{"n":"0919","w":"vulnerable","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 취약한, 연약한", "en": "Babies are *vulnerable* to disease, not immune.", "ko": "아기들은 면역이 없어서 질병에 *취약하다*."}]},
+{"n":"0920","w":"immune","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 면역(성)의", "en": "After the shot, the baby became *immune* to measles.", "ko": "주사를 맞은 후 아기는 홍역에 *면역*이 생겼다."},
+ {"id": "b", "m": "[형] 영향을 받지 않는", "en": "No one is *immune* to criticism.", "ko": "비판에 *영향을 받지 않는* 사람은 없다."}]}]}

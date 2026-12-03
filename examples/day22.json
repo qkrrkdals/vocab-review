@@ -1,0 +1,89 @@
+{"day":22,"range":"0841–0880","words":[
+{"n":"0841","w":"vomit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 토하다, 게우다 / [명] 구토물", "en": "He felt seasick on the boat and *vomited*.", "ko": "그는 배에서 뱃멀미를 해서 *토했다*."}]},
+{"n":"0842","w":"circumstance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] ((~s)) 상황, 환경, 정황", "en": "Under these *circumstances*, we must cancel the trip.", "ko": "이런 *상황*에서는 여행을 취소해야 한다."}]},
+{"n":"0843","w":"carrier","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 수송[운송] 회사; 운반하는 것", "en": "Mosquitoes are *carriers* of disease.", "ko": "모기는 질병을 *운반하는 것*이다."},
+ {"id": "b", "m": "[명] 항공모함", "en": "Fighter jets took off from the aircraft *carrier*.", "ko": "전투기들이 *항공모함*에서 이륙했다."}]},
+{"n":"0844","w":"liberate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 해방시키다, 자유롭게 하다", "en": "The soldiers *liberated* the prisoners from the camp.", "ko": "군인들은 수용소에서 포로들을 *해방시켰다*."}]},
+{"n":"0845","w":"career","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 직업; 경력, 이력", "en": "She had a long *career* as a nurse.", "ko": "그녀는 간호사로서 오랜 *경력*을 쌓았다."}]},
+{"n":"0846","w":"lengthen","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 길게 하다, 늘이다 (↔shorten)", "en": "The tailor *lengthened* my pants by 3 cm.", "ko": "재단사가 내 바지를 3cm *늘였다*."}]},
+{"n":"0847","w":"mimic","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 흉내 내다, 똑같이 행동하다 (=imitate) / [명] 모방자, 흉내쟁이", "en": "Parrots can *mimic* human voices.", "ko": "앵무새는 사람 목소리를 *흉내 낼* 수 있다."}]},
+{"n":"0848","w":"delight","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기쁨, 즐거움; 기쁨을 주는 것 / [동] 기쁘게 하다 (=please)", "en": "The gift *delighted* her, and she cried with *delight*.", "ko": "선물이 그녀를 *기쁘게 했고*, 그녀는 *기쁨*에 울었다."}]},
+{"n":"0849","w":"visualize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 마음속에 그려보다, 상상하다 (=imagine)", "en": "Close your eyes and *visualize* a quiet beach.", "ko": "눈을 감고 조용한 해변을 *마음속에 그려 봐라*."}]},
+{"n":"0850","w":"outspoken","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 노골적으로[거침없이] 말하는 (=blunt)", "en": "She is *outspoken* and always says what she thinks.", "ko": "그녀는 *거침없이 말하는* 사람이라 늘 생각을 말한다."}]},
+{"n":"0851","w":"governance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 통치, 관리; 통치 방식", "en": "Good *governance* needs honest leaders.", "ko": "좋은 *통치*에는 정직한 지도자가 필요하다."}]},
+{"n":"0852","w":"urban","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 도시의, 도회지의 (↔rural)", "en": "Many people moved from farms to *urban* areas.", "ko": "많은 사람이 농촌에서 *도시* 지역으로 이주했다."}]},
+{"n":"0853","w":"emphasize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 강조하다, 역설하다 (=stress); 크게 말하다", "en": "The teacher *emphasized* the importance of sleep.", "ko": "선생님은 잠의 중요성을 *강조하셨다*."}]},
+{"n":"0854","w":"afloat","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 물에 뜬", "en": "The life jacket kept him *afloat* in the sea.", "ko": "구명조끼 덕분에 그는 바다에서 *물에 뜬* 상태였다."},
+ {"id": "b", "m": "[형] (사업 등이) 빚은 안 질 정도의", "en": "The shop barely stayed *afloat* during the crisis.", "ko": "그 가게는 위기 동안 간신히 *빚은 안 질 정도*로 버텼다."}]},
+{"n":"0855","w":"misconception","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 오해", "en": "It's a common *misconception* that bats are blind.", "ko": "박쥐가 눈이 멀었다는 건 흔한 *오해*다."}]},
+{"n":"0856","w":"rainforest","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 열대 우림", "en": "The Amazon *rainforest* is home to many animals.", "ko": "아마존 *열대 우림*은 많은 동물의 서식처다."}]},
+{"n":"0857","w":"outbreak","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (전쟁·질병 등의) 발생, 발발", "en": "Schools closed after an *outbreak* of flu.", "ko": "독감 *발생* 후 학교들이 문을 닫았다."}]},
+{"n":"0858","w":"precede","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~보다 먼저 일어나다, 선행하다; ~ 앞에 가다", "en": "Lightning *precedes* thunder.", "ko": "번개는 천둥*보다 먼저 일어난다*."}]},
+{"n":"0859","w":"desire","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 바람, 욕구, 열망 / [동] 바라다, 원하다", "en": "He has a strong *desire* to become a doctor.", "ko": "그는 의사가 되려는 강한 *열망*이 있다."}]},
+{"n":"0860","w":"vanish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 사라지다 (=disappear)", "en": "The magician made the coin *vanish*.", "ko": "마술사가 동전을 *사라지게* 했다."}]},
+{"n":"0861","w":"tuck","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 밀어 넣다, 집어넣다; 끼워 넣다", "en": "He *tucked* his shirt into his pants.", "ko": "그는 셔츠를 바지 안에 *집어넣었다*."}]},
+{"n":"0862","w":"embody","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 구체화[구현]하다, 상징하다", "en": "The statue *embodies* freedom.", "ko": "그 조각상은 자유를 *상징한다*."},
+ {"id": "b", "m": "[동] 포함하다, 담다", "en": "The new model *embodies* many new features.", "ko": "새 모델은 많은 새 기능을 *담고* 있다."}]},
+{"n":"0863","w":"conflict","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 대립하다, 충돌하다 / [명] 갈등, 충돌", "en": "Their plans *conflicted*, causing *conflict* in the team.", "ko": "그들의 계획이 *충돌하여* 팀 내 *갈등*을 일으켰다."},
+ {"id": "b", "m": "[명] 싸움, 전투", "en": "The armed *conflict* lasted ten years.", "ko": "그 무력 *전투*는 10년간 계속되었다."}]},
+{"n":"0864","w":"vein","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 정맥, 혈관; (식물의) 잎맥", "en": "The nurse took blood from a *vein* in my arm.", "ko": "간호사가 내 팔의 *정맥*에서 피를 뽑았다."},
+ {"id": "b", "m": "[명] 방식, 태도", "en": "He spoke in a funny *vein* to relax us.", "ko": "그는 우리를 편하게 하려고 재미있는 *방식*으로 말했다."}]},
+{"n":"0865","w":"pregnant","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 임신한", "en": "She is *pregnant* and the baby is due in May.", "ko": "그녀는 *임신*했고 5월이 출산 예정이다."}]},
+{"n":"0866","w":"status","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (법적·사회적) 지위, 신분[자격]", "en": "Doctors have high social *status* in many countries.", "ko": "많은 나라에서 의사는 사회적 *지위*가 높다."},
+ {"id": "b", "m": "[명] (사물의) 상태", "en": "Check the *status* of your order online.", "ko": "주문 *상태*를 온라인으로 확인해라."}]},
+{"n":"0867","w":"mindset","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 사고방식 (=mentality)", "en": "With a positive *mindset*, you can learn from failure.", "ko": "긍정적인 *사고방식*을 가지면 실패에서 배울 수 있다."}]},
+{"n":"0868","w":"pasture","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 초원, 목초지 / [동] (가축이) 풀을 뜯게 하다", "en": "Cows were grazing in the green *pasture*.", "ko": "소들이 푸른 *목초지*에서 풀을 뜯고 있었다."}]},
+{"n":"0869","w":"involuntary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 자기도 모르게 하는, 자발적이지 않은; 본의가 아닌 (↔voluntary)", "en": "Sneezing is an *involuntary* action.", "ko": "재채기는 *자기도 모르게 하는* 행동이다."}]},
+{"n":"0870","w":"overstate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 과장하다 (=exaggerate ↔understate)", "en": "He *overstated* his skills to get the job.", "ko": "그는 일자리를 얻으려고 자기 실력을 *과장했다*."}]},
+{"n":"0871","w":"arithmetic","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 산수, 계산", "en": "Children learn simple *arithmetic* like 2 + 2.", "ko": "아이들은 2 + 2 같은 간단한 *산수*를 배운다."}]},
+{"n":"0872","w":"duration","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 지속 기간[시간]", "en": "Phones must be off for the *duration* of the exam.", "ko": "시험 *시간* 동안 휴대폰은 꺼져 있어야 한다."}]},
+{"n":"0873","w":"apologize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 사과하다", "en": "I *apologized* to her for being late.", "ko": "나는 늦은 것에 대해 그녀에게 *사과했다*."}]},
+{"n":"0874","w":"pave","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (도로 등을) 포장하다", "en": "They *paved* the dirt road with asphalt.", "ko": "그들은 흙길을 아스팔트로 *포장했다*."}]},
+{"n":"0875","w":"spike","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 못 / [동] 못을 박다", "en": "Runners wear shoes with *spikes* to grip the track.", "ko": "육상 선수들은 트랙을 잡으려고 *못*이 박힌 신발을 신는다."},
+ {"id": "b", "m": "[명] (배구의) 스파이크", "en": "She jumped high and hit a powerful *spike*.", "ko": "그녀는 높이 뛰어 강력한 *스파이크*를 날렸다."}]},
+{"n":"0876","w":"sophisticated","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 세련된, 교양 있는", "en": "She wore a *sophisticated* black dress.", "ko": "그녀는 *세련된* 검은 드레스를 입었다."},
+ {"id": "b", "m": "[형] 정교한, 복잡한", "en": "Robots use *sophisticated* computer programs.", "ko": "로봇은 *정교한* 컴퓨터 프로그램을 사용한다."}]},
+{"n":"0877","w":"sociable","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 사교적인, 사교에 능한 (↔unsociable)", "en": "*Sociable* Tom loves social events like parties.", "ko": "*사교적인* 톰은 파티 같은 사교 행사를 좋아한다."}]},
+{"n":"0878","w":"social","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 사회의, 사회적인; 사교의, 사교와 관련된", "en": "Tom also cares about *social* issues like poverty.", "ko": "톰은 빈곤 같은 *사회* 문제에도 관심이 있다."}]},
+{"n":"0879","w":"aboard","confusable":true,"ex":[
+ {"id": "a", "m": "[부] (배·기차·비행기 등에) 탑승한, 승선한 / [전] (배·기차·비행기 등에) 탑승한, 승선한", "en": "All passengers *aboard* the plane were flying abroad.", "ko": "비행기에 *탑승한* 모든 승객은 해외로 가는 중이었다."}]},
+{"n":"0880","w":"abroad","confusable":true,"ex":[
+ {"id": "a", "m": "[부] 해외에, 해외로", "en": "After getting on the plane, she finally went *abroad*.", "ko": "비행기에 탄 후 그녀는 마침내 *해외로* 떠났다."}]}]}
