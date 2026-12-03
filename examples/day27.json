@@ -1,0 +1,96 @@
+{"day":27,"range":"1041–1080","words":[
+{"n":"1041","w":"naive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 순진한, 순진무구한", "en": "It was *naive* of me to believe his lies.", "ko": "그의 거짓말을 믿다니 내가 *순진했다*."}]},
+{"n":"1042","w":"expel","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 퇴학시키다, 제명하다", "en": "He was *expelled* from school for cheating.", "ko": "그는 부정행위로 학교에서 *퇴학당했다*."},
+ {"id": "b", "m": "[동] 추방하다, 내쫓다", "en": "The government *expelled* the foreign spies.", "ko": "정부는 외국 스파이들을 *추방했다*."}]},
+{"n":"1043","w":"flee","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 달아나다, 도피하다", "en": "Many *fled* the war; some have *fled* twice.", "ko": "많은 이가 전쟁에서 *도피했고*, 일부는 두 번 *달아났다*."}]},
+{"n":"1044","w":"surface","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 표면, 수면, 지면 / [형] 표면의 / [동] 수면으로 올라오다", "en": "The whale *surfaced* to breathe at the *surface*.", "ko": "고래가 숨을 쉬려고 *수면으로 올라왔다*."},
+ {"id": "b", "m": "[명] 외관, 겉모습 / [형] 겉보기의 / [동] 나타나다, 표출되다", "en": "On the *surface*, he seemed calm.", "ko": "*겉모습*으로는 그는 차분해 보였다."}]},
+{"n":"1045","w":"scheme","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 계획, 제도; 체계, 구성", "en": "The city started a new recycling *scheme*.", "ko": "시는 새로운 재활용 *제도*를 시작했다."},
+ {"id": "b", "m": "[명] 음모 (=plot) / [동] 계략을 꾸미다 (=plot)", "en": "They *schemed* to steal the gold, but the *scheme* failed.", "ko": "그들은 금을 훔치려고 *계략을 꾸몄지만* 그 *음모*는 실패했다."}]},
+{"n":"1046","w":"edible","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 먹을 수 있는, 식용의", "en": "Some mushrooms are *edible*, but others are poisonous.", "ko": "어떤 버섯은 *먹을 수 있지만* 다른 것은 독이 있다."}]},
+{"n":"1047","w":"allergic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 알레르기성의", "en": "I'm *allergic* to peanuts and break out in a rash.", "ko": "나는 땅콩 *알레르기*가 있어서 두드러기가 난다."},
+ {"id": "b", "m": "[형] ~을 몹시 싫어하는", "en": "My brother is *allergic* to hard work.", "ko": "내 남동생은 힘든 일을 *몹시 싫어한다*."}]},
+{"n":"1048","w":"adverse","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 부정적인, 불리한", "en": "The drug has no *adverse* effects.", "ko": "그 약은 *부정적인* 효과가 없다."}]},
+{"n":"1049","w":"errand","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 심부름, 심부름 가기", "en": "Mom sent me on an *errand* to buy milk.", "ko": "엄마는 나를 우유 사 오는 *심부름*을 보내셨다."}]},
+{"n":"1050","w":"spectator","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (스포츠 행사의) 관중", "en": "Thousands of *spectators* cheered at the stadium.", "ko": "수천 명의 *관중*이 경기장에서 환호했다."}]},
+{"n":"1051","w":"ordinary","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 평범한, 보통의 (↔extraordinary)", "en": "It was just an *ordinary* day with nothing special.", "ko": "특별한 것 없는 *평범한* 하루였다."}]},
+{"n":"1052","w":"keen","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 열망하는, 무척 ~하고 싶은", "en": "She's *keen* to learn Spanish.", "ko": "그녀는 스페인어를 *무척 배우고 싶어 한다*."},
+ {"id": "b", "m": "[형] 강한, 강렬한; 예민한; 치열한", "en": "Dogs have a *keen* sense of smell.", "ko": "개는 *예민한* 후각을 가지고 있다."}]},
+{"n":"1053","w":"comet","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 혜성", "en": "Halley's *Comet* comes near Earth every 76 years.", "ko": "핼리 *혜성*은 76년마다 지구에 가까이 온다."}]},
+{"n":"1054","w":"stable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 안정된; 차분한 (↔unstable)", "en": "The patient's condition is now *stable*.", "ko": "그 환자의 상태는 이제 *안정되었다*."},
+ {"id": "b", "m": "[명] 마구간", "en": "The horses sleep in the *stable* at night.", "ko": "말들은 밤에 *마구간*에서 잔다."}]},
+{"n":"1055","w":"victim","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 희생자, 피해자; 희생물, 희생양", "en": "Many *victims* of the flood lost their homes.", "ko": "홍수 *피해자* 다수가 집을 잃었다."}]},
+{"n":"1056","w":"cohesion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 화합, 결합, 결속; 응집력", "en": "Team *cohesion* is key to winning games.", "ko": "팀 *결속*은 경기에서 이기는 열쇠다."}]},
+{"n":"1057","w":"negotiate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 협상하다, 교섭하다", "en": "The union *negotiated* with the company for higher pay.", "ko": "노조는 임금 인상을 위해 회사와 *협상했다*."},
+ {"id": "b", "m": "[동] (장애물 등을) 넘다, 극복하다", "en": "The truck slowly *negotiated* the sharp turn.", "ko": "트럭은 급커브를 천천히 *넘었다*."}]},
+{"n":"1058","w":"abstract","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 추상적인; 이론적인 / [명] 추상화", "en": "\"Love\" is an *abstract* idea; you can't touch it.", "ko": "\"사랑\"은 *추상적인* 개념이라 만질 수 없다."},
+ {"id": "b", "m": "[명] 개요 / [동] 추출하다; 요약하다", "en": "Read the *abstract* first to see what the paper is about.", "ko": "논문이 무엇에 관한 것인지 알려면 먼저 *개요*를 읽어라."}]},
+{"n":"1059","w":"insult","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 모욕하다 / [명] 모욕", "en": "He *insulted* me by calling me stupid.", "ko": "그는 나를 바보라고 부르며 *모욕했다*."}]},
+{"n":"1060","w":"enrich","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 질을 높이다, 풍부하게 하다", "en": "Travel *enriches* your life with new experiences.", "ko": "여행은 새로운 경험으로 삶을 *풍부하게 한다*."},
+ {"id": "b", "m": "[동] 부유[풍족]하게 하다", "en": "The oil *enriched* the small country.", "ko": "석유는 그 작은 나라를 *부유하게 했다*."}]},
+{"n":"1061","w":"revive","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 회복[소생]시키다, 활기를 되찾다", "en": "The doctor *revived* the man with CPR.", "ko": "의사는 심폐소생술로 그 남자를 *소생시켰다*."},
+ {"id": "b", "m": "[동] (기억 등을) 되살리다; 재상연하다", "en": "The old song *revived* memories of my childhood.", "ko": "그 옛 노래는 어린 시절의 기억을 *되살렸다*."}]},
+{"n":"1062","w":"wrestle","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 몸싸움을 벌이다", "en": "The two boys *wrestled* on the grass.", "ko": "두 소년은 잔디 위에서 *몸싸움을 벌였다*."},
+ {"id": "b", "m": "[동] (힘든 문제를 해결하기 위해) 씨름하다", "en": "I *wrestled* with the math problem for an hour.", "ko": "나는 그 수학 문제와 한 시간 동안 *씨름했다*."}]},
+{"n":"1063","w":"fling","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 내던지다, 내팽개치다; (몸이나 신체 일부를) 던지다, 내밀다", "en": "He *flung* his bag down; he's *flung* it there every day.", "ko": "그는 가방을 *내던졌다*. 매일 거기에 *내팽개친다*."}]},
+{"n":"1064","w":"ideology","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 이데올로기, 이념; 관념", "en": "The two countries fought over political *ideology*.", "ko": "두 나라는 정치 *이념*을 두고 싸웠다."}]},
+{"n":"1065","w":"replace","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 대신하다, 대체하다; 교체하다", "en": "Robots may *replace* many workers in the future.", "ko": "미래에 로봇이 많은 노동자를 *대체할지도* 모른다."},
+ {"id": "b", "m": "[동] 원위치에 놓다", "en": "Please *replace* the books on the shelf after reading.", "ko": "읽은 후에 책을 책장에 *원위치에 놓아* 주세요."}]},
+{"n":"1066","w":"spectrum","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (빛의) 스펙트럼", "en": "A rainbow shows the colors of the *spectrum*.", "ko": "무지개는 *스펙트럼*의 색들을 보여 준다."},
+ {"id": "b", "m": "[명] 범위, 영역", "en": "The club has members from a wide *spectrum* of ages.", "ko": "그 동아리에는 넓은 연령 *범위*의 회원들이 있다."}]},
+{"n":"1067","w":"empathetic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 감정 이입의, 공감의 (=empathic)", "en": "An *empathetic* friend listens and feels your pain.", "ko": "*공감하는* 친구는 귀 기울이고 네 아픔을 느낀다."}]},
+{"n":"1068","w":"portion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 부분, 일부; 몫 / [동] 분배하다", "en": "A large *portion* of my pay goes to rent.", "ko": "내 월급의 큰 *부분*이 집세로 나간다."},
+ {"id": "b", "m": "[명] (음식의) 1인분", "en": "The restaurant serves huge *portions* of pasta.", "ko": "그 식당은 파스타 *1인분*을 엄청 많이 준다."}]},
+{"n":"1069","w":"widespread","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 광범위한, 널리 퍼진", "en": "The belief that carrots help your eyes is *widespread*.", "ko": "당근이 눈에 좋다는 믿음은 *널리 퍼져* 있다."}]},
+{"n":"1070","w":"mend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 수리하다, 수선하다", "en": "Grandma *mended* the hole in my sock.", "ko": "할머니가 내 양말의 구멍을 *수선하셨다*."},
+ {"id": "b", "m": "[동] 해결하다", "en": "They talked to *mend* their broken friendship.", "ko": "그들은 깨진 우정을 *해결하려고* 대화했다."}]},
+{"n":"1071","w":"elastic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 고무로 된; 신축성이 있는, 탄력 있는 / [명] 신축적인 고무줄", "en": "These pants have an *elastic* waist that stretches.", "ko": "이 바지는 늘어나는 *신축성 있는* 허리를 가졌다."}]},
+{"n":"1072","w":"responsible","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 책임이 있는, 책임져야 할 (↔irresponsible)", "en": "Who is *responsible* for this mess?", "ko": "이 엉망진창은 누가 *책임져야* 하니?"}]},
+{"n":"1073","w":"affordable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 살 만한 가격의, 비싸지 않은", "en": "The city needs more *affordable* housing.", "ko": "그 도시에는 *비싸지 않은* 주택이 더 필요하다."}]},
+{"n":"1074","w":"despise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 경멸하다, 혐오하다", "en": "She *despises* people who lie.", "ko": "그녀는 거짓말하는 사람들을 *경멸한다*."}]},
+{"n":"1075","w":"affect","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 영향을 미치다, 작용하다, 영향을 주다", "en": "Lack of sleep *affects* your mood.", "ko": "수면 부족은 기분에 *영향을 미친다*."}]},
+{"n":"1076","w":"contagious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 전염되는, 전염성의; 전염병에 걸린", "en": "Flu is *contagious*, so stay home.", "ko": "독감은 *전염되니* 집에 있어라."}]},
+{"n":"1077","w":"successful","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 성공한, 성공적인 (↔unsuccessful)", "en": "After three successive wins, she felt *successful*.", "ko": "연이은 세 번의 우승 후 그녀는 *성공한* 기분이었다."}]},
+{"n":"1078","w":"successive","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 연속적인, 연이은, (순서가) 다음의", "en": "She won the title for three *successive* years.", "ko": "그녀는 3년 *연속* 우승했다."}]},
+{"n":"1079","w":"undermine","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 쇠퇴시키다, 악화시키다; 기반을 약화하다", "en": "Lies *undermine* the trust that underlies friendship.", "ko": "거짓말은 우정의 바탕이 되는 신뢰를 *약화한다*."}]},
+{"n":"1080","w":"underlie","confusable":true,"ex":[
+ {"id": "a", "m": "[동] ~의 기초가 되다, ~의 근저에 있다, 근거가 되다", "en": "Trust *underlies* friendship; it *underlay* ours.", "ko": "신뢰는 우정의 *기초가 된다*. 우리 우정의 *근저에도 있었다*."}]}]}

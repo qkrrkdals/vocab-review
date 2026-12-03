@@ -1,0 +1,100 @@
+{"day":26,"range":"1001–1040","words":[
+{"n":"1001","w":"abide","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 견디다, 참다", "en": "I can't *abide* people who are rude to waiters.", "ko": "나는 종업원에게 무례한 사람들을 *참을* 수 없다."},
+ {"id": "b", "m": "[동] ((by)) (규칙·약속 등을) 지키다, 준수하다", "en": "All players must *abide* by the rules of the game.", "ko": "모든 선수는 경기 규칙을 *준수해야* 한다."}]},
+{"n":"1002","w":"intense","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 극심한, 강렬한; 치열한", "en": "The *intense* heat made it hard to sleep.", "ko": "*극심한* 더위 때문에 잠들기 힘들었다."},
+ {"id": "b", "m": "[형] 열정적인, 진지한", "en": "He's an *intense* young man who studies all night.", "ko": "그는 밤새 공부하는 *열정적인* 청년이다."}]},
+{"n":"1003","w":"abnormal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 비정상적인, 이상한 (↔normal)", "en": "Snow in July is *abnormal* in Seoul.", "ko": "서울에서 7월에 눈이 오는 건 *비정상적이다*."}]},
+{"n":"1004","w":"fade","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 서서히 사라지다", "en": "The sound of the train *faded* into the distance.", "ko": "기차 소리가 멀리서 *서서히 사라졌다*."},
+ {"id": "b", "m": "[동] (색이) 바래다", "en": "My blue jeans *faded* after many washes.", "ko": "내 청바지는 여러 번 빨아서 색이 *바랬다*."}]},
+{"n":"1005","w":"heritage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 유산(遺産)", "en": "The temple is part of Korea's cultural *heritage*.", "ko": "그 절은 한국 문화*유산*의 일부다."}]},
+{"n":"1006","w":"bilingual","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 2개 언어를 할 줄 아는; 2개 언어의 / [명] 2개 언어를 하는 사람", "en": "She is *bilingual* in Korean and English.", "ko": "그녀는 한국어와 영어 *2개 언어를 할 줄 안다*."}]},
+{"n":"1007","w":"fame","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 명성 (=reputation)", "en": "The singer rose to *fame* after one hit song.", "ko": "그 가수는 히트곡 하나로 *명성*을 얻었다."}]},
+{"n":"1008","w":"internal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 내부의 (↔external); 체내의; 내면의", "en": "The heart and lungs are *internal* organs.", "ko": "심장과 폐는 *체내의* 기관이다."},
+ {"id": "b", "m": "[형] 국내의 (=domestic)", "en": "The country refused to let others interfere in its *internal* affairs.", "ko": "그 나라는 다른 나라가 *국내* 문제에 끼어드는 것을 거부했다."}]},
+{"n":"1009","w":"decay","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 부패, 부식 / [동] 부패하다, 썩다", "en": "Sugar causes tooth *decay*; leaves *decay* in soil.", "ko": "설탕은 치아 *부식*을 일으키고, 낙엽은 흙 속에서 *썩는다*."},
+ {"id": "b", "m": "[명] 쇠퇴 / [동] 쇠퇴하다", "en": "The old town fell into *decay* after the mine closed.", "ko": "광산이 문을 닫은 후 그 옛 마을은 *쇠퇴*했다."}]},
+{"n":"1010","w":"blunt","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 무딘, 뭉툭한 (↔sharp) / [동] 무디게 하다", "en": "This knife is too *blunt* to cut bread.", "ko": "이 칼은 너무 *무뎌서* 빵을 자를 수 없다."},
+ {"id": "b", "m": "[형] 직설적인, 퉁명스러운", "en": "To be *blunt*, your essay is boring.", "ko": "*직설적으로* 말하면, 네 에세이는 지루해."}]},
+{"n":"1011","w":"discriminate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 차별하다", "en": "It's illegal to *discriminate* against people for their race.", "ko": "인종을 이유로 사람을 *차별하는* 것은 불법이다."},
+ {"id": "b", "m": "[동] 식별하다 (=differentiate)", "en": "Babies can *discriminate* their mother's voice from others.", "ko": "아기는 엄마 목소리를 다른 목소리와 *식별할* 수 있다."}]},
+{"n":"1012","w":"expertise","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 전문 지식[기술]", "en": "We need someone with *expertise* in computers.", "ko": "우리는 컴퓨터 *전문 지식*을 가진 사람이 필요하다."}]},
+{"n":"1013","w":"convict","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 유죄를 선고하다 (↔acquit) / [명] 죄인, 죄수", "en": "He was *convicted* of murder, and the *convict* went to jail.", "ko": "그는 살인으로 *유죄를 선고받았고*, 그 *죄수*는 감옥에 갔다."}]},
+{"n":"1014","w":"clan","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 씨족, 일족", "en": "The Scottish *clan* had lived on that land for centuries.", "ko": "그 스코틀랜드 *씨족*은 수 세기 동안 그 땅에 살았다."}]},
+{"n":"1015","w":"fierce","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (행동 등이) 격렬한", "en": "There was *fierce* competition for the prize.", "ko": "그 상을 두고 *격렬한* 경쟁이 있었다."},
+ {"id": "b", "m": "[형] (동물 등이) 사나운", "en": "A *fierce* dog barked at us behind the fence.", "ko": "*사나운* 개가 울타리 뒤에서 우리에게 짖었다."}]},
+{"n":"1016","w":"grab","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 움켜쥐다, 붙잡다; (기회를) 잡다", "en": "He *grabbed* my arm to stop me from falling.", "ko": "그는 내가 넘어지지 않게 내 팔을 *붙잡았다*."}]},
+{"n":"1017","w":"bombard","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 포격하다, 폭격하다", "en": "Enemy ships *bombarded* the coast all night.", "ko": "적의 배들이 밤새 해안을 *포격했다*."},
+ {"id": "b", "m": "[동] (비난·질문 등을) 퍼붓다", "en": "Reporters *bombarded* the star with questions.", "ko": "기자들은 그 스타에게 질문을 *퍼부었다*."}]},
+{"n":"1018","w":"tissue","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (세포) 조직", "en": "Muscle *tissue* is made of many cells.", "ko": "근육 *조직*은 많은 세포로 이루어져 있다."},
+ {"id": "b", "m": "[명] 화장지; 얇은 종이", "en": "She wiped her nose with a *tissue*.", "ko": "그녀는 *화장지*로 코를 닦았다."}]},
+{"n":"1019","w":"norm","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 표준, 일반적인 것; ((~s)) 규범", "en": "Working from home is now the *norm*.", "ko": "재택근무가 이제는 *일반적인 것*이다."}]},
+{"n":"1020","w":"import","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 수입하다 / [명] 수입; ((~s)) 수입품", "en": "Korea *imports* most of its oil from abroad.", "ko": "한국은 석유 대부분을 해외에서 *수입한다*."}]},
+{"n":"1021","w":"asymmetry","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 불균형 (↔symmetry); 비대칭 (↔symmetry)", "en": "Small *asymmetry* between the two eyes is normal.", "ko": "두 눈 사이의 작은 *비대칭*은 정상이다."}]},
+{"n":"1022","w":"blast","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 폭발시키다, 폭파하다 / [명] 폭발", "en": "Workers *blasted* the rock to build a tunnel.", "ko": "인부들은 터널을 만들려고 바위를 *폭파했다*."},
+ {"id": "b", "m": "[명] 큰 소리", "en": "The *blast* of the horn made me jump.", "ko": "경적의 *큰 소리*에 나는 깜짝 놀랐다."}]},
+{"n":"1023","w":"interfere","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 방해하다", "en": "Noise *interferes* with my sleep.", "ko": "소음이 내 잠을 *방해한다*."},
+ {"id": "b", "m": "[동] 참견하다, 간섭하다", "en": "Don't *interfere* in other people's business.", "ko": "남의 일에 *간섭하지* 마라."}]},
+{"n":"1024","w":"sovereign","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (국가가) 자주적인, 독립된 / [명] 주권자, 군주, 국왕", "en": "Korea became a *sovereign* nation again in 1945.", "ko": "한국은 1945년에 다시 *독립된* 국가가 되었다."}]},
+{"n":"1025","w":"unify","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 통일하다, 단일화하다 (=unite ↔divide)", "en": "Germany was *unified* in 1990.", "ko": "독일은 1990년에 *통일되었다*."}]},
+{"n":"1026","w":"evaluate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 평가하다", "en": "Teachers *evaluate* students on their essays.", "ko": "선생님들은 에세이로 학생들을 *평가한다*."}]},
+{"n":"1027","w":"fatal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 치명적인, 죽음에 이르는", "en": "The disease is often *fatal* without treatment.", "ko": "그 병은 치료하지 않으면 종종 *치명적이다*."},
+ {"id": "b", "m": "[형] (부정적으로) 결정적인, 중대한", "en": "Trusting him was a *fatal* mistake.", "ko": "그를 믿은 것은 *결정적인* 실수였다."}]},
+{"n":"1028","w":"carton","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 상자; (음식이나 음료를 담는) 갑, 통", "en": "I bought a *carton* of milk and some eggs.", "ko": "나는 우유 한 *갑*과 달걀 몇 개를 샀다."}]},
+{"n":"1029","w":"enforce","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (법률 등을) 시행하다, 집행하다", "en": "The police *enforce* traffic laws.", "ko": "경찰은 교통법을 *집행한다*."},
+ {"id": "b", "m": "[동] (행동 등을) 강요하다", "en": "You can't *enforce* love; it must be freely given.", "ko": "사랑은 *강요할* 수 없다. 자발적이어야 한다."}]},
+{"n":"1030","w":"flaw","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 결함, 단점 (=defect); 흠, 상처", "en": "A tiny *flaw* in the diamond lowered its price.", "ko": "다이아몬드의 작은 *흠*이 가격을 떨어뜨렸다."}]},
+{"n":"1031","w":"astray","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 길을 잃고, 옳은 길에서 벗어나", "en": "Bad friends led him *astray*.", "ko": "나쁜 친구들이 그를 *옳은 길에서 벗어나게* 했다."}]},
+{"n":"1032","w":"explode","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 폭발하다, 폭파하다", "en": "The bomb *exploded* in the empty building.", "ko": "폭탄이 빈 건물에서 *폭발했다*."},
+ {"id": "b", "m": "[동] 급격히 증가하다", "en": "The city's population *exploded* in the 1970s.", "ko": "그 도시 인구는 1970년대에 *급격히 증가했다*."},
+ {"id": "c", "m": "[동] (감정을) 터뜨리다", "en": "Dad *exploded* with anger when he saw the mess.", "ko": "아빠는 엉망인 것을 보고 화를 *터뜨렸다*."}]},
+{"n":"1033","w":"ingredient","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (음식의) 재료, 성분", "en": "Flour, eggs, and sugar are the main *ingredients*.", "ko": "밀가루, 달걀, 설탕이 주된 *재료*다."},
+ {"id": "b", "m": "[명] 구성 요소, 필요 자질", "en": "Hard work is a key *ingredient* of success.", "ko": "노력은 성공의 핵심 *구성 요소*다."}]},
+{"n":"1034","w":"parallel","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 평행한 / [동] 평행하게 뻗어있다", "en": "The road runs *parallel* to the river.", "ko": "그 도로는 강과 *평행하게* 나 있다."},
+ {"id": "b", "m": "[형] 유사한 / [명] 유사점, 필적하는 것 / [동] 유사하다", "en": "There are *parallels* between the two stories.", "ko": "두 이야기 사이에는 *유사점*이 있다."}]},
+{"n":"1035","w":"choke","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 숨이 막히다, 질식하다, 질식시키다; 목을 조르다", "en": "He *choked* on a fish bone.", "ko": "그는 생선 가시가 걸려 *숨이 막혔다*."}]},
+{"n":"1036","w":"premium","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 보험료, 할증료", "en": "I pay a monthly *premium* for car insurance.", "ko": "나는 자동차 보험으로 매달 *보험료*를 낸다."},
+ {"id": "b", "m": "[형] 아주 높은; 고급의", "en": "This shop sells *premium* coffee beans.", "ko": "이 가게는 *고급* 커피 원두를 판다."}]},
+{"n":"1037","w":"memorable","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 잊지 못할, 기억할 만한, 인상적인", "en": "Our trip to the war memorial was *memorable*.", "ko": "전쟁 기념비로의 여행은 *잊지 못할* 것이었다."}]},
+{"n":"1038","w":"memorial","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 기념비, 기념물 / [형] 추모의, 기념의", "en": "The *memorial* lists the names of soldiers who died.", "ko": "그 *기념비*에는 전사한 군인들의 이름이 적혀 있다."}]},
+{"n":"1039","w":"disability","confusable":true,"ex":[
+ {"id": "a", "m": "[명] (신체적·정신적) 장애", "en": "Despite his *disability*, he never showed an inability to work.", "ko": "그는 *장애*가 있었지만 일을 못하는 모습을 보인 적이 없다."}]},
+{"n":"1040","w":"inability","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 무능, 불능, ~할 수 없음", "en": "His *inability* to swim kept him out of the pool.", "ko": "그는 수영을 *할 수 없어서* 수영장에 들어가지 않았다."}]}]}
