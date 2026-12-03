@@ -686,11 +686,11 @@ $('clearToken').addEventListener('click', () => {
 });
 
 /* ---------- 발음 (기기 내장 음성) ---------- */
-const TTS = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+const TTS = !!window.speechSynthesis && typeof window.SpeechSynthesisUtterance === 'function';
 if (!TTS) document.documentElement.classList.add('no-tts');
 // Apple 기기에 기본으로 들어 있는 장난스러운 효과 음성은 학습용으로 부적합해서 목록에서 뺌
 const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Junior|Kathy|Organ|Pipe Organ|Princess|Ralph|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred)\b/i;
-let rate = LS.get('rate', 0.9);
+let rate = LS.get('rate', 0.9), lastUtter = null;
 function enVoices(){
   if (!TTS) return [];
   return speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang) && !NOVELTY.test(v.name));
@@ -701,6 +701,7 @@ function voiceScore(v){
   if (/premium|enhanced|neural|natural|siri/i.test(v.name)) s += 6;
   if (/samantha|ava|allison|susan|zoe|evan|nathan|google us english|aria|jenny|guy/i.test(v.name)) s += 2;
   if (v.localService) s += 1;
+  if (/^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i.test(v.name)) s -= 3;   // 기계음에 가까운 음성은 뒤로
   return s;
 }
 function pickVoice(){
@@ -711,12 +712,15 @@ function pickVoice(){
 function speak(text){
   if (!TTS || !text) return;
   try {
-    speechSynthesis.cancel();
+    const busy = speechSynthesis.speaking || speechSynthesis.pending;
+    if (busy) speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
     const v = pickVoice();
     if (v){ u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
     u.rate = rate;
-    speechSynthesis.speak(u);
+    lastUtter = u;   // Safari가 읽는 도중 객체를 버려 소리가 끊기는 것 방지
+    // 읽는 중에 cancel 직후 바로 speak하면 Safari가 새 문장을 무시할 때가 있어 잠깐 뒤에 읽음
+    if (busy) setTimeout(() => speechSynthesis.speak(u), 80); else speechSynthesis.speak(u);
   } catch(e){}
 }
 function fillVoices(){
@@ -755,7 +759,7 @@ function runSearch(q){
 $('searchInput').addEventListener('input', e => runSearch(e.target.value));
 $('results').addEventListener('click', e => {
   const r = e.target.closest('.res'); if (!r) return;
-  $('searchInput').blur();
+  $('searchInput').blur(); $('searchInput').value = ''; runSearch('');
   openDeck('d' + r.dataset.day, r.dataset.n);
 });
 

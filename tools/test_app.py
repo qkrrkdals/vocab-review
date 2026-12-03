@@ -63,7 +63,7 @@ def flow(p, name, opts, engine="chromium"):
     page.goto(BASE)
     page.wait_for_selector("#home:not(.hidden) .day")
     page.screenshot(path=str(SHOTS / f"{name}-1-home.png"))
-    page.locator(".day").first.click()
+    page.locator('.day[data-deck="d30"]').click()   # 검사 기준 DAY (survey가 5번째 상자)
     page.wait_for_selector("#study:not(.hidden)")
     nbox = page.locator("#list .card").count()
     check(nbox == 38, f"단어별 상자 38개 (본문 36 + 혼동어 쌍 2) — {nbox}")
@@ -122,7 +122,7 @@ def flow(p, name, opts, engine="chromium"):
     page.screenshot(path=str(SHOTS / f"{name}-4-unknown.png"))
     exs.first.locator(".mark").click()
     check("되돌리기" in exs.first.locator(".mark").inner_text(), "뺌 → 되돌리기")
-    page.select_option("#deckSel", page.locator("#deckSel option").first.get_attribute("value"))
+    page.select_option("#deckSel", "d30")
     pos_is(page, "5 /")
     page.reload()
     page.wait_for_selector("#study:not(.hidden)")
@@ -137,6 +137,120 @@ def flow(p, name, opts, engine="chromium"):
     page.wait_for_timeout(500)
     check(page.evaluate("navigator.serviceWorker.getRegistration().then(r => !!r)"), "service worker 등록")
     check(not errs, "JS 오류 0" + ("" if not errs else f" — {errs}"))
+    b.close()
+
+
+SPY = """window.__said = [];
+if (window.speechSynthesis) { speechSynthesis.speak = u => window.__said.push(u.text); }"""
+NO_TTS = """try { Object.defineProperty(window, 'speechSynthesis', {value: undefined, configurable: true}); } catch (e) {}"""
+
+
+def order(page):
+    return page.eval_on_selector_all("#list .card", "cs => cs.map(c => c.querySelector('.word .meta span').textContent)")
+
+
+def features(p, name, opts):
+    print(f"[{name}] 검색·섞기·발음")
+    b = p.chromium.launch()
+    ctx = b.new_context(**opts)
+    ctx.add_init_script(SPY)
+    page = ctx.new_page()
+    errs = []
+    watch(page, errs)
+    page.goto(BASE)
+    page.wait_for_selector("#home:not(.hidden) .day")
+    # 검색: 영어 표제어
+    page.fill("#searchInput", "survey")
+    page.wait_for_selector("#results .res")
+    first = page.locator("#results .res").first
+    check("survey" in first.inner_text() and "DAY 30" in first.inner_text(), "검색 'survey' → survey (DAY 30) 맨 위")
+    page.screenshot(path=str(SHOTS / f"{name}-6-search.png"))
+    first.click()
+    page.wait_for_selector("#study:not(.hidden)")
+    pos_is(page, "5 /")
+    page.wait_for_timeout(400)
+    top = page.evaluate("(() => { const c = document.querySelector('#list .card[data-i=\"4\"]'), l = document.getElementById('list'); return c.getBoundingClientRect().top - l.getBoundingClientRect().top; })()")
+    check(page.input_value("#deckSel") == "d30" and abs(top) < 40, f"결과 탭 → DAY 30의 survey 상자로 이동 (상자 위치 {top:.0f}px)")
+    page.click("#homeBtn")
+    check(page.input_value("#searchInput") == "" and page.locator("#results .res").count() == 0, "이동 후 검색칸 비움")
+    # 검색: 뜻(m)
+    page.fill("#searchInput", "측량")
+    page.wait_for_selector("#results .res")
+    check(any("survey" in t for t in page.locator("#results .res b").all_inner_texts()), "검색 '측량'(뜻) → survey")
+    page.fill("#searchInput", "zzqx")
+    page.wait_for_timeout(100)
+    check(page.locator("#results .res").count() == 0 and "없습니다" in page.inner_text("#results"), "없는 단어 → 안내")
+    page.fill("#searchInput", "")
+    # 섞기
+    page.locator('.day[data-deck="d30"]').click()
+    page.wait_for_selector("#study:not(.hidden)")
+    orig = order(page)
+    page.evaluate("l=document.getElementById('list'); c=l.querySelectorAll('.card')[7]; l.scrollTop=c.offsetTop-l.offsetTop-14")
+    pos_is(page, "8 /")
+    page.wait_for_timeout(400)
+    check(page.inner_text("#shufBtn") == "섞기", "섞기 버튼")
+    page.click("#shufBtn")
+    pos_is(page, "1 /")
+    mixed = order(page)
+    check(mixed != orig and sorted(mixed) == sorted(orig), "섞기 → 같은 상자들, 순서만 바뀜")
+    check(page.inner_text("#shufBtn") == "원래 순서", "버튼이 '원래 순서'로 바뀜")
+    page.wait_for_timeout(400)   # 덱을 연 직후 0.3초는 위치를 다시 맞추는 중
+    page.evaluate("l=document.getElementById('list'); c=l.querySelectorAll('.card')[2]; l.scrollTop=c.offsetTop-l.offsetTop-14")
+    pos_is(page, "3 /")
+    page.wait_for_timeout(400)
+    page.reload()
+    page.wait_for_selector("#study:not(.hidden)")
+    page.wait_for_timeout(400)
+    check(order(page) == mixed and page.inner_text("#pos").startswith("3 /"), "새로고침 후 섞인 순서·위치 유지")
+    page.click("#homeBtn")
+    check("3 /" in page.inner_text("#resumeWrap"), "홈 '이어서 보기'도 섞인 순서 기준")
+    page.click("#resumeWrap .tile")
+    pos_is(page, "3 /")
+    page.click("#shufBtn")
+    pos_is(page, "8 /")
+    check(order(page) == orig and page.inner_text("#shufBtn") == "섞기", "원래 순서로 복귀 + 원래 보던 위치(8)")
+    page.click("#shufBtn")
+    pos_is(page, "1 /")
+    check(order(page) != orig, "다시 섞으면 새로 섞인 순서로 처음부터")
+    page.click("#shufBtn")
+    pos_is(page, "8 /")
+    # 발음
+    page.evaluate("window.__said.length = 0")
+    box = page.locator('#list .card[data-i="4"]')
+    box.locator(".say").click()
+    box.locator(".ex").nth(1).locator(".spk-btn").click()
+    said = page.evaluate("window.__said")
+    en1 = box.locator(".ex").nth(1).locator(".en").inner_text()
+    check(said[:1] == ["survey"], f"표제어 탭 → 단어 읽기 {said[:1]}")
+    check(len(said) == 2 and said[1] == en1 and "*" not in said[1], f"🔊 → 예문 읽기 (별표 없이) '{said[1:]}'")
+    check(page.locator(".spk-btn").first.is_visible(), "🔊 버튼 보임")
+    check(page.locator("#list .ex.unk").count() == 0 and page.locator("#list .field.veil").count() == 0, "발음 버튼은 몰랐음·가리기를 건드리지 않음")
+    page.click("#homeBtn")
+    page.click("#openSettings")
+    check(page.locator("#voiceSect").is_visible(), "설정에 발음 음성 칸")
+    page.evaluate("window.__said.length = 0")
+    page.click("#voiceTest")
+    check(len(page.evaluate("window.__said")) == 1, "들어 보기 → 읽음")
+    page.click("#closeSettings")
+    check(not errs, "JS 오류 0" + ("" if not errs else f" — {errs}"))
+    ctx.close()
+    # speechSynthesis가 없는 브라우저
+    ctx = b.new_context(**opts)
+    ctx.add_init_script(NO_TTS)
+    page = ctx.new_page()
+    errs = []
+    watch(page, errs)
+    page.goto(BASE)
+    page.wait_for_selector("#home:not(.hidden) .day")
+    page.locator('.day[data-deck="d30"]').click()
+    page.wait_for_selector("#study:not(.hidden)")
+    check(page.evaluate("document.documentElement.classList.contains('no-tts')"), "음성 없음 → no-tts")
+    check(not page.locator(".spk-btn").first.is_visible() and not page.locator(".say .spk").first.is_visible(), "no-tts: 🔊 숨김")
+    page.locator('#list .card[data-i="4"] .say').click()
+    page.click("#homeBtn")
+    page.click("#openSettings")
+    check(not page.locator("#voiceSect").is_visible(), "no-tts: 설정의 음성 칸 숨김")
+    check(not errs, "no-tts JS 오류 0" + ("" if not errs else f" — {errs}"))
     b.close()
 
 
@@ -192,7 +306,7 @@ def sync_test(p):
     phone.goto(BASE)
     phone.wait_for_function(r"/^동기화 \d/.test(document.getElementById('syncLabel').textContent)")
     check(len(store["gists"]) == 1, "첫 동기화: gist 생성")
-    phone.locator(".day").first.click()
+    phone.locator('.day[data-deck="d30"]').click()
     ex = phone.locator("#list .ex").nth(1)
     key = ex.get_attribute("data-k")
     ex.locator(".mark").click()
@@ -217,12 +331,17 @@ def sync_test(p):
 with sync_playwright() as p:
     for n, o in DEVICES.items():
         flow(p, n, o)
+    features(p, "phone", DEVICES["phone"])
+    features(p, "tablet", DEVICES["tablet"])
     try:
         flow(p, "iphone", p.devices["iPhone 13"], "webkit")   # iPhone Safari와 같은 엔진
     except Exception as e:
-        import traceback
-        line = [f for f in traceback.extract_tb(e.__traceback__) if f.filename.endswith("test_app.py")][-1].lineno
-        check(False, f"iPhone(WebKit) 실행 실패 (test_app.py:{line}): {str(e).splitlines()[0]}")
+        if "Executable doesn't exist" in str(e):
+            print("  ⚠ WebKit 브라우저가 설치돼 있지 않아 iPhone 검사 건너뜀 (python -m playwright install webkit)")
+        else:
+          import traceback
+          line = [f for f in traceback.extract_tb(e.__traceback__) if f.filename.endswith("test_app.py")][-1].lineno
+          check(False, f"iPhone(WebKit) 실행 실패 (test_app.py:{line}): {str(e).splitlines()[0]}")
     sync_test(p)
 httpd.shutdown()
 print("\n결과:", "모두 통과" if not fails else f"실패 {len(fails)}건 — {fails}")
