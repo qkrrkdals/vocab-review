@@ -1,0 +1,96 @@
+{"day":18,"range":"0681–0720","words":[
+{"n":"0681","w":"affirm","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 단언하다, 확언하다 (=confirm)", "en": "The witness *affirmed* that she saw the man clearly.", "ko": "목격자는 그 남자를 똑똑히 보았다고 *단언했다*."}]},
+{"n":"0682","w":"aim","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 목표로 삼다, 지향하다 / [명] 목표, 목적 (=purpose)", "en": "We *aim* to finish by Friday; that's our *aim*.", "ko": "우리는 금요일까지 끝내는 것을 *목표로 삼는다*. 그것이 우리의 *목표*다."},
+ {"id": "b", "m": "[동] 겨누다 / [명] 겨냥", "en": "The hunter *aimed* his gun at the deer.", "ko": "사냥꾼은 사슴에게 총을 *겨누었다*."}]},
+{"n":"0683","w":"coincidence","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 우연의 일치; 동시 발생; (생각 등의) 일치", "en": "What a *coincidence*! We have the same birthday.", "ko": "이런 *우연의 일치*가! 우리 생일이 같네."}]},
+{"n":"0684","w":"radioactive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 방사성의, 방사능이 있는", "en": "*Radioactive* waste stays dangerous for thousands of years.", "ko": "*방사성* 폐기물은 수천 년 동안 위험하다."}]},
+{"n":"0685","w":"award","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 수여하다 / [명] 상; 수여", "en": "The school *awarded* her a prize for her essay.", "ko": "학교는 그녀의 에세이에 상을 *수여했다*."}]},
+{"n":"0686","w":"congestion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 혼잡", "en": "Traffic *congestion* is terrible during rush hour.", "ko": "출퇴근 시간에 교통 *혼잡*이 끔찍하다."},
+ {"id": "b", "m": "[명] [의학] (충혈·울혈 등에 의해) 막힘", "en": "This medicine relieves nasal *congestion* from a cold.", "ko": "이 약은 감기로 인한 코 *막힘*을 완화한다."}]},
+{"n":"0687","w":"realistic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 현실적인, 현실성 있는", "en": "Set *realistic* goals that you can reach.", "ko": "네가 이룰 수 있는 *현실적인* 목표를 세워라."},
+ {"id": "b", "m": "[형] 사실적인, 실제 그대로의 (↔unrealistic)", "en": "The painting of the apple is so *realistic*.", "ko": "그 사과 그림은 아주 *사실적이다*."}]},
+{"n":"0688","w":"appropriate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 적절한, 적합한, 알맞은 (↔inappropriate)", "en": "Jeans are not *appropriate* for a wedding.", "ko": "청바지는 결혼식에 *적절하지* 않다."}]},
+{"n":"0689","w":"exploit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (부당하게) 이용하다, 착취하다", "en": "The factory *exploited* children, making them work long hours.", "ko": "그 공장은 아이들에게 오랜 시간 일을 시키며 *착취했다*."},
+ {"id": "b", "m": "[동] (자원 등을) 개발하다", "en": "The country *exploits* its oil to make money.", "ko": "그 나라는 돈을 벌려고 석유를 *개발한다*."},
+ {"id": "c", "m": "[명] 위업, 공적", "en": "Stories of the hero's *exploits* spread far.", "ko": "그 영웅의 *위업*에 관한 이야기가 널리 퍼졌다."}]},
+{"n":"0690","w":"controversial","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 논란이 많은", "en": "The new law is *controversial*; half the people hate it.", "ko": "새 법은 *논란이 많다*. 국민 절반이 싫어한다."}]},
+{"n":"0691","w":"coverage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (방송·신문 등의) 보도", "en": "TV *coverage* of the Olympics lasted all day.", "ko": "올림픽 TV *보도*가 하루 종일 이어졌다."},
+ {"id": "b", "m": "[명] 범위", "en": "Our phone *coverage* is weak in the mountains.", "ko": "우리 휴대폰 통신 *범위*는 산에서 약하다."}]},
+{"n":"0692","w":"adapt","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 적응하다, 적응시키다; (용도·상황에) 맞추다, 조정하다", "en": "Camels have *adapted* to life in the desert.", "ko": "낙타는 사막 생활에 *적응했다*."},
+ {"id": "b", "m": "[동] 각색하다", "en": "The novel was *adapted* into a popular movie.", "ko": "그 소설은 인기 영화로 *각색되었다*."}]},
+{"n":"0693","w":"staple","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 주된, 주요한", "en": "Rice is a *staple* food in Korea.", "ko": "쌀은 한국의 *주된* 식량이다."},
+ {"id": "b", "m": "[명] 스테이플러 침", "en": "I need more *staples* to fasten these papers.", "ko": "이 종이들을 고정하려면 *스테이플러 침*이 더 필요하다."}]},
+{"n":"0694","w":"disguise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 변장하다, 위장하다 / [명] 변장, 위장", "en": "The spy *disguised* himself as a waiter.", "ko": "그 스파이는 웨이터로 *변장했다*."},
+ {"id": "b", "m": "[동] 숨기다", "en": "She tried to *disguise* her sadness with a smile.", "ko": "그녀는 미소로 슬픔을 *숨기려고* 했다."}]},
+{"n":"0695","w":"alienate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 멀어지게 하다; 소외감을 느끼게 하다", "en": "His rude jokes *alienated* his friends.", "ko": "그의 무례한 농담은 친구들을 *멀어지게 했다*."}]},
+{"n":"0696","w":"interplay","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 상호 작용 (=interaction)", "en": "Health depends on the *interplay* of diet and exercise.", "ko": "건강은 식단과 운동의 *상호 작용*에 달려 있다."}]},
+{"n":"0697","w":"correlate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 연관성이 있다; 서로 연관시키다", "en": "High grades *correlate* with good sleep habits.", "ko": "높은 성적은 좋은 수면 습관과 *연관성이 있다*."}]},
+{"n":"0698","w":"viewpoint","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 관점, 시각 (=point of view)", "en": "Try to see the problem from her *viewpoint*.", "ko": "그녀의 *관점*에서 문제를 보려고 해 봐."}]},
+{"n":"0699","w":"article","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 글, 기사", "en": "I read an *article* about space in the newspaper.", "ko": "나는 신문에서 우주에 관한 *기사*를 읽었다."},
+ {"id": "b", "m": "[명] 물품, 품목 (=item)", "en": "Each *article* of clothing costs $10.", "ko": "옷 *품목*마다 10달러다."},
+ {"id": "c", "m": "[명] (조약·계약 등의) 조항", "en": "*Article* 3 of the contract explains the payment.", "ko": "계약서 3*조항*은 지불 방법을 설명한다."}]},
+{"n":"0700","w":"ecology","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 생태(계); 생태학", "en": "Building the dam changed the *ecology* of the river.", "ko": "댐 건설은 강의 *생태계*를 바꾸었다."}]},
+{"n":"0701","w":"cosmopolitan","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 세계적인, 국제적인 / [명] 범세계주의자", "en": "New York is a *cosmopolitan* city with people from everywhere.", "ko": "뉴욕은 각지에서 온 사람들이 사는 *국제적인* 도시다."}]},
+{"n":"0702","w":"passionate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 열정적인, 열렬한", "en": "She is *passionate* about saving animals.", "ko": "그녀는 동물을 구하는 일에 *열정적이다*."}]},
+{"n":"0703","w":"appeal","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 호소[간청]하다 / [명] 호소", "en": "The police *appealed* to the public for information.", "ko": "경찰은 시민들에게 정보를 달라고 *호소했다*."},
+ {"id": "b", "m": "[동] 항소하다 / [명] 항소", "en": "He *appealed* to a higher court after losing.", "ko": "그는 패소한 뒤 상급 법원에 *항소했다*."},
+ {"id": "c", "m": "[동] 마음에 들다 / [명] 매력", "en": "Spicy food doesn't *appeal* to me.", "ko": "매운 음식은 내 *마음에 들지* 않는다."}]},
+{"n":"0704","w":"habitual","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 습관적인; 상습적인", "en": "He's a *habitual* liar; he lies every day.", "ko": "그는 *상습적인* 거짓말쟁이다. 매일 거짓말을 한다."}]},
+{"n":"0705","w":"prehistoric","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 선사 시대의", "en": "*Prehistoric* people painted animals on cave walls.", "ko": "*선사 시대의* 사람들은 동굴 벽에 동물을 그렸다."}]},
+{"n":"0706","w":"relevant","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 관련 있는, 적절한 (↔irrelevant)", "en": "Only ask questions *relevant* to today's topic.", "ko": "오늘 주제와 *관련 있는* 질문만 해라."}]},
+{"n":"0707","w":"refresh","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 생기를 되찾게 하다", "en": "A cold shower *refreshed* me after the run.", "ko": "달리기 후 찬물 샤워가 내게 *생기를 되찾게 했다*."},
+ {"id": "b", "m": "[동] (잔을) 다시 채우다; ~의 기억을 새롭게 하다", "en": "Let me *refresh* your memory with this photo.", "ko": "이 사진으로 네 *기억을 새롭게 해* 줄게."}]},
+{"n":"0708","w":"dialect","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 방언, 사투리", "en": "My grandma speaks the Busan *dialect*.", "ko": "할머니는 부산 *사투리*를 쓰신다."}]},
+{"n":"0709","w":"repertoire","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 레퍼토리, 연주곡목", "en": "The pianist has a large *repertoire* of classical pieces.", "ko": "그 피아니스트는 클래식 곡의 *레퍼토리*가 많다."}]},
+{"n":"0710","w":"amphibian","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 양서류", "en": "Frogs are *amphibians*; they live on land and in water.", "ko": "개구리는 *양서류*다. 땅과 물에서 모두 산다."}]},
+{"n":"0711","w":"comply","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 따르다, 응하다, 준수하다", "en": "All cars must *comply* with safety rules.", "ko": "모든 차는 안전 규칙을 *준수해야* 한다."}]},
+{"n":"0712","w":"neuron","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 뉴런, 신경 세포", "en": "*Neurons* send signals through the brain.", "ko": "*신경 세포*는 뇌를 통해 신호를 보낸다."}]},
+{"n":"0713","w":"submit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 제출하다; 진술하다", "en": "*Submit* your homework by Monday.", "ko": "월요일까지 숙제를 *제출해라*."},
+ {"id": "b", "m": "[동] ((to)) 굴복하다, 복종하다 (=give in)", "en": "The rebels refused to *submit* to the king.", "ko": "반란군은 왕에게 *굴복하기*를 거부했다."}]},
+{"n":"0714","w":"subtle","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 미묘한, 감지하기 어려운 (↔obvious); 교묘한", "en": "There's a *subtle* difference between the two colors.", "ko": "두 색깔 사이에는 *미묘한* 차이가 있다."}]},
+{"n":"0715","w":"diameter","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 지름", "en": "The pizza is 30 cm in *diameter*.", "ko": "그 피자는 *지름*이 30cm다."}]},
+{"n":"0716","w":"dramatically","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 크게, 극적으로", "en": "Prices rose *dramatically* after the storm.", "ko": "폭풍 후에 가격이 *크게* 올랐다."}]},
+{"n":"0717","w":"industrious","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 근면한, 부지런한", "en": "The *industrious* workers built the car in one day.", "ko": "*근면한* 노동자들은 하루 만에 차를 만들었다."}]},
+{"n":"0718","w":"industrial","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 산업의, 공업의; 공업용의", "en": "They work in a large *industrial* area near the port.", "ko": "그들은 항구 근처의 큰 *공업* 지역에서 일한다."}]},
+{"n":"0719","w":"prey","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 먹이; 희생(물) / [동] ((on)) 잡아먹다, 희생물로 삼다", "en": "Owls *prey* on mice, their favorite *prey*.", "ko": "올빼미는 가장 좋아하는 *먹이*인 쥐를 *잡아먹는다*."}]},
+{"n":"0720","w":"pray","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 기도하다, 빌다; 간절히 바라다", "en": "The mice must *pray* that the owl won't see them.", "ko": "쥐들은 올빼미가 자기들을 보지 않기를 *빌어야* 한다."}]}]}

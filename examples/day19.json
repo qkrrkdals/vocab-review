@@ -1,0 +1,96 @@
+{"day":19,"range":"0721–0760","words":[
+{"n":"0721","w":"chunk","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (두툼한) 덩어리; 상당히 많은 양", "en": "He cut the meat into big *chunks*.", "ko": "그는 고기를 큰 *덩어리*로 잘랐다."}]},
+{"n":"0722","w":"garment","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 옷, 의복", "en": "This factory makes *garments* like shirts and dresses.", "ko": "이 공장은 셔츠와 원피스 같은 *의복*을 만든다."}]},
+{"n":"0723","w":"arouse","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 불러일으키다", "en": "The strange box *aroused* my curiosity.", "ko": "그 이상한 상자가 내 호기심을 *불러일으켰다*."},
+ {"id": "b", "m": "[동] 깨우다", "en": "A loud noise *aroused* me from my sleep.", "ko": "큰 소리가 나를 잠에서 *깨웠다*."}]},
+{"n":"0724","w":"landscape","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 풍경, 경치; 풍경화, 산수화 / [동] 조경하다", "en": "The mountain *landscape* was covered with snow.", "ko": "산 *풍경*은 눈으로 덮여 있었다."}]},
+{"n":"0725","w":"instantaneous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 즉각적인", "en": "The medicine had an *instantaneous* effect; the pain stopped at once.", "ko": "그 약은 *즉각적인* 효과가 있었다. 통증이 바로 멈췄다."}]},
+{"n":"0726","w":"erode","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 침식되다, 침식시키다", "en": "Waves slowly *eroded* the cliffs.", "ko": "파도가 천천히 절벽을 *침식시켰다*."},
+ {"id": "b", "m": "[동] 악화되다, (서서히) 약화시키다", "en": "Lies *eroded* the trust between them.", "ko": "거짓말이 그들 사이의 신뢰를 *약화시켰다*."}]},
+{"n":"0727","w":"tide","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 조수(의 간만), 조류", "en": "At low *tide*, we can walk to the island.", "ko": "썰물 *조수* 때는 섬까지 걸어갈 수 있다."},
+ {"id": "b", "m": "[명] (여론의) 흐름; 풍조, 경향", "en": "The *tide* of public opinion turned against the war.", "ko": "여론의 *흐름*이 전쟁 반대로 돌아섰다."}]},
+{"n":"0728","w":"sparkling","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 반짝이는; 재기 넘치는", "en": "Her *sparkling* eyes showed she was happy.", "ko": "그녀의 *반짝이는* 눈은 그녀가 행복하다는 걸 보여 주었다."},
+ {"id": "b", "m": "[형] 거품이 이는, 탄산이 든", "en": "I'd like *sparkling* water with bubbles, please.", "ko": "거품이 있는 *탄산이 든* 물로 주세요."}]},
+{"n":"0729","w":"foremost","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 가장 중요한, 으뜸가는; 맨 앞의, 선두의", "en": "Safety is our *foremost* concern.", "ko": "안전이 우리의 *가장 중요한* 관심사다."}]},
+{"n":"0730","w":"toddler","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 걸음마를 배우는 아이", "en": "The *toddler* took a few steps and fell down.", "ko": "*걸음마를 배우는 아이*가 몇 걸음 걷다가 넘어졌다."}]},
+{"n":"0731","w":"connect","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 잇다, 연결하다; 접속하다", "en": "A long bridge *connects* the island to the city.", "ko": "긴 다리가 섬과 도시를 *잇는다*."},
+ {"id": "b", "m": "[동] 관련짓다", "en": "Police *connected* the man to the robbery.", "ko": "경찰은 그 남자를 강도 사건과 *관련지었다*."}]},
+{"n":"0732","w":"cheat","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 부정행위를 하다 / [명] 사기(꾼)", "en": "He *cheated* on the test by copying his friend.", "ko": "그는 친구 것을 베껴 시험에서 *부정행위를 했다*."},
+ {"id": "b", "m": "[동] 속이다 (=deceive)", "en": "The seller *cheated* us by selling fake bags.", "ko": "판매자는 가짜 가방을 팔아 우리를 *속였다*."}]},
+{"n":"0733","w":"durable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 내구성이 있는, 오래가는", "en": "These *durable* boots will last for years.", "ko": "이 *내구성이 있는* 부츠는 몇 년은 갈 것이다."}]},
+{"n":"0734","w":"proportion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 비율, 부분", "en": "A large *proportion* of students walk to school.", "ko": "학생들 중 많은 *비율*이 걸어서 등교한다."},
+ {"id": "b", "m": "[명] 균형; ((~s)) 크기, 정도", "en": "The statue's head is out of *proportion* to its body.", "ko": "그 조각상의 머리는 몸과 *균형*이 맞지 않는다."}]},
+{"n":"0735","w":"realm","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (지식·활동 등의) 영역, 범위; 왕국", "en": "Time travel is still in the *realm* of fantasy.", "ko": "시간 여행은 아직 공상의 *영역*에 있다."}]},
+{"n":"0736","w":"diverge","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 갈라지다, 나뉘다", "en": "The road *diverges* into two paths here.", "ko": "길은 여기서 두 갈래로 *갈라진다*."}]},
+{"n":"0737","w":"drift","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 표류하다, 떠돌다; 이동하다", "en": "The empty boat *drifted* out to sea.", "ko": "빈 배가 바다로 *표류했다*."},
+ {"id": "b", "m": "[명] 퇴적(물); 흐름, 경향", "en": "Snow piled up in deep *drifts* by the road.", "ko": "길가에 눈이 깊은 *퇴적물*로 쌓였다."}]},
+{"n":"0738","w":"shift","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 변화 / [동] 옮기다, 바꾸다; (의견 등이) 바뀌다", "en": "There was a *shift* in public opinion after the scandal.", "ko": "스캔들 이후 여론에 *변화*가 있었다."},
+ {"id": "b", "m": "[명] 교대 근무", "en": "Nurses work the night *shift* once a week.", "ko": "간호사들은 일주일에 한 번 야간 *교대 근무*를 한다."}]},
+{"n":"0739","w":"aural","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 청각의", "en": "The listening test checks your *aural* skills.", "ko": "듣기 시험은 *청각의* 능력을 확인한다."}]},
+{"n":"0740","w":"foe","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 적(敵), 상대 (=enemy)", "en": "The two countries were old *foes* but are now friends.", "ko": "두 나라는 오랜 *적*이었지만 지금은 친구다."}]},
+{"n":"0741","w":"favorable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 호의적인 (↔unfavorable)", "en": "The movie got *favorable* reviews from critics.", "ko": "그 영화는 평론가들에게 *호의적인* 평을 받았다."},
+ {"id": "b", "m": "[형] 유리한", "en": "Sunny weather was *favorable* for the race.", "ko": "맑은 날씨는 경주에 *유리했다*."}]},
+{"n":"0742","w":"violate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 어기다, 위반하다; 침해하다", "en": "Drivers who *violate* traffic laws must pay a fine.", "ko": "교통법을 *위반하는* 운전자는 벌금을 내야 한다."}]},
+{"n":"0743","w":"gracious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 자애로운, 너그러운; 품위 있는, 우아한", "en": "Our *gracious* host made us feel at home.", "ko": "*너그러운* 주인 덕분에 우리는 편하게 지냈다."}]},
+{"n":"0744","w":"ritual","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (종교적) 의식 / [형] 의식적인", "en": "The wedding *ritual* lasted three days.", "ko": "결혼 *의식*은 사흘 동안 이어졌다."},
+ {"id": "b", "m": "[명] 의례적인 일 / [형] 의례적인", "en": "Coffee in the morning is my daily *ritual*.", "ko": "아침 커피는 나의 매일의 *의례적인 일*이다."}]},
+{"n":"0745","w":"graduate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 졸업하다 / [명] (대학) 졸업생", "en": "She *graduated* in 2020, and now this *graduate* teaches.", "ko": "그녀는 2020년에 *졸업했고*, 이제 그 *졸업생*은 가르치는 일을 한다."}]},
+{"n":"0746","w":"segment","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 부분; 조각 / [동] 나누다, 분할하다", "en": "An orange is *segmented* into about ten *segments*.", "ko": "오렌지는 열 개쯤의 *조각*으로 *나뉜다*."}]},
+{"n":"0747","w":"expedition","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 원정(대), 탐험(대); (짧은) 여행 (=trip)", "en": "The *expedition* reached the top of Everest.", "ko": "그 *원정대*는 에베레스트 정상에 도달했다."}]},
+{"n":"0748","w":"execute","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 처형하다", "en": "The king was *executed* after the revolution.", "ko": "그 왕은 혁명 후 *처형되었다*."},
+ {"id": "b", "m": "[동] 실시하다, 실행하다 (=implement)", "en": "The team *executed* the plan perfectly.", "ko": "그 팀은 계획을 완벽하게 *실행했다*."}]},
+{"n":"0749","w":"retail","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 소매(小賣) / [동] 소매하다; (특정 가격에) 팔리다", "en": "This bag *retails* at $40 in shops.", "ko": "이 가방은 가게에서 40달러에 *팔린다*."}]},
+{"n":"0750","w":"textile","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 직물, 옷감; ((~s)) 섬유 산업", "en": "The town was famous for making cotton *textiles*.", "ko": "그 마을은 면 *직물* 생산으로 유명했다."}]},
+{"n":"0751","w":"excel","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 뛰어나다, 탁월하다", "en": "She *excels* at math and won a national prize.", "ko": "그녀는 수학에 *뛰어나서* 전국 대회 상을 받았다."}]},
+{"n":"0752","w":"grant","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (정식으로) 주다, 수여하다; 승인하다", "en": "The bank *granted* him a loan.", "ko": "은행은 그에게 대출을 *승인했다*."},
+ {"id": "b", "m": "[명] 보조금, 지원금", "en": "She got a government *grant* to study abroad.", "ko": "그녀는 유학을 위한 정부 *보조금*을 받았다."}]},
+{"n":"0753","w":"subordinate","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 부하, 하급자 / [형] (지위가) 하위의", "en": "The boss gave orders to his *subordinates*.", "ko": "상사는 *부하*들에게 지시를 내렸다."},
+ {"id": "b", "m": "[형] 부수적인 (=secondary) / [동] 경시하다", "en": "Money is *subordinate* to happiness.", "ko": "돈은 행복에 비하면 *부수적인* 것이다."}]},
+{"n":"0754","w":"egocentric","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 자기중심의, 이기적인 (=self-centered)", "en": "Young children are *egocentric* and think only of themselves.", "ko": "어린아이들은 *자기중심적이라* 자기 생각만 한다."}]},
+{"n":"0755","w":"politics","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 정치; 정치적 견해", "en": "She wants to go into *politics* and become mayor.", "ko": "그녀는 *정치*에 입문해 시장이 되고 싶어 한다."},
+ {"id": "b", "m": "[명] 정치학 (=political science)", "en": "He studied *politics* at university.", "ko": "그는 대학에서 *정치학*을 공부했다."}]},
+{"n":"0756","w":"earnestly","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 진지하게, 진정으로; 열심히, 열성적으로", "en": "He *earnestly* asked for her forgiveness.", "ko": "그는 *진정으로* 그녀의 용서를 구했다."}]},
+{"n":"0757","w":"popularity","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 인기", "en": "The singer's *popularity* grew after the TV show.", "ko": "그 가수의 *인기*는 TV 쇼 이후 높아졌다."}]},
+{"n":"0758","w":"population","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 인구수, 개체 수; 주민", "en": "The *population* of her hometown is only 3,000.", "ko": "그녀의 고향 *인구수*는 3,000명뿐이다."}]},
+{"n":"0759","w":"respectful","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 존경심을 보이는, 공손한 (↔disrespectful)", "en": "Be *respectful* to older people.", "ko": "어른에게는 *공손해야* 한다."}]},
+{"n":"0760","w":"respective","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 각자의, 각각의", "en": "After class, students went back to their *respective* homes.", "ko": "수업 후 학생들은 *각자의* 집으로 돌아갔다."}]}]}
