@@ -89,8 +89,8 @@
 {"n":"0757","w":"popularity","confusable":true,"ex":[
  {"id": "a", "m": "[명] 인기", "en": "The singer's *popularity* grew after the TV show.", "ko": "그 가수의 *인기*는 TV 쇼 이후 높아졌다."}]},
 {"n":"0758","w":"population","confusable":true,"ex":[
- {"id": "a", "m": "[명] 인구수, 개체 수; 주민", "en": "The *population* of her hometown is only 3,000.", "ko": "그녀의 고향 *인구수*는 3,000명뿐이다."}]},
+ {"id": "a", "m": "[명] 인구수, 개체 수; 주민", "en": "Her popularity grew as the town's *population* grew.", "ko": "마을 *인구수*가 늘면서 그녀의 인기도 커졌다."}]},
 {"n":"0759","w":"respectful","confusable":true,"ex":[
  {"id": "a", "m": "[형] 존경심을 보이는, 공손한 (↔disrespectful)", "en": "Be *respectful* to older people.", "ko": "어른에게는 *공손해야* 한다."}]},
 {"n":"0760","w":"respective","confusable":true,"ex":[
- {"id": "a", "m": "[형] 각자의, 각각의", "en": "After class, students went back to their *respective* homes.", "ko": "수업 후 학생들은 *각자의* 집으로 돌아갔다."}]}]}
+ {"id": "a", "m": "[형] 각자의, 각각의", "en": "The respectful kids bowed and went to their *respective* homes.", "ko": "공손한 아이들은 인사하고 *각자의* 집으로 갔다."}]}]}

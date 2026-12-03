@@ -1,0 +1,103 @@
+{"day":20,"range":"0761–0800","words":[
+{"n":"0761","w":"impersonal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 인간미 없는, 냉담한; 개인적인 것이 개입되지 않은 (↔personal)", "en": "The big hospital felt cold and *impersonal*.", "ko": "그 큰 병원은 차갑고 *인간미 없게* 느껴졌다."}]},
+{"n":"0762","w":"certificate","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 자격증, 수료증, 증명서", "en": "She got a *certificate* after finishing the cooking course.", "ko": "그녀는 요리 과정을 마친 후 *수료증*을 받았다."}]},
+{"n":"0763","w":"incompatible","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (성격이) 안 맞는 (↔compatible); 양립할 수 없는", "en": "They divorced because they were *incompatible*.", "ko": "그들은 성격이 *안 맞아서* 이혼했다."},
+ {"id": "b", "m": "[형] 호환이 안 되는", "en": "This charger is *incompatible* with my phone.", "ko": "이 충전기는 내 휴대폰과 *호환이 안 된다*."}]},
+{"n":"0764","w":"contradict","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 반박하다, 부정하다; 모순되다, 상반되다", "en": "His actions *contradict* his words.", "ko": "그의 행동은 그의 말과 *모순된다*."}]},
+{"n":"0765","w":"artificial","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 인공의, 인조의 (↔natural); 인위적인", "en": "The drink has *artificial* colors, not natural ones.", "ko": "그 음료에는 천연이 아닌 *인공* 색소가 들어 있다."},
+ {"id": "b", "m": "[형] 거짓된, 꾸민", "en": "Her *artificial* smile hid her anger.", "ko": "그녀의 *꾸민* 미소가 분노를 감췄다."}]},
+{"n":"0766","w":"infancy","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 유아기", "en": "He lived in Japan during his *infancy*.", "ko": "그는 *유아기*에 일본에서 살았다."},
+ {"id": "b", "m": "[명] (사업 등의) 초창기", "en": "In its *infancy*, the Internet had few users.", "ko": "*초창기*에 인터넷은 사용자가 거의 없었다."}]},
+{"n":"0767","w":"depress","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 우울하게 하다", "en": "Rainy days always *depress* me.", "ko": "비 오는 날은 항상 나를 *우울하게 한다*."},
+ {"id": "b", "m": "[동] 침체시키다; 하락시키다", "en": "The war *depressed* the economy and prices.", "ko": "전쟁은 경제를 *침체시키고* 물가를 *하락시켰다*."}]},
+{"n":"0768","w":"estimate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 평가하다, 추정하다 / [명] 추정(치), 평가; 견적서", "en": "They *estimate* the tree is 500 years old.", "ko": "그들은 그 나무가 500살이라고 *추정한다*."}]},
+{"n":"0769","w":"seal","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 밀봉[밀폐]하다; 봉[봉인]하다 / [명] 도장; 봉인", "en": "*Seal* the jar tightly to keep the food fresh.", "ko": "음식을 신선하게 보관하려면 병을 단단히 *밀봉해라*."},
+ {"id": "b", "m": "[명] 물개", "en": "A *seal* was lying on the rocks by the sea.", "ko": "*물개* 한 마리가 바닷가 바위에 누워 있었다."}]},
+{"n":"0770","w":"intimidate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 위협하다, 겁주다", "en": "The bully tried to *intimidate* the younger kids.", "ko": "그 불량배는 어린아이들에게 *겁주려고* 했다."}]},
+{"n":"0771","w":"strip","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 옷을 벗다 (=undress); (껍질 등을) 벗기다", "en": "He *stripped* the bark off the branch.", "ko": "그는 나뭇가지의 껍질을 *벗겼다*."},
+ {"id": "b", "m": "[명] 가느다란 조각", "en": "Cut the paper into thin *strips*.", "ko": "종이를 얇고 *가느다란 조각*으로 잘라라."}]},
+{"n":"0772","w":"arise","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 발생하다, 일어나다", "en": "A problem *arose*, and new ones have *arisen* since.", "ko": "문제가 *발생했고*, 그 후 새 문제들이 *일어났다*."}]},
+{"n":"0773","w":"vigorous","confusable":false,"ex":[
+ {"id": "a", "m": "[형] (논쟁 등이) 활발한, 격렬한", "en": "There was a *vigorous* debate about the new law.", "ko": "새 법을 두고 *격렬한* 논쟁이 있었다."},
+ {"id": "b", "m": "[형] (사람 등이) 혈기 왕성한, 건강한", "en": "My grandpa is still *vigorous* and swims daily.", "ko": "할아버지는 여전히 *건강하셔서* 매일 수영하신다."}]},
+{"n":"0774","w":"mold","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 거푸집, 틀 / [동] (틀에 넣어) 만들다", "en": "Pour the hot metal into the *mold* to shape it.", "ko": "뜨거운 금속을 *틀*에 부어 모양을 만들어라."},
+ {"id": "b", "m": "[명] 곰팡이", "en": "The old bread was covered in green *mold*.", "ko": "오래된 빵은 초록 *곰팡이*로 덮여 있었다."}]},
+{"n":"0775","w":"guilty","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 죄책감이 드는", "en": "I feel *guilty* about lying to my mom.", "ko": "엄마에게 거짓말한 게 *죄책감이 든다*."},
+ {"id": "b", "m": "[형] 유죄의 (↔innocent)", "en": "The court found him *guilty* of theft.", "ko": "법원은 그에게 절도 *유죄* 판결을 내렸다."}]},
+{"n":"0776","w":"shrink","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 줄다, 오그라들다; (규모·양이) 감소하다", "en": "My sweater *shrank* in the wash; it has *shrunk* a lot.", "ko": "내 스웨터가 빨래하다 *줄었다*. 많이 *오그라들었다*."},
+ {"id": "b", "m": "[동] 움츠러들다", "en": "The child *shrank* back from the big dog.", "ko": "아이는 큰 개 앞에서 *움츠러들었다*."}]},
+{"n":"0777","w":"liable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] ~하기 쉬운, ~하는 경향이 있는", "en": "Glass is *liable* to break if you drop it.", "ko": "유리는 떨어뜨리면 *깨지기 쉬운* 물건이다."},
+ {"id": "b", "m": "[형] 책임이 있는", "en": "The driver is *liable* for the damage to the car.", "ko": "그 운전자는 차량 손상에 *책임이 있다*."}]},
+{"n":"0778","w":"executive","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (회사의) 경영진, 간부 / [형] 경영의, 간부의", "en": "Top *executives* met to decide the company's future.", "ko": "최고 *경영진*이 회사의 미래를 결정하려고 만났다."},
+ {"id": "b", "m": "[명] ((the)) 행정부", "en": "The *executive* carries out the laws Congress makes.", "ko": "*행정부*는 의회가 만든 법을 집행한다."}]},
+{"n":"0779","w":"eventually","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 결국, 마침내 (=finally, at last)", "en": "After many tries, he *eventually* passed the test.", "ko": "여러 번 시도한 끝에 그는 *마침내* 시험에 합격했다."}]},
+{"n":"0780","w":"resume","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 재개하다, 다시 시작하다; 다시 돌아가다", "en": "The game *resumed* after the rain stopped.", "ko": "비가 그친 후 경기가 *재개되었다*."},
+ {"id": "b", "m": "[명] 이력서", "en": "Send your *resume* to apply for the job.", "ko": "그 일자리에 지원하려면 *이력서*를 보내라."}]},
+{"n":"0781","w":"gratitude","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 고마움, 감사, 감사하는 마음 (↔ingratitude)", "en": "She sent flowers to show her *gratitude*.", "ko": "그녀는 *감사하는 마음*을 표현하려고 꽃을 보냈다."}]},
+{"n":"0782","w":"suspend","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 잠시 중단하다", "en": "Train service was *suspended* due to the snow.", "ko": "눈 때문에 열차 운행이 *잠시 중단되었다*."},
+ {"id": "b", "m": "[동] 정직[정학]시키다", "en": "He was *suspended* from school for fighting.", "ko": "그는 싸움 때문에 *정학당했다*."},
+ {"id": "c", "m": "[동] 매달다", "en": "A lamp was *suspended* from the ceiling.", "ko": "천장에 등이 *매달려* 있었다."}]},
+{"n":"0783","w":"domain","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 영역, 범위; 소유지", "en": "Cooking was once seen as the *domain* of women.", "ko": "요리는 한때 여성의 *영역*으로 여겨졌다."},
+ {"id": "b", "m": "[명] 도메인", "en": "We bought a *domain* name for our website.", "ko": "우리는 웹사이트용 *도메인* 이름을 샀다."}]},
+{"n":"0784","w":"hygiene","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 위생, 위생 상태", "en": "Washing your hands is basic *hygiene*.", "ko": "손 씻기는 기본 *위생*이다."}]},
+{"n":"0785","w":"inhibit","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 억제하다, 저해하다; 못하게 하다", "en": "Cold weather *inhibits* the growth of plants.", "ko": "추운 날씨는 식물의 성장을 *억제한다*."}]},
+{"n":"0786","w":"annual","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 매년의, 연례의; 연간의, 한 해의", "en": "The *annual* festival is held every May.", "ko": "그 *연례* 축제는 매년 5월에 열린다."}]},
+{"n":"0787","w":"dispose","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ((of)) 처리하다, 처분하다", "en": "Please *dispose* of your trash in the bin.", "ko": "쓰레기는 쓰레기통에 *처리해* 주세요."},
+ {"id": "b", "m": "[동] 배치하다", "en": "The general *disposed* his soldiers along the river.", "ko": "장군은 병사들을 강을 따라 *배치했다*."}]},
+{"n":"0788","w":"linkage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 연결; 관련(성) (=connection)", "en": "Studies show a *linkage* between smoking and cancer.", "ko": "연구들은 흡연과 암 사이의 *관련성*을 보여 준다."}]},
+{"n":"0789","w":"consent","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 동의하다, 허락하다 / [명] 승낙, 동의 (=assent ↔dissent); 합의", "en": "Her father *consented* to the marriage.", "ko": "그녀의 아버지는 결혼을 *허락했다*."}]},
+{"n":"0790","w":"rage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 분노, 격노 / [동] 몹시 화를 내다", "en": "He shouted and threw the phone in a *rage*.", "ko": "그는 *분노*에 차서 소리치며 전화기를 던졌다."}]},
+{"n":"0791","w":"indispensable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 필수적인, 없어서는 안 될 (↔dispensable)", "en": "Water is *indispensable* to all life.", "ko": "물은 모든 생명에 *없어서는 안 될* 것이다."}]},
+{"n":"0792","w":"stroke","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 뇌졸중", "en": "He had a *stroke* and couldn't move his arm.", "ko": "그는 *뇌졸중*이 와서 팔을 움직일 수 없었다."},
+ {"id": "b", "m": "[명] (반복 운동의) 한 동작; 치기, 때리기", "en": "She swam with long, strong *strokes*.", "ko": "그녀는 길고 힘찬 *동작*으로 수영했다."},
+ {"id": "c", "m": "[동] 쓰다듬다", "en": "The girl gently *stroked* the cat's back.", "ko": "소녀는 고양이의 등을 부드럽게 *쓰다듬었다*."}]},
+{"n":"0793","w":"assign","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 할당하다, 배정하다, 부과[부여]하다; 선임하다, 임명하다", "en": "The teacher *assigned* us a lot of homework.", "ko": "선생님은 우리에게 숙제를 많이 *부과하셨다*."}]},
+{"n":"0794","w":"accuse","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 고발[고소]하다, 기소하다; 비난하다", "en": "They *accused* him of stealing the money.", "ko": "그들은 그가 돈을 훔쳤다고 *고발했다*."}]},
+{"n":"0795","w":"minister","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 장관, 각료", "en": "The education *minister* announced new school rules.", "ko": "교육부 *장관*이 새 학교 규칙을 발표했다."},
+ {"id": "b", "m": "[명] 성직자, 목사", "en": "The *minister* gave a talk at the church.", "ko": "*목사*가 교회에서 설교를 했다."}]},
+{"n":"0796","w":"panic","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 공포에 질리다 / [명] (갑작스러운) 공포; 공황 상태", "en": "Don't *panic*; stay calm in a fire.", "ko": "화재 시 *공포에 질리지* 말고 침착해라."}]},
+{"n":"0797","w":"genuine","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 진짜의, 진품의 (↔fake)", "en": "The painting, a *genuine* Picasso, shows his *genius*.", "ko": "*진품* 피카소인 그 그림은 그의 천재성을 보여 준다."},
+ {"id": "b", "m": "[형] 진실한, 진심의", "en": "Her apology seemed *genuine*; she cried.", "ko": "그녀의 사과는 *진심*인 것 같았다. 그녀는 울었다."}]},
+{"n":"0798","w":"genius","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 천재; 천재성; 특별한 재능", "en": "Mozart was a musical *genius* who wrote songs at five.", "ko": "모차르트는 다섯 살에 곡을 쓴 음악 *천재*였다."}]},
+{"n":"0799","w":"conscience","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 양심; (양심의) 가책", "en": "My *conscience* hurt, for I was conscious of my lie.", "ko": "내 거짓말을 의식하고 있었기에 *양심*이 아팠다."}]},
+{"n":"0800","w":"conscious","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 의식하는, 지각하는 (↔unconscious)", "en": "I was *conscious* that everyone was looking at me.", "ko": "나는 모두가 나를 보고 있다는 걸 *의식했다*."},
+ {"id": "b", "m": "[형] 의식이 있는 (↔unconscious)", "en": "After the accident, he was still *conscious*.", "ko": "사고 후에도 그는 여전히 *의식이 있었다*."}]}]}

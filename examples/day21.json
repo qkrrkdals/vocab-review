@@ -1,0 +1,99 @@
+{"day":21,"range":"0801–0840","words":[
+{"n":"0801","w":"slope","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 경사지, 비탈 (=incline) / [동] 경사지다, 기울어지다", "en": "We skied down the steep *slope*.", "ko": "우리는 가파른 *비탈*을 스키를 타고 내려갔다."}]},
+{"n":"0802","w":"surplus","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 나머지, 여분, 과잉 (=excess) / [형] 과잉의, 잉여의", "en": "The farm had a *surplus* of apples, so they gave some away.", "ko": "농장에 사과가 *과잉*이라 일부를 나눠 주었다."},
+ {"id": "b", "m": "[명] 흑자", "en": "The company had a trade *surplus* this year.", "ko": "그 회사는 올해 무역 *흑자*를 냈다."}]},
+{"n":"0803","w":"reside","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 살다, 거주하다", "en": "My cousin *resides* in Canada now.", "ko": "내 사촌은 지금 캐나다에 *거주한다*."}]},
+{"n":"0804","w":"presence","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (그 자리에) 있음, 존재, 참석 (↔absence)", "en": "Your *presence* at the party made her happy.", "ko": "네가 파티에 *참석*해서 그녀가 기뻐했다."}]},
+{"n":"0805","w":"adolescent","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 청소년 / [형] 청소년기의", "en": "*Adolescents* often go through *adolescent* mood swings.", "ko": "*청소년*은 종종 *청소년기의* 감정 기복을 겪는다."}]},
+{"n":"0806","w":"roam","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 돌아다니다, 배회하다; (시선이) 천천히 훑다", "en": "Wild horses *roam* freely across the plains.", "ko": "야생마들이 평원을 자유롭게 *돌아다닌다*."}]},
+{"n":"0807","w":"legitimate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 타당한, 합당한 (=reasonable)", "en": "Being sick is a *legitimate* reason to miss class.", "ko": "아픈 것은 수업에 빠질 *타당한* 이유다."},
+ {"id": "b", "m": "[형] 합법적인", "en": "He runs a *legitimate* business and pays taxes.", "ko": "그는 *합법적인* 사업을 하고 세금도 낸다."}]},
+{"n":"0808","w":"depict","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (그림으로) 그리다, 묘사하다; (말로) 묘사하다", "en": "The painting *depicts* a farmer working in the field.", "ko": "그 그림은 들판에서 일하는 농부를 *묘사한다*."}]},
+{"n":"0809","w":"surpass","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 능가하다, 뛰어넘다", "en": "The student *surpassed* her teacher in skill.", "ko": "그 학생은 실력에서 스승을 *능가했다*."}]},
+{"n":"0810","w":"finance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 재무, 재정; ((~s)) 자금 / [동] 자금을 대다 (=fund)", "en": "Her parents *financed* her studies abroad.", "ko": "그녀의 부모님이 그녀의 유학 *자금을 댔다*."}]},
+{"n":"0811","w":"notion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 개념, 관념, 생각 (=idea)", "en": "The *notion* that the Earth is flat is wrong.", "ko": "지구가 평평하다는 *생각*은 틀렸다."}]},
+{"n":"0812","w":"guardian","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 보호자, 후견인", "en": "A child needs a parent or *guardian* to sign this form.", "ko": "아이는 이 서류에 부모나 *보호자*의 서명이 필요하다."},
+ {"id": "b", "m": "[명] 수호자", "en": "The police are *guardians* of public safety.", "ko": "경찰은 공공 안전의 *수호자*다."}]},
+{"n":"0813","w":"paste","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 반죽; (접착용) 풀 / [동] (풀로) 붙이다", "en": "Mix flour and water into a *paste* to glue the paper.", "ko": "밀가루와 물을 섞어 *풀*을 만들어 종이를 붙여라."},
+ {"id": "b", "m": "[동] [컴퓨터] 붙여 넣다", "en": "Copy the link and *paste* it into the chat.", "ko": "링크를 복사해서 채팅창에 *붙여 넣어라*."}]},
+{"n":"0814","w":"remove","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 제거하다, 없애다 (=get rid of); (옷 등을) 벗다", "en": "This soap *removes* stains easily.", "ko": "이 비누는 얼룩을 쉽게 *제거한다*."},
+ {"id": "b", "m": "[동] 해고하다", "en": "He was *removed* from his job for stealing.", "ko": "그는 절도로 직장에서 *해고되었다*."}]},
+{"n":"0815","w":"asset","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 재산, 자산", "en": "Her friendly attitude is a great *asset* to the team.", "ko": "그녀의 친근한 태도는 팀의 큰 *자산*이다."}]},
+{"n":"0816","w":"molecular","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 분자의, 분자로 된", "en": "Scientists study the *molecular* structure of DNA.", "ko": "과학자들은 DNA의 *분자* 구조를 연구한다."}]},
+{"n":"0817","w":"rub","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 문지르다, 맞비비다 / [명] 문지르기, 비비기", "en": "She *rubbed* her cold hands together.", "ko": "그녀는 차가운 두 손을 *맞비볐다*."}]},
+{"n":"0818","w":"spread","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 확산되다, 퍼뜨리다 / [명] 확산, 전파", "en": "The fire *spread* fast, and the news *spread* faster.", "ko": "불은 빠르게 *확산되었고*, 소식은 더 빨리 *퍼졌다*."},
+ {"id": "b", "m": "[동] 펼치다; 펴 바르다", "en": "He *spread* butter on his toast.", "ko": "그는 토스트에 버터를 *펴 발랐다*."}]},
+{"n":"0819","w":"wound","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 상처, 부상 / [동] 상처를 입히다", "en": "The soldier was *wounded* in the leg; the *wound* was deep.", "ko": "그 군인은 다리에 *상처를 입었는데*, *상처*가 깊었다."},
+ {"id": "b", "m": "[동] 감정을 상하게 하다 (=hurt)", "en": "Her cruel words *wounded* him deeply.", "ko": "그녀의 잔인한 말이 그의 *감정을 깊이 상하게 했다*."}]},
+{"n":"0820","w":"stroll","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 거닐다, 산책하다 / [명] (한가로이) 거닐기, 산책", "en": "We *strolled* along the beach after dinner.", "ko": "우리는 저녁 식사 후 해변을 따라 *거닐었다*."}]},
+{"n":"0821","w":"discourse","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 담론, 담화", "en": "Social media has changed political *discourse*.", "ko": "소셜 미디어는 정치 *담론*을 바꾸었다."}]},
+{"n":"0822","w":"furious","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 몹시 화가 난, 격노한", "en": "Mom was *furious* when I broke her vase.", "ko": "내가 꽃병을 깼을 때 엄마는 *몹시 화가 나셨다*."},
+ {"id": "b", "m": "[형] 맹렬한", "en": "The car drove off at a *furious* speed.", "ko": "그 차는 *맹렬한* 속도로 달려갔다."}]},
+{"n":"0823","w":"taboo","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 금지된; 피해야 할 / [명] 금기 (사항)", "en": "In some cultures, eating pork is a *taboo*.", "ko": "어떤 문화에서는 돼지고기를 먹는 것이 *금기*다."}]},
+{"n":"0824","w":"candidate","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (선거) 후보자, 출마자", "en": "Three *candidates* are running for president.", "ko": "세 명의 *후보자*가 대통령 선거에 출마했다."},
+ {"id": "b", "m": "[명] 지원자", "en": "We interviewed five *candidates* for the job.", "ko": "우리는 그 일자리에 대해 다섯 명의 *지원자*를 면접했다."}]},
+{"n":"0825","w":"overwhelm","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 압도하다, 휩싸다; 어찌할 줄 모르게 하다", "en": "She was *overwhelmed* by the amount of work.", "ko": "그녀는 일의 양에 *압도되었다*."}]},
+{"n":"0826","w":"continent","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 대륙", "en": "Africa is the second largest *continent*.", "ko": "아프리카는 두 번째로 큰 *대륙*이다."}]},
+{"n":"0827","w":"steer","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 조종하다, 몰다", "en": "He *steered* the boat around the rocks.", "ko": "그는 바위를 피해 배를 *조종했다*."},
+ {"id": "b", "m": "[동] 나아가게 하다; 이끌다", "en": "The teacher *steered* the talk back to the lesson.", "ko": "선생님은 대화를 다시 수업으로 *이끄셨다*."}]},
+{"n":"0828","w":"interval","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 간격", "en": "Buses come at ten-minute *intervals*.", "ko": "버스는 10분 *간격*으로 온다."},
+ {"id": "b", "m": "[명] (어떤 일 가운데) 사이, 잠깐", "en": "There's a 15-minute *interval* between the two acts.", "ko": "두 막 *사이*에 15분의 휴식이 있다."}]},
+{"n":"0829","w":"restrict","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 제한하다, 한정하다", "en": "The law *restricts* the speed to 30 km/h near schools.", "ko": "법은 학교 근처 속도를 시속 30km로 *제한한다*."}]},
+{"n":"0830","w":"drown","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 익사하다, 익사시키다", "en": "He almost *drowned* when he fell into the deep lake.", "ko": "그는 깊은 호수에 빠져 거의 *익사할* 뻔했다."}]},
+{"n":"0831","w":"spine","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 척추, 등뼈 (=backbone)", "en": "Sit up straight to protect your *spine*.", "ko": "*척추*를 보호하려면 똑바로 앉아라."},
+ {"id": "b", "m": "[명] 가시", "en": "A cactus has sharp *spines* instead of leaves.", "ko": "선인장은 잎 대신 날카로운 *가시*가 있다."}]},
+{"n":"0832","w":"perceive","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (~으로) 여기다", "en": "Many *perceive* him as a hero.", "ko": "많은 사람이 그를 영웅으로 *여긴다*."},
+ {"id": "b", "m": "[동] 감지하다, 인지하다", "en": "Dogs can *perceive* sounds we cannot hear.", "ko": "개는 우리가 들을 수 없는 소리를 *감지할* 수 있다."}]},
+{"n":"0833","w":"disclose","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 밝히다, 폭로하다 (=reveal); 공개하다 (=reveal)", "en": "The company refused to *disclose* its profits.", "ko": "그 회사는 수익 *공개하기*를 거부했다."}]},
+{"n":"0834","w":"rebellion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 반란; 반대, 저항", "en": "The army quickly crushed the *rebellion* against the king.", "ko": "군대는 왕에 대한 *반란*을 빠르게 진압했다."}]},
+{"n":"0835","w":"proper","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 적절한, 알맞은, 제대로 된 (↔improper)", "en": "Wear *proper* shoes for the hike.", "ko": "등산에는 *알맞은* 신발을 신어라."}]},
+{"n":"0836","w":"perish","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 죽다", "en": "Many people *perished* in the earthquake.", "ko": "많은 사람이 지진으로 *죽었다*."},
+ {"id": "b", "m": "[동] 사라지다, 소멸되다", "en": "Old customs *perish* when no one keeps them.", "ko": "아무도 지키지 않으면 옛 관습은 *사라진다*."}]},
+{"n":"0837","w":"detect","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 발견하다, 알아내다, 감지하다", "en": "The alarm *detects* smoke and warns us.", "ko": "그 경보기는 연기를 *감지해서* 우리에게 경고한다."}]},
+{"n":"0838","w":"protect","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 보호하다, 지키다", "en": "An alarm that detects smoke *protects* the family.", "ko": "연기를 감지하는 경보기가 가족을 *지킨다*."},
+ {"id": "b", "m": "[동] (보험 등이) 보장하다 (=cover)", "en": "This insurance *protects* you against fire damage.", "ko": "이 보험은 화재 피해를 *보장한다*."}]},
+{"n":"0839","w":"sensible","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 분별 있는, 현명한", "en": "It was *sensible* of you to save money.", "ko": "네가 돈을 모은 것은 *현명했다*."},
+ {"id": "b", "m": "[형] (옷 등이) 실용적인", "en": "Wear *sensible* shoes, not high heels, for the trip.", "ko": "여행에는 하이힐 말고 *실용적인* 신발을 신어라."},
+ {"id": "c", "m": "[형] 인지하는 (↔insensible)", "en": "He was *sensible* of the danger but went on.", "ko": "그는 위험을 *인지했지만* 계속 나아갔다."}]},
+{"n":"0840","w":"sensitive","confusable":true,"ex":[
+ {"id": "a", "m": "[형] 예민한, 민감한", "en": "Be sensible: wear a hat if your skin is *sensitive*.", "ko": "피부가 *민감하면* 현명하게 모자를 써라."},
+ {"id": "b", "m": "[형] 세심한, 배려심 많은", "en": "A *sensitive* teacher notices when students are sad.", "ko": "*세심한* 선생님은 학생들이 슬플 때 알아챈다."}]}]}
