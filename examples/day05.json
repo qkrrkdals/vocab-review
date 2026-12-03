@@ -1,0 +1,100 @@
+{"day":5,"range":"0161–0200","words":[
+{"n":"0161","w":"adequate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 충분한, 적당한, 적절한 (=sufficient ↔inadequate)", "en": "Make sure you get *adequate* sleep before the exam.", "ko": "시험 전에 *충분한* 잠을 꼭 자라."}]},
+{"n":"0162","w":"symbolic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 상징적인, 상징하는", "en": "The dove is *symbolic* of peace.", "ko": "비둘기는 평화를 *상징한다*."}]},
+{"n":"0163","w":"trait","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (성격적·신체적) 특성, 특징", "en": "Honesty is his best *trait*.", "ko": "정직함이 그의 가장 좋은 *특성*이다."}]},
+{"n":"0164","w":"opportunity","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 기회 (=chance)", "en": "Studying abroad is a great *opportunity* to learn.", "ko": "유학은 배울 수 있는 좋은 *기회*다."}]},
+{"n":"0165","w":"legend","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 전설; 전설적인 인물", "en": "*Legend* says a dragon lived in this lake.", "ko": "*전설*에 따르면 이 호수에 용이 살았다고 한다."},
+ {"id": "b", "m": "[명] (지도의) 범례", "en": "Check the map's *legend* to see what each symbol means.", "ko": "각 기호의 뜻을 알려면 지도의 *범례*를 확인해라."}]},
+{"n":"0166","w":"fragment","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 파편, 조각 / [동] 산산이 부수다, 부서지다", "en": "The vase *fragmented*, and *fragments* of glass were everywhere.", "ko": "꽃병이 *산산이 부서져서* 유리 *조각*이 사방에 있었다."}]},
+{"n":"0167","w":"thorough","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 철저한, 빈틈없는, 철두철미한", "en": "The doctor gave me a *thorough* checkup from head to toe.", "ko": "의사는 머리부터 발끝까지 *철저한* 검진을 해 주었다."}]},
+{"n":"0168","w":"opposite","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 정반대(의 것) / [형] 정반대의", "en": "Hot is the *opposite* of cold.", "ko": "뜨거움은 차가움의 *정반대*다."},
+ {"id": "b", "m": "[형] 맞은편의 / [전] ~의 맞은편에", "en": "The bank is *opposite* the post office.", "ko": "은행은 우체국 *맞은편에* 있다."}]},
+{"n":"0169","w":"summarize","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 요약하다, 간추리다 (=sum up)", "en": "*Summarize* the story in three sentences.", "ko": "그 이야기를 세 문장으로 *요약해라*."}]},
+{"n":"0170","w":"instinct","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 본능, 타고난 소질; 직감", "en": "Birds build nests by *instinct*, not by learning.", "ko": "새는 배워서가 아니라 *본능*으로 둥지를 짓는다."}]},
+{"n":"0171","w":"cell","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 세포", "en": "The human body is made of trillions of *cells*.", "ko": "인간의 몸은 수조 개의 *세포*로 이루어져 있다."},
+ {"id": "b", "m": "[명] 작은 방[칸]; 독방", "en": "The prisoner sat alone in his *cell*.", "ko": "죄수는 *독방*에 홀로 앉아 있었다."}]},
+{"n":"0172","w":"glance","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 흘끗 봄 / [동] 흘끗 보다; 훑어보다", "en": "She *glanced* at the clock; one *glance* told her she was late.", "ko": "그녀는 시계를 *흘끗 보았다*. *흘끗 봄*만으로 늦었다는 걸 알았다."}]},
+{"n":"0173","w":"disperse","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 흩어지다, 흩어지게 하다; 분산시키다", "en": "The crowd *dispersed* after the concert ended.", "ko": "콘서트가 끝나자 군중은 *흩어졌다*."}]},
+{"n":"0174","w":"access","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 접근(권), 접속; 출입 / [동] 접근하다", "en": "Only staff have *access* to this room.", "ko": "직원만 이 방에 *출입*할 수 있다."},
+ {"id": "b", "m": "[명] [컴퓨터] 액세스 / [동] 접근하다", "en": "You need a password to *access* the website.", "ko": "그 웹사이트에 *접근하려면* 비밀번호가 필요하다."}]},
+{"n":"0175","w":"criterion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 표준, 기준, 척도", "en": "Price is my main *criterion* for choosing a phone.", "ko": "가격이 휴대폰을 고르는 내 주요 *기준*이다."}]},
+{"n":"0176","w":"democratic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 민주주의의, 민주적인 (↔undemocratic); 평등한", "en": "In a *democratic* country, people choose their leaders.", "ko": "*민주주의의* 나라에서는 국민이 지도자를 뽑는다."},
+ {"id": "b", "m": "[형] 민주당의", "en": "She voted for the *Democratic* candidate.", "ko": "그녀는 *민주당의* 후보에게 투표했다."}]},
+{"n":"0177","w":"analyze","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 분석하다", "en": "Scientists *analyzed* the water to find the cause.", "ko": "과학자들은 원인을 찾으려고 물을 *분석했다*."}]},
+{"n":"0178","w":"typical","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 전형적인, 대표적인; 보통의, 일반적인", "en": "Rice and kimchi are part of a *typical* Korean meal.", "ko": "밥과 김치는 *전형적인* 한국 식사의 일부다."}]},
+{"n":"0179","w":"statistic","confusable":false,"ex":[
+ {"id": "a", "m": "[명] ((~s)) 통계; ((~s)) 통계학", "en": "*Statistics* show that more people now live alone.", "ko": "*통계*는 이제 더 많은 사람이 혼자 산다는 것을 보여 준다."}]},
+{"n":"0180","w":"slippery","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 미끄러운", "en": "Be careful; the icy road is *slippery*.", "ko": "조심해. 빙판길이 *미끄러워*."},
+ {"id": "b", "m": "[형] 파악하기 힘든", "en": "\"Freedom\" is a *slippery* idea to define.", "ko": "'자유'는 정의하기 *파악하기 힘든* 개념이다."}]},
+{"n":"0181","w":"inevitable","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 피할 수 없는, 필연적인 (=unavoidable)", "en": "Mistakes are *inevitable* when you learn something new.", "ko": "새로운 것을 배울 때 실수는 *피할 수 없다*."}]},
+{"n":"0182","w":"prospect","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 가망, 가능성; 예상", "en": "There is little *prospect* of rain this week.", "ko": "이번 주에는 비가 올 *가능성*이 거의 없다."},
+ {"id": "b", "m": "[명] ((~s)) 전망", "en": "Engineers have good job *prospects* these days.", "ko": "요즘 엔지니어는 취업 *전망*이 좋다."}]},
+{"n":"0183","w":"proposition","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (사업상의) 제안; 일, 과제", "en": "He made me a business *proposition*: open a cafe together.", "ko": "그는 카페를 함께 열자는 사업 *제안*을 했다."},
+ {"id": "b", "m": "[명] 명제, 진술", "en": "\"All people are equal\" is a simple *proposition*.", "ko": "'모든 사람은 평등하다'는 간단한 *명제*다."}]},
+{"n":"0184","w":"equivalent","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 동등한, 맞먹는 / [명] 같은 것, 동등한 것", "en": "One dollar is roughly *equivalent* to 1,300 won.", "ko": "1달러는 대략 1,300원과 *맞먹는다*."}]},
+{"n":"0185","w":"credit","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 신뢰, 신용 / [동] 믿다", "en": "You can buy it on *credit* and pay later.", "ko": "*신용*으로 사고 나중에 갚아도 된다."},
+ {"id": "b", "m": "[명] 공로, 인정 / [동] ~의 공으로 인정하다", "en": "The team *credited* its win to the coach, who got all the *credit*.", "ko": "팀은 승리를 감독*의 공으로 인정했고*, 감독이 모든 *공로*를 인정받았다."},
+ {"id": "c", "m": "[명] (대학의) 학점", "en": "This class is worth three *credits*.", "ko": "이 수업은 3*학점*이다."}]},
+{"n":"0186","w":"intake","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 섭취(량)", "en": "Cut down your sugar *intake* for better health.", "ko": "건강을 위해 설탕 *섭취량*을 줄여라."},
+ {"id": "b", "m": "[명] (채용 등의) 인원수", "en": "The school's *intake* of new students rose this year.", "ko": "올해 그 학교의 신입생 *인원수*가 늘었다."}]},
+{"n":"0187","w":"sharply","confusable":false,"ex":[
+ {"id": "a", "m": "[부] 날카롭게, 신랄하게", "en": "\"Be quiet!\" the teacher said *sharply*.", "ko": "선생님이 \"조용히 해!\"라고 *날카롭게* 말했다."},
+ {"id": "b", "m": "[부] 급격히", "en": "House prices rose *sharply* last year.", "ko": "작년에 집값이 *급격히* 올랐다."}]},
+{"n":"0188","w":"confine","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 국한하다, 한정하다 (=restrict)", "en": "Please *confine* your speech to five minutes.", "ko": "발표를 5분으로 *한정해* 주세요."},
+ {"id": "b", "m": "[동] 가두다, 감금하다", "en": "The owner *confined* the dog to a small cage all day.", "ko": "주인은 개를 하루 종일 작은 우리에 *가두었다*."}]},
+{"n":"0189","w":"advantage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 유리한 점, 이점, 장점 (↔disadvantage)", "en": "Being tall is an *advantage* in basketball.", "ko": "키가 큰 것은 농구에서 *유리한 점*이다."}]},
+{"n":"0190","w":"disturb","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 방해하다; 어지럽히다", "en": "Please don't *disturb* me while I'm studying.", "ko": "공부하는 동안 나를 *방해하지* 마세요."},
+ {"id": "b", "m": "[동] 불안하게 하다", "en": "The news about the war *disturbed* everyone.", "ko": "전쟁 소식은 모두를 *불안하게 했다*."}]},
+{"n":"0191","w":"schema","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (간단한) 도식, (계획이나 이론의) 개요", "en": "The teacher drew a *schema* of the plan on the board.", "ko": "선생님은 칠판에 계획의 *도식*을 그렸다."}]},
+{"n":"0192","w":"feature","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 특징, 특색 / [동] (~한) 특징을 이루다", "en": "The new phone *features* a better camera, its best *feature*.", "ko": "새 휴대폰은 더 좋은 카메라가 *특징을 이루는데*, 그것이 최고의 *특징*이다."},
+ {"id": "b", "m": "[명] 특집 기사", "en": "The magazine ran a *feature* on healthy food.", "ko": "그 잡지는 건강식에 관한 *특집 기사*를 실었다."},
+ {"id": "c", "m": "[명] 이목구비", "en": "She has her mother's delicate *features*.", "ko": "그녀는 엄마의 섬세한 *이목구비*를 닮았다."}]},
+{"n":"0193","w":"desperate","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 자포자기한, 절박한; 절망적인; 필사적인", "en": "The *desperate* swimmer shouted for help.", "ko": "*필사적인* 수영자가 도와 달라고 외쳤다."},
+ {"id": "b", "m": "[형] 간절히 원하는", "en": "After the hike, I was *desperate* for water.", "ko": "등산 후 나는 물을 *간절히 원했다*."}]},
+{"n":"0194","w":"empirical","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 경험[실험]에 따른, 실증적인 (↔theoretical)", "en": "We need *empirical* evidence from experiments, not guesses.", "ko": "우리는 추측이 아니라 *실험에 따른* 증거가 필요하다."}]},
+{"n":"0195","w":"experiment","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 실험, 시험 / [동] 실험하다, 시험하다", "en": "Scientists *experimented* on mice, and the *experiment* worked.", "ko": "과학자들은 쥐에게 *실험했고*, 그 *실험*은 성공했다."}]},
+{"n":"0196","w":"drawback","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 결점, 문제점", "en": "The hotel is nice, but its one *drawback* is the noise.", "ko": "그 호텔은 좋지만 한 가지 *문제점*은 소음이다."}]},
+{"n":"0197","w":"extend","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 확장하다, 확대하다; 연장하다", "en": "The library *extended* its hours until 10 p.m.", "ko": "도서관은 운영 시간을 밤 10시까지 *연장했다*."},
+ {"id": "b", "m": "[동] (팔 등을) 뻗다", "en": "He *extended* his hand to help me up.", "ko": "그는 나를 일으켜 주려고 손을 *뻗었다*."}]},
+{"n":"0198","w":"extent","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 정도, 규모", "en": "But no one knew the *extent* of the damage from the fire.", "ko": "하지만 아무도 그 화재 피해의 *규모*를 알지 못했다."}]},
+{"n":"0199","w":"leak","confusable":true,"ex":[
+ {"id": "a", "m": "[동] (액체·가스 등이) 새다 / [명] 새는 곳; 누출", "en": "Water *leaked* from the roof, so we fixed the *leak*.", "ko": "지붕에서 물이 *새서* 우리는 *새는 곳*을 고쳤다."},
+ {"id": "b", "m": "[동] 누설하다 / [명] 누설", "en": "Someone *leaked* the test answers online.", "ko": "누군가 시험 답을 온라인에 *누설했다*."}]},
+{"n":"0200","w":"lick","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 핥다; (불길 등이) 집어삼키다", "en": "The puppy *licked* the spilled milk off the floor.", "ko": "강아지가 바닥에 흘린 우유를 *핥았다*."}]}]}
