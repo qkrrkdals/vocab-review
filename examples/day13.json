@@ -1,0 +1,97 @@
+{"day":13,"range":"0481–0520","words":[
+{"n":"0481","w":"behalf","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 측, 편; 이익", "en": "I'm writing on *behalf* of my class to thank you.", "ko": "우리 반 *측*을 대표해 감사드리려고 편지를 씁니다."}]},
+{"n":"0482","w":"manuscript","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 원고; 필사본", "en": "The writer sent her *manuscript* to a publisher.", "ko": "그 작가는 자기 *원고*를 출판사에 보냈다."}]},
+{"n":"0483","w":"scatter","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (흩)뿌리다", "en": "The farmer *scattered* seeds across the field.", "ko": "농부는 밭에 씨앗을 *흩뿌렸다*."},
+ {"id": "b", "m": "[동] (사람·동물 등이) 흩어지다, 흩어지게 하다", "en": "The birds *scattered* when the dog ran toward them.", "ko": "개가 달려들자 새들이 *흩어졌다*."}]},
+{"n":"0484","w":"gene","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 유전자, 유전 인자", "en": "Eye color is passed down through *genes*.", "ko": "눈 색깔은 *유전자*를 통해 물려진다."}]},
+{"n":"0485","w":"cater","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (행사에) 맞춤음식을 제공하다", "en": "A local restaurant *catered* our wedding.", "ko": "동네 식당이 우리 결혼식에 *맞춤음식을 제공했다*."}]},
+{"n":"0486","w":"halt","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 정지, 중단 / [동] 정지시키다, 멈추다", "en": "The bus came to a *halt* at the red light.", "ko": "버스는 빨간불에서 *정지*했다."}]},
+{"n":"0487","w":"companion","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 동반자, 동료, 친구", "en": "My dog has been my loyal *companion* for ten years.", "ko": "내 개는 10년 동안 나의 충실한 *친구*였다."},
+ {"id": "b", "m": "[명] (쌍을 이루는 것의) 한쪽, 한 짝", "en": "I lost the *companion* to this glove.", "ko": "나는 이 장갑의 *한 짝*을 잃어버렸다."}]},
+{"n":"0488","w":"acknowledge","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 인정하다", "en": "He finally *acknowledged* that he was wrong.", "ko": "그는 마침내 자기가 틀렸다고 *인정했다*."},
+ {"id": "b", "m": "[동] 감사를 표하다", "en": "The author *acknowledged* her family in the book.", "ko": "작가는 책에서 가족에게 *감사를 표했다*."}]},
+{"n":"0489","w":"intact","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 손상되지 않은, 온전한 (=undamaged)", "en": "The box fell, but the glasses inside were *intact*.", "ko": "상자가 떨어졌지만 안의 유리잔들은 *온전했다*."}]},
+{"n":"0490","w":"assert","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 주장하다, 단언하다", "en": "He *asserted* that he was innocent.", "ko": "그는 자신이 무죄라고 *주장했다*."},
+ {"id": "b", "m": "[동] (권리 등을) 행사하다", "en": "Workers *asserted* their right to rest.", "ko": "노동자들은 쉴 권리를 *행사했다*."}]},
+{"n":"0491","w":"exchange","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 교환하다, 맞바꾸다 / [명] 교환, 교류", "en": "Can I *exchange* this shirt for a bigger one?", "ko": "이 셔츠를 더 큰 것으로 *교환할* 수 있나요?"},
+ {"id": "b", "m": "[동] 환전하다 / [명] 환전; 거래소", "en": "I *exchanged* won for dollars at the airport.", "ko": "나는 공항에서 원화를 달러로 *환전했다*."}]},
+{"n":"0492","w":"sole","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 단 하나의, 유일한 (=only); 독점적인", "en": "She was the *sole* survivor of the crash.", "ko": "그녀는 그 추락 사고의 *유일한* 생존자였다."}]},
+{"n":"0493","w":"flesh","confusable":false,"ex":[
+ {"id": "a", "m": "[명] (사람·동물의) 살, 살코기; 피부", "en": "Lions eat the *flesh* of other animals.", "ko": "사자는 다른 동물의 *살*을 먹는다."},
+ {"id": "b", "m": "[명] (과일의) 과육", "en": "The *flesh* of a mango is sweet and orange.", "ko": "망고의 *과육*은 달고 주황색이다."}]},
+{"n":"0494","w":"locate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] ~의 위치를 찾아내다", "en": "The app helped me *locate* my lost phone.", "ko": "그 앱은 내가 잃어버린 휴대폰*의 위치를 찾아내도록* 도왔다."},
+ {"id": "b", "m": "[동] (특정 위치에) 두다, 설치하다", "en": "The new library is *located* next to the park.", "ko": "새 도서관은 공원 옆에 *위치해* 있다."}]},
+{"n":"0495","w":"stiff","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 뻣뻣한, 빽빽한", "en": "The new leather shoes felt *stiff*.", "ko": "새 가죽 신발은 *뻣뻣했다*."},
+ {"id": "b", "m": "[형] 뻐근한, 결린", "en": "After the long flight, my neck was *stiff*.", "ko": "긴 비행 후에 목이 *뻐근했다*."}]},
+{"n":"0496","w":"evoke","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (감정·기억 등을) 일깨우다, 환기하다 (=arouse)", "en": "The smell of bread *evokes* memories of my grandma's kitchen.", "ko": "빵 냄새는 할머니 부엌의 기억을 *일깨운다*."}]},
+{"n":"0497","w":"primitive","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 원시 사회의, 원시적인 (↔advanced, modern) / [명] 원시인", "en": "*Primitive* people made tools from stone.", "ko": "*원시 사회의* 사람들은 돌로 도구를 만들었다."}]},
+{"n":"0498","w":"majority","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 대부분, 다수 (↔minority)", "en": "The *majority* of students voted for a trip to the zoo.", "ko": "학생 *다수*가 동물원 견학에 투표했다."}]},
+{"n":"0499","w":"sequence","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 순서, 차례; 연속, 연속적인 사건들; 후속되는 결과", "en": "Put the pictures in the right *sequence* to tell the story.", "ko": "이야기가 되도록 그림을 올바른 *순서*로 놓아라."}]},
+{"n":"0500","w":"imperative","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 필수의, 반드시 해야 하는 (=vital) / [명] 긴급한 일", "en": "It's *imperative* that you wear a seat belt.", "ko": "안전벨트를 *반드시* 매야 *한다*."},
+ {"id": "b", "m": "[형] (태도가) 명령적인 / [명] 명령", "en": "He spoke in an *imperative* tone: \"Sit down now!\"", "ko": "그는 \"당장 앉아!\"라고 *명령적인* 어조로 말했다."}]},
+{"n":"0501","w":"vivid","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 생생한 (↔vague); 선명한, 강렬한", "en": "I have a *vivid* memory of my first day at school.", "ko": "나는 학교 첫날을 *생생한* 기억으로 갖고 있다."}]},
+{"n":"0502","w":"choir","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 합창단, 성가대", "en": "She sings in the church *choir* every Sunday.", "ko": "그녀는 일요일마다 교회 *성가대*에서 노래한다."}]},
+{"n":"0503","w":"mortgage","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 담보대출(금), 주택 융자(금) / [동] 저당 잡히다", "en": "They got a *mortgage* from the bank to buy a house.", "ko": "그들은 집을 사려고 은행에서 *주택 융자*를 받았다."}]},
+{"n":"0504","w":"anchor","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 닻 / [동] 닻을 내리다; ~을 단단히 고정시키다", "en": "The ship dropped *anchor* near the island.", "ko": "배는 섬 근처에서 *닻*을 내렸다."},
+ {"id": "b", "m": "[명] (뉴스의) 앵커, 진행자", "en": "The news *anchor* read the top story calmly.", "ko": "뉴스 *앵커*는 주요 기사를 차분하게 읽었다."}]},
+{"n":"0505","w":"frustrated","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 좌절한, 짜증이 난, 불만스러운", "en": "He felt *frustrated* when his computer crashed again.", "ko": "컴퓨터가 또 멈추자 그는 *짜증이 났다*."}]},
+{"n":"0506","w":"abandon","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 버리다; 떠나다", "en": "Someone *abandoned* a puppy on the street.", "ko": "누군가 길에 강아지를 *버렸다*."},
+ {"id": "b", "m": "[동] 그만두다, 포기하다", "en": "They *abandoned* the game because of the storm.", "ko": "그들은 폭풍 때문에 경기를 *포기했다*."}]},
+{"n":"0507","w":"immortal","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 죽지 않는, 불사의 (↔mortal); 불멸의, 불후의", "en": "In Greek myths, the gods were *immortal*.", "ko": "그리스 신화에서 신들은 *죽지 않는* 존재였다."}]},
+{"n":"0508","w":"spark","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 불꽃 / [동] 불꽃을 일으키다", "en": "A *spark* from the fire flew onto the carpet.", "ko": "불에서 튄 *불꽃*이 카펫으로 날아갔다."},
+ {"id": "b", "m": "[명] 기폭제 / [동] 촉발시키다, 유발하다", "en": "His comment *sparked* a heated debate.", "ko": "그의 발언이 열띤 논쟁을 *촉발시켰다*."}]},
+{"n":"0509","w":"maintain","confusable":false,"ex":[
+ {"id": "a", "m": "[동] (수준 등을) 유지하다, 지키다; (건물 등을) 유지 관리하다", "en": "Exercise helps you *maintain* a healthy weight.", "ko": "운동은 건강한 체중을 *유지하는* 데 도움이 된다."},
+ {"id": "b", "m": "[동] 주장하다", "en": "He *maintains* that he never saw the money.", "ko": "그는 그 돈을 본 적이 없다고 *주장한다*."}]},
+{"n":"0510","w":"addict","confusable":false,"ex":[
+ {"id": "a", "m": "[명] 중독자", "en": "The game *addict* played for 20 hours straight.", "ko": "그 게임 *중독자*는 20시간 내리 게임을 했다."}]},
+{"n":"0511","w":"hinder","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 방해하다, 저해하다", "en": "Heavy snow *hindered* the rescue work.", "ko": "폭설이 구조 작업을 *방해했다*."}]},
+{"n":"0512","w":"fundamental","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 근본적인, 본질적인; 핵심적인, 필수적인", "en": "Freedom of speech is a *fundamental* right.", "ko": "언론의 자유는 *근본적인* 권리다."}]},
+{"n":"0513","w":"activate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 작동시키다 (↔deactivate); (화학 작용 등을) 활성화하다", "en": "Smoke *activated* the fire alarm.", "ko": "연기가 화재경보기를 *작동시켰다*."}]},
+{"n":"0514","w":"grin","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 활짝 웃다, 크게 웃다 / [명] 활짝 웃음", "en": "He *grinned* from ear to ear when he won.", "ko": "그는 이겼을 때 입이 귀에 걸리도록 *활짝 웃었다*."}]},
+{"n":"0515","w":"indicate","confusable":false,"ex":[
+ {"id": "a", "m": "[동] 나타내다; 표시하다", "en": "A red light *indicates* that the battery is low.", "ko": "빨간불은 배터리가 부족함을 *나타낸다*."},
+ {"id": "b", "m": "[동] 가리키다, 지시하다", "en": "She *indicated* the exit with her finger.", "ko": "그녀는 손가락으로 출구를 *가리켰다*."}]},
+{"n":"0516","w":"generic","confusable":false,"ex":[
+ {"id": "a", "m": "[형] 일반적인, 포괄적인", "en": "\"Pet\" is a *generic* word for animals kept at home.", "ko": "'반려동물'은 집에서 기르는 동물을 가리키는 *일반적인* 말이다."}]},
+{"n":"0517","w":"invention","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 발명, 고안; 발명품", "en": "The phone was a great *invention* of the 1800s.", "ko": "전화기는 1800년대의 위대한 *발명품*이었다."}]},
+{"n":"0518","w":"convention","confusable":true,"ex":[
+ {"id": "a", "m": "[명] 대회, 협의회", "en": "Phone makers show new models at a big *convention*.", "ko": "휴대폰 제조사들은 큰 *대회*에서 신모델을 보여 준다."},
+ {"id": "b", "m": "[명] 관습; 조약 (=treaty)", "en": "By *convention*, the bride wears white.", "ko": "*관습*에 따라 신부는 흰옷을 입는다."}]},
+{"n":"0519","w":"imitate","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 모방하다, 본뜨다; (사람을) 흉내 내다", "en": "Babies learn by *imitating* their parents.", "ko": "아기들은 부모를 *흉내 내면서* 배운다."}]},
+{"n":"0520","w":"initiate","confusable":true,"ex":[
+ {"id": "a", "m": "[동] 시작하다, 착수하다", "en": "The city *initiated* a plan to plant more trees.", "ko": "시는 나무를 더 심는 계획에 *착수했다*."},
+ {"id": "b", "m": "[동] 전수하다, 가르치다", "en": "Grandpa *initiated* me into the art of fishing.", "ko": "할아버지는 나에게 낚시 기술을 *가르쳐* 주셨다."}]}]}
