@@ -1,97 +1,96 @@
 {"day":34,"range":"1321–1360","words":[
 {"n":"1321","w":"dissent","confusable":false,"ex":[
- {"id":"a","m":"[명] 반대, 반대 의견 (=opposition ↔assent) / [동] 반대하다","en":"Two members *dissented*, but their *dissent* was ignored.","ko":"두 명이 *반대했지만*, 그들의 *반대 의견*은 무시되었다."}]},
+ {"id": "a", "m": "[명] 반대, 반대 의견 (=opposition ↔assent) / [동] 반대하다", "en": "Two members *dissented*, but their *dissent* was ignored.", "ko": "두 명이 *반대했지만*, 그들의 *반대 의견*은 무시되었다."}]},
 {"n":"1322","w":"boost","confusable":false,"ex":[
- {"id":"a","m":"[동] 신장시키다, 북돋우다 / [명] 격려; 증가","en":"Her praise *boosted* my confidence and gave me a *boost*.","ko":"그녀의 칭찬은 내 자신감을 *북돋웠고* 내게 *격려*가 되었다."}]},
+ {"id": "a", "m": "[동] 신장시키다, 북돋우다 / [명] 격려; 증가", "en": "Her praise *boosted* my confidence and gave me a *boost*.", "ko": "그녀의 칭찬은 내 자신감을 *북돋웠고* 내게 *격려*가 되었다."}]},
 {"n":"1323","w":"flatter","confusable":false,"ex":[
- {"id":"a","m":"[동] 아첨하다, 알랑거리다","en":"He *flatters* the boss to get a better job.","ko":"그는 더 좋은 자리를 얻으려고 사장에게 *아첨한다*."},
- {"id":"b","m":"[동] 돋보이게 하다","en":"That blue dress really *flatters* you.","ko":"그 파란 드레스가 너를 정말 *돋보이게 한다*."}]},
+ {"id": "a", "m": "[동] 아첨하다, 알랑거리다", "en": "He *flatters* the boss to get a better job.", "ko": "그는 더 좋은 자리를 얻으려고 사장에게 *아첨한다*."},
+ {"id": "b", "m": "[동] 돋보이게 하다", "en": "That blue dress really *flatters* you.", "ko": "그 파란 드레스가 너를 정말 *돋보이게 한다*."}]},
 {"n":"1324","w":"scrap","confusable":false,"ex":[
- {"id":"a","m":"[명] (종이·천 등의) 조각; 남은 음식; 폐품","en":"She wrote the number on a *scrap* of paper.","ko":"그녀는 종이 *조각*에 그 번호를 적었다."},
- {"id":"b","m":"[동] 폐기하다","en":"The city *scrapped* the plan because it cost too much.","ko":"시는 비용이 너무 많이 들어 그 계획을 *폐기했다*."}]},
+ {"id": "a", "m": "[명] (종이·천 등의) 조각; 남은 음식; 폐품", "en": "She wrote the number on a *scrap* of paper.", "ko": "그녀는 종이 *조각*에 그 번호를 적었다."},
+ {"id": "b", "m": "[동] 폐기하다", "en": "The city *scrapped* the plan because it cost too much.", "ko": "시는 비용이 너무 많이 들어 그 계획을 *폐기했다*."}]},
 {"n":"1325","w":"overcome","confusable":false,"ex":[
- {"id":"a","m":"[동] 극복하다, 이겨내다","en":"She *overcame* her fear of water and learned to swim.","ko":"그녀는 물에 대한 두려움을 *극복하고* 수영을 배웠다."}]},
+ {"id": "a", "m": "[동] 극복하다, 이겨내다", "en": "She *overcame* her fear of water and learned to swim.", "ko": "그녀는 물에 대한 두려움을 *극복하고* 수영을 배웠다."}]},
 {"n":"1326","w":"pitfall","confusable":false,"ex":[
- {"id":"a","m":"[명] (숨겨진) 위험, 곤란, 함정","en":"This book explains the *pitfalls* of starting a business.","ko":"이 책은 사업을 시작할 때의 *함정*들을 설명한다."}]},
+ {"id": "a", "m": "[명] (숨겨진) 위험, 곤란, 함정", "en": "This book explains the *pitfalls* of starting a business.", "ko": "이 책은 사업을 시작할 때의 *함정*들을 설명한다."}]},
 {"n":"1327","w":"shovel","confusable":false,"ex":[
- {"id":"a","m":"[명] 삽 / [동] 삽질하다","en":"Dad took a *shovel* and *shoveled* snow off the path.","ko":"아빠는 *삽*을 들고 길에 쌓인 눈을 *삽질했다*."}]},
+ {"id": "a", "m": "[명] 삽 / [동] 삽질하다", "en": "Dad took a *shovel* and *shoveled* snow off the path.", "ko": "아빠는 *삽*을 들고 길에 쌓인 눈을 *삽질했다*."}]},
 {"n":"1328","w":"convert","confusable":false,"ex":[
- {"id":"a","m":"[동] 전환하다, 전환되다, 개조하다","en":"They *converted* the old church into a library.","ko":"그들은 오래된 교회를 도서관으로 *개조했다*."}]},
+ {"id": "a", "m": "[동] 전환하다, 전환되다, 개조하다", "en": "They *converted* the old church into a library.", "ko": "그들은 오래된 교회를 도서관으로 *개조했다*."}]},
 {"n":"1329","w":"peril","confusable":false,"ex":[
- {"id":"a","m":"[명] 위험","en":"The sailors were in *peril* during the storm.","ko":"폭풍 속에서 선원들은 *위험*에 처했다."}]},
+ {"id": "a", "m": "[명] 위험", "en": "The sailors were in *peril* during the storm.", "ko": "폭풍 속에서 선원들은 *위험*에 처했다."}]},
 {"n":"1330","w":"germ","confusable":false,"ex":[
- {"id":"a","m":"[명] 세균, 미생물","en":"Wash your hands to kill *germs*.","ko":"*세균*을 없애려면 손을 씻어라."},
- {"id":"b","m":"[명] 기원, 시초","en":"A small conversation was the *germ* of his novel.","ko":"짧은 대화 하나가 그 소설의 *시초*였다."}]},
+ {"id": "a", "m": "[명] 세균, 미생물", "en": "Wash your hands to kill *germs*.", "ko": "*세균*을 없애려면 손을 씻어라."},
+ {"id": "b", "m": "[명] 기원, 시초", "en": "A small conversation was the *germ* of his novel.", "ko": "짧은 대화 하나가 그 소설의 *시초*였다."}]},
 {"n":"1331","w":"renovate","confusable":false,"ex":[
- {"id":"a","m":"[동] (낡은 건물·가구 등을) 개조하다, 보수하다","en":"We *renovated* our old kitchen last summer.","ko":"우리는 지난여름 낡은 부엌을 *보수했다*."}]},
+ {"id": "a", "m": "[동] (낡은 건물·가구 등을) 개조하다, 보수하다", "en": "We *renovated* our old kitchen last summer.", "ko": "우리는 지난여름 낡은 부엌을 *보수했다*."}]},
 {"n":"1332","w":"subjective","confusable":false,"ex":[
- {"id":"a","m":"[형] 주관적인, 주관의 (↔objective)","en":"Taste in music is very *subjective*.","ko":"음악 취향은 매우 *주관적이다*."}]},
+ {"id": "a", "m": "[형] 주관적인, 주관의 (↔objective)", "en": "Taste in music is *subjective*; everyone likes different songs.", "ko": "음악 취향은 *주관적이다*. 모두 좋아하는 노래가 다르다."}]},
 {"n":"1333","w":"ranch","confusable":false,"ex":[
- {"id":"a","m":"[명] 대목장","en":"His uncle raises cattle on a *ranch* in Texas.","ko":"그의 삼촌은 텍사스의 *대목장*에서 소를 기른다."}]},
+ {"id": "a", "m": "[명] 대목장", "en": "His uncle raises cattle on a *ranch* in Texas.", "ko": "그의 삼촌은 텍사스의 *대목장*에서 소를 기른다."}]},
 {"n":"1334","w":"benevolent","confusable":false,"ex":[
- {"id":"a","m":"[형] 자비심이 많은, 친절한","en":"The *benevolent* king gave food to the poor.","ko":"*자비심이 많은* 왕은 가난한 이들에게 음식을 나눠 주었다."}]},
+ {"id": "a", "m": "[형] 자비심이 많은, 친절한", "en": "The *benevolent* king gave food to the poor.", "ko": "*자비심이 많은* 왕은 가난한 이들에게 음식을 나눠 주었다."}]},
 {"n":"1335","w":"stalk","confusable":false,"ex":[
- {"id":"a","m":"[명] (식물의) 줄기, 대","en":"Cut the flowers with long *stalks*.","ko":"*줄기*를 길게 남기고 꽃을 잘라라."},
- {"id":"b","m":"[동] 몰래 접근하다; 쫓아다니며 괴롭히다","en":"The lion *stalked* the zebra through the tall grass.","ko":"사자는 키 큰 풀 사이로 얼룩말에게 *몰래 접근했다*."}]},
+ {"id": "a", "m": "[명] (식물의) 줄기, 대", "en": "Cut the flowers with long *stalks*.", "ko": "*줄기*를 길게 남기고 꽃을 잘라라."},
+ {"id": "b", "m": "[동] 몰래 접근하다; 쫓아다니며 괴롭히다", "en": "The lion *stalked* the zebra through the tall grass.", "ko": "사자는 키 큰 풀 사이로 얼룩말에게 *몰래 접근했다*."}]},
 {"n":"1336","w":"portable","confusable":false,"ex":[
- {"id":"a","m":"[형] 들고 다닐 수 있는, 휴대용의","en":"I take a *portable* charger when I travel.","ko":"나는 여행할 때 *휴대용* 충전기를 챙긴다."}]},
+ {"id": "a", "m": "[형] 들고 다닐 수 있는, 휴대용의", "en": "I take a *portable* charger when I travel.", "ko": "나는 여행할 때 *휴대용* 충전기를 챙긴다."}]},
 {"n":"1337","w":"adorn","confusable":false,"ex":[
- {"id":"a","m":"[동] 꾸미다, 장식하다","en":"Colorful lights *adorned* the street at Christmas.","ko":"크리스마스에 화려한 조명이 거리를 *장식했다*."}]},
+ {"id": "a", "m": "[동] 꾸미다, 장식하다", "en": "Colorful lights *adorned* the street at Christmas.", "ko": "크리스마스에 화려한 조명이 거리를 *장식했다*."}]},
 {"n":"1338","w":"infamous","confusable":false,"ex":[
- {"id":"a","m":"[형] 악명 높은 (=notorious)","en":"The prison was *infamous* for its cruel guards.","ko":"그 감옥은 잔인한 간수들로 *악명 높았다*."}]},
+ {"id": "a", "m": "[형] 악명 높은 (=notorious)", "en": "The prison was *infamous* for its cruel guards.", "ko": "그 감옥은 잔인한 간수들로 *악명 높았다*."}]},
 {"n":"1339","w":"correspond","confusable":false,"ex":[
- {"id":"a","m":"[동] 일치하다; 해당하다, 상응하다","en":"His story doesn't *correspond* with the facts.","ko":"그의 이야기는 사실과 *일치하지* 않는다."},
- {"id":"b","m":"[동] 서신을 주고받다","en":"I *correspond* with a pen pal in Canada.","ko":"나는 캐나다의 펜팔과 *서신을 주고받는다*."}]},
+ {"id": "a", "m": "[동] 일치하다; 해당하다, 상응하다", "en": "His story doesn't *correspond* with the facts.", "ko": "그의 이야기는 사실과 *일치하지* 않는다."},
+ {"id": "b", "m": "[동] 서신을 주고받다", "en": "I *correspond* with a pen pal in Canada.", "ko": "나는 캐나다의 펜팔과 *서신을 주고받는다*."}]},
 {"n":"1340","w":"peculiar","confusable":false,"ex":[
- {"id":"a","m":"[형] 이상한, 기묘한; 특이한, 독특한","en":"There's a *peculiar* smell coming from the fridge.","ko":"냉장고에서 *이상한* 냄새가 난다."}]},
+ {"id": "a", "m": "[형] 이상한, 기묘한; 특이한, 독특한", "en": "There's a *peculiar* smell coming from the fridge.", "ko": "냉장고에서 *이상한* 냄새가 난다."}]},
 {"n":"1341","w":"compartment","confusable":false,"ex":[
- {"id":"a","m":"[명] 칸, 구획; 객실","en":"My bag has a secret *compartment* for money.","ko":"내 가방에는 돈을 넣는 비밀 *칸*이 있다."}]},
+ {"id": "a", "m": "[명] 칸, 구획; 객실", "en": "My bag has a secret *compartment* for money.", "ko": "내 가방에는 돈을 넣는 비밀 *칸*이 있다."}]},
 {"n":"1342","w":"radical","confusable":false,"ex":[
- {"id":"a","m":"[형] 근본적인","en":"The internet caused *radical* changes in education.","ko":"인터넷은 교육에 *근본적인* 변화를 일으켰다."},
- {"id":"b","m":"[형] 급진적인; 급진파의 / [명] 급진주의자, 과격파","en":"The *radicals* wanted *radical* reforms right away.","ko":"*급진주의자*들은 즉시 *급진적인* 개혁을 원했다."}]},
+ {"id": "a", "m": "[형] 근본적인", "en": "The internet caused *radical* changes in education.", "ko": "인터넷은 교육에 *근본적인* 변화를 일으켰다."},
+ {"id": "b", "m": "[형] 급진적인; 급진파의 / [명] 급진주의자, 과격파", "en": "The *radicals* wanted *radical* reforms right away.", "ko": "*급진주의자*들은 즉시 *급진적인* 개혁을 원했다."}]},
 {"n":"1343","w":"conclude","confusable":false,"ex":[
- {"id":"a","m":"[동] 결론[판단]을 내리다","en":"The scientists *concluded* that the water was safe.","ko":"과학자들은 그 물이 안전하다고 *결론을 내렸다*."},
- {"id":"b","m":"[동] 끝나다, 끝내다","en":"The concert *concluded* with a famous song.","ko":"음악회는 유명한 노래로 *끝났다*."},
- {"id":"c","m":"[동] (조약을) 체결하다","en":"The two nations *concluded* a peace treaty.","ko":"두 나라는 평화 조약을 *체결했다*."}]},
+ {"id": "a", "m": "[동] 결론[판단]을 내리다", "en": "The scientists *concluded* that the water was safe.", "ko": "과학자들은 그 물이 안전하다고 *결론을 내렸다*."},
+ {"id": "b", "m": "[동] 끝나다, 끝내다", "en": "The concert *concluded* with a famous song.", "ko": "음악회는 유명한 노래로 *끝났다*."},
+ {"id": "c", "m": "[동] (조약을) 체결하다", "en": "The two nations *concluded* a peace treaty.", "ko": "두 나라는 평화 조약을 *체결했다*."}]},
 {"n":"1344","w":"debilitate","confusable":false,"ex":[
- {"id":"a","m":"[동] (심신을) 쇠약하게 하다; (조직 등을) 약화시키다","en":"The long illness *debilitated* my grandfather.","ko":"오랜 병이 할아버지를 *쇠약하게 했다*."}]},
+ {"id": "a", "m": "[동] (심신을) 쇠약하게 하다; (조직 등을) 약화시키다", "en": "The long illness *debilitated* my grandfather.", "ko": "오랜 병이 할아버지를 *쇠약하게 했다*."}]},
 {"n":"1345","w":"invoke","confusable":false,"ex":[
- {"id":"a","m":"[동] (법·규칙 등을) 적용하다, 발동하다","en":"The president *invoked* emergency powers after the disaster.","ko":"대통령은 재난 후 비상 권한을 *발동했다*."},
- {"id":"b","m":"[동] (느낌 등을) 불러일으키다","en":"The old song *invoked* memories of my childhood.","ko":"그 옛 노래는 어린 시절의 기억을 *불러일으켰다*."}]},
+ {"id": "a", "m": "[동] (법·규칙 등을) 적용하다, 발동하다", "en": "The president *invoked* emergency powers after the disaster.", "ko": "대통령은 재난 후 비상 권한을 *발동했다*."},
+ {"id": "b", "m": "[동] (느낌 등을) 불러일으키다", "en": "The old song *invoked* memories of my childhood.", "ko": "그 옛 노래는 어린 시절의 기억을 *불러일으켰다*."}]},
 {"n":"1346","w":"vital","confusable":false,"ex":[
- {"id":"a","m":"[형] 필수적인, 극히 중대한 (=crucial)","en":"Water is *vital* for all living things.","ko":"물은 모든 생물에게 *필수적이다*."},
- {"id":"b","m":"[형] 활기찬","en":"At eighty, she is still *vital* and full of energy.","ko":"여든에도 그녀는 여전히 *활기차고* 에너지가 넘친다."}]},
+ {"id": "a", "m": "[형] 필수적인, 극히 중대한 (=crucial)", "en": "Water is *vital* for all living things.", "ko": "물은 모든 생물에게 *필수적이다*."},
+ {"id": "b", "m": "[형] 활기찬", "en": "At eighty, she is still *vital* and full of energy.", "ko": "여든에도 그녀는 여전히 *활기차고* 에너지가 넘친다."}]},
 {"n":"1347","w":"skeleton","confusable":false,"ex":[
- {"id":"a","m":"[명] 뼈대, 골격, 해골; (건물의) 골격","en":"The museum has a dinosaur *skeleton*.","ko":"그 박물관에는 공룡 *골격*이 있다."},
- {"id":"b","m":"[명] (말·글의) 골자, 개요","en":"First, write a *skeleton* of your essay.","ko":"먼저 에세이의 *개요*를 써라."}]},
+ {"id": "a", "m": "[명] 뼈대, 골격, 해골; (건물의) 골격", "en": "The museum has a dinosaur *skeleton*.", "ko": "그 박물관에는 공룡 *골격*이 있다."},
+ {"id": "b", "m": "[명] (말·글의) 골자, 개요", "en": "First, write a *skeleton* of your essay.", "ko": "먼저 에세이의 *개요*를 써라."}]},
 {"n":"1348","w":"asthma","confusable":false,"ex":[
- {"id":"a","m":"[명] 천식","en":"My brother uses an inhaler for his *asthma*.","ko":"내 남동생은 *천식* 때문에 흡입기를 쓴다."}]},
+ {"id": "a", "m": "[명] 천식", "en": "My brother has *asthma*, so he can't breathe well when he runs.", "ko": "내 남동생은 *천식*이 있어서 뛸 때 숨을 잘 못 쉰다."}]},
 {"n":"1349","w":"resilient","confusable":false,"ex":[
- {"id":"a","m":"[형] (충격·부상 등에) 회복력 있는; (고무 등이) 탄력 있는","en":"Children are often more *resilient* than adults think.","ko":"아이들은 흔히 어른들 생각보다 *회복력 있다*."}]},
+ {"id": "a", "m": "[형] (충격·부상 등에) 회복력 있는; (고무 등이) 탄력 있는", "en": "Kids are *resilient*; they recover quickly from hard times.", "ko": "아이들은 *회복력 있다*. 힘든 시기에서 빨리 회복한다."}]},
 {"n":"1350","w":"transit","confusable":false,"ex":[
- {"id":"a","m":"[명] 운반, 운송; 대중교통, 교통 체계 (=transportation)","en":"Seoul has a fast and cheap public *transit* system.","ko":"서울에는 빠르고 저렴한 *대중교통* 체계가 있다."}]},
+ {"id": "a", "m": "[명] 운반, 운송; 대중교통, 교통 체계 (=transportation)", "en": "Seoul has a fast and cheap public *transit* system.", "ko": "서울에는 빠르고 저렴한 *대중교통* 체계가 있다."}]},
 {"n":"1351","w":"inborn","confusable":false,"ex":[
- {"id":"a","m":"[형] 타고난, 선천적인","en":"She has an *inborn* talent for music.","ko":"그녀는 음악에 *타고난* 재능이 있다."}]},
+ {"id": "a", "m": "[형] 타고난, 선천적인", "en": "She has an *inborn* talent for music.", "ko": "그녀는 음악에 *타고난* 재능이 있다."}]},
 {"n":"1352","w":"proximity","confusable":false,"ex":[
- {"id":"a","m":"[명] (거리·시간상으로) 가까움, 근접","en":"We chose the house for its *proximity* to the school.","ko":"우리는 학교와 *가까움* 때문에 그 집을 골랐다."}]},
+ {"id": "a", "m": "[명] (거리·시간상으로) 가까움, 근접", "en": "We chose the house for its *proximity* to the school.", "ko": "우리는 학교와 *가까움* 때문에 그 집을 골랐다."}]},
 {"n":"1353","w":"pitch","confusable":false,"ex":[
- {"id":"a","m":"[명] 음의 높이","en":"She sang the song in a high *pitch*.","ko":"그녀는 그 노래를 높은 *음*으로 불렀다."},
- {"id":"b","m":"[동] 내던지다, 투구하다 / [명] 투구","en":"He *pitched* the ball, and it was a perfect *pitch*.","ko":"그가 공을 *던졌는데*, 완벽한 *투구*였다."},
- {"id":"c","m":"[명] (감정의) 정도, 정점","en":"Excitement reached a high *pitch* before the final.","ko":"결승전을 앞두고 흥분이 *정점*에 이르렀다."}]},
+ {"id": "a", "m": "[명] 음의 높이", "en": "She sang the song in a high *pitch*.", "ko": "그녀는 그 노래를 높은 *음*으로 불렀다."},
+ {"id": "b", "m": "[동] 내던지다, 투구하다 / [명] 투구", "en": "He *pitched* the ball, and it was a perfect *pitch*.", "ko": "그가 공을 *던졌는데*, 완벽한 *투구*였다."},
+ {"id": "c", "m": "[명] (감정의) 정도, 정점", "en": "Excitement reached a high *pitch* before the final.", "ko": "결승전을 앞두고 흥분이 *정점*에 이르렀다."}]},
 {"n":"1354","w":"hover","confusable":false,"ex":[
- {"id":"a","m":"[동] (허공을) 맴돌다; (주위를) 서성이다","en":"A helicopter *hovered* above the building.","ko":"헬리콥터 한 대가 건물 위를 *맴돌았다*."}]},
+ {"id": "a", "m": "[동] (허공을) 맴돌다; (주위를) 서성이다", "en": "A helicopter *hovered* above the building.", "ko": "헬리콥터 한 대가 건물 위를 *맴돌았다*."}]},
 {"n":"1355","w":"astronaut","confusable":false,"ex":[
- {"id":"a","m":"[명] 우주 비행사","en":"The *astronauts* stayed on the space station for six months.","ko":"그 *우주 비행사*들은 우주 정거장에서 6개월간 머물렀다."}]},
+ {"id": "a", "m": "[명] 우주 비행사", "en": "The *astronauts* stayed on the space station for six months.", "ko": "그 *우주 비행사*들은 우주 정거장에서 6개월간 머물렀다."}]},
 {"n":"1356","w":"outlook","confusable":false,"ex":[
- {"id":"a","m":"[명] 관점, 세계관","en":"Traveling changed my *outlook* on life.","ko":"여행은 삶에 대한 내 *관점*을 바꿔 놓았다."},
- {"id":"b","m":"[명] (앞날에 대한) 전망; (장소에서의) 전망, 경치","en":"The economic *outlook* for next year is good.","ko":"내년 경제 *전망*은 좋다."}]},
+ {"id": "a", "m": "[명] 관점, 세계관", "en": "Traveling changed my *outlook* on life.", "ko": "여행은 삶에 대한 내 *관점*을 바꿔 놓았다."},
+ {"id": "b", "m": "[명] (앞날에 대한) 전망; (장소에서의) 전망, 경치", "en": "The economic *outlook* for next year is good.", "ko": "내년 경제 *전망*은 좋다."}]},
 {"n":"1357","w":"suppress","confusable":true,"ex":[
- {"id":"a","m":"[동] 진압하다","en":"When the poor rose up, the army *suppressed* them.","ko":"가난한 사람들이 들고일어나자 군대가 그들을 *진압했다*."},
- {"id":"b","m":"[동] 참다, 억제하다; 숨기다, 은폐하다","en":"I *suppressed* a laugh during the serious speech.","ko":"나는 진지한 연설 중에 웃음을 *참았다*."}]},
+ {"id": "a", "m": "[동] 진압하다", "en": "When the poor rose up, the army *suppressed* them.", "ko": "가난한 사람들이 들고일어나자 군대가 그들을 *진압했다*."},
+ {"id": "b", "m": "[동] 참다, 억제하다; 숨기다, 은폐하다", "en": "I *suppressed* a laugh during the serious speech.", "ko": "나는 진지한 연설 중에 웃음을 *참았다*."}]},
 {"n":"1358","w":"oppress","confusable":true,"ex":[
- {"id":"a","m":"[동] 억압하다, 탄압하다; 압박감을 주다","en":"The king had *oppressed* them with heavy taxes for years.","ko":"왕은 수년간 무거운 세금으로 그들을 *억압해* 왔다."}]},
+ {"id": "a", "m": "[동] 억압하다, 탄압하다; 압박감을 주다", "en": "The king had *oppressed* them with heavy taxes for years.", "ko": "왕은 수년간 무거운 세금으로 그들을 *억압해* 왔다."}]},
 {"n":"1359","w":"beneficial","confusable":true,"ex":[
- {"id":"a","m":"[형] 유익한, 이로운 (↔harmful)","en":"Daily walks are *beneficial* to your health.","ko":"매일 걷는 것은 건강에 *이롭다*."}]},
+ {"id": "a", "m": "[형] 유익한, 이로운 (↔harmful)", "en": "Daily walks are *beneficial* to your health.", "ko": "매일 걷는 것은 건강에 *이롭다*."}]},
 {"n":"1360","w":"beneficent","confusable":true,"ex":[
- {"id":"a","m":"[형] 선행[자선]을 하는, 인정 많은","en":"A *beneficent* old man paid for the new walking trail.","ko":"*인정 많은* 한 노인이 새 산책로 비용을 냈다."}]}
-]}
+ {"id": "a", "m": "[형] 선행[자선]을 하는, 인정 많은", "en": "A *beneficent* old man paid for the new walking trail.", "ko": "*인정 많은* 한 노인이 새 산책로 비용을 냈다."}]}]}

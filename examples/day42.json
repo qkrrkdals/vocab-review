@@ -1,9 +1,8 @@
 {"day":42,"range":"1641–1680","words":[
 {"n":"1641","w":"presumably","confusable":false,"ex":[
  {"id": "a", "m": "[부] 아마, 짐작건대", "en": "The lights are off, so they are *presumably* asleep.", "ko": "불이 꺼져 있으니 *짐작건대* 그들은 자고 있다."}]},
-{"n":"1642","w":"dense","confusable":false,"ex":[
- {"id": "a", "m": "[형] 빽빽한, 밀집한", "en": "We got lost in the *dense* forest.", "ko": "우리는 *빽빽한* 숲에서 길을 잃었다."},
- {"id": "b", "m": "[형] 자욱한", "en": "*Dense* fog closed the airport this morning.", "ko": "오늘 아침 *자욱한* 안개로 공항이 폐쇄되었다."},
+{"n":"1642","w":"dense","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[형] 빽빽한, 밀집한; 자욱한", "en": "We got lost in the *dense* forest under *dense* fog.", "ko": "우리는 *자욱한* 안개 속 *빽빽한* 숲에서 길을 잃었다."},
  {"id": "c", "m": "[형] 밀도가 높은", "en": "Lead is very *dense*, so even a small piece feels heavy.", "ko": "납은 *밀도가 높아서* 작은 조각도 무겁게 느껴진다."}]},
 {"n":"1643","w":"recharge","confusable":false,"ex":[
  {"id": "a", "m": "[동] 충전하다; (에너지를) 재충전하다", "en": "I need to *recharge* my phone before the trip.", "ko": "여행 전에 휴대폰을 *충전해야* 한다."}]},
@@ -26,10 +25,9 @@
  {"id": "a", "m": "[형] 아주 슬픈, 비탄에 잠긴", "en": "The widow had a *sorrowful* look on her face.", "ko": "미망인의 얼굴에는 *비탄에 잠긴* 표정이 있었다."}]},
 {"n":"1651","w":"aviation","confusable":false,"ex":[
  {"id": "a", "m": "[명] 항공", "en": "The Wright brothers changed the history of *aviation*.", "ko": "라이트 형제는 *항공*의 역사를 바꾸었다."}]},
-{"n":"1652","w":"yield","confusable":false,"ex":[
+{"n":"1652","w":"yield","confusable":false,"retired":["c"],"ex":[
  {"id": "a", "m": "[동] (결과 등을) 내다, 산출하다 / [명] 산출량, 이익", "en": "The farm *yields* more rice each year; this year's *yield* was huge.", "ko": "그 농장은 해마다 쌀을 더 *산출하며*, 올해 *산출량*은 엄청났다."},
- {"id": "b", "m": "[동] 굴복하다", "en": "The king finally *yielded* to the people's demands.", "ko": "왕은 마침내 백성의 요구에 *굴복했다*."},
- {"id": "c", "m": "[동] 양보하다", "en": "Drivers must *yield* to people crossing the street.", "ko": "운전자는 길을 건너는 사람에게 *양보해야* 한다."}]},
+ {"id": "b", "m": "[동] 굴복하다; 양보하다", "en": "The king *yielded* to the crowd and *yielded* his throne to his son.", "ko": "왕은 군중에게 *굴복했고* 아들에게 왕좌를 *양보했다*."}]},
 {"n":"1653","w":"tread","confusable":false,"ex":[
  {"id": "a", "m": "[동] 밟다, 디디다 / [명] 걸음걸이", "en": "Please don't *tread* on the flowers.", "ko": "꽃을 *밟지* 마세요."},
  {"id": "b", "m": "[명] (타이어의) 접지면", "en": "The *tread* on these old tires is worn down.", "ko": "이 낡은 타이어의 *접지면*은 닳아 있다."}]},
@@ -74,7 +72,7 @@
 {"n":"1670","w":"savor","confusable":false,"ex":[
  {"id": "a", "m": "[동] 음미하다; 만끽하다 / [명] 풍미, 향취", "en": "She *savored* the soup, enjoying its rich *savor*.", "ko": "그녀는 수프의 진한 *풍미*를 즐기며 그것을 *음미했다*."}]},
 {"n":"1671","w":"regularize","confusable":false,"ex":[
- {"id": "a", "m": "[동] 합법화하다, 규칙화하다", "en": "The new law will *regularize* the status of foreign workers.", "ko": "새 법은 외국인 노동자의 신분을 *합법화할* 것이다."}]},
+ {"id": "a", "m": "[동] 합법화하다, 규칙화하다", "en": "The new law will *regularize* illegal workers so they can stay.", "ko": "새 법은 불법 노동자를 *합법화해서* 그들이 머물 수 있게 할 것이다."}]},
 {"n":"1672","w":"intelligible","confusable":false,"ex":[
  {"id": "a", "m": "[형] 이해할 수 있는", "en": "His speech was barely *intelligible* because of the noise.", "ko": "소음 때문에 그의 말은 겨우 *이해할 수 있었다*."}]},
 {"n":"1673","w":"stripe","confusable":false,"ex":[

@@ -9,10 +9,9 @@
  {"id": "b", "m": "[형] 다산하는, 열매를 많이 맺는", "en": "Rabbits are *prolific* and have many babies each year.", "ko": "토끼는 *다산해서* 해마다 새끼를 많이 낳는다."}]},
 {"n":"1724","w":"propel","confusable":false,"ex":[
  {"id": "a", "m": "[동] 나아가게 하다, 추진하다; (특정 방향·상황으로) 몰고 가다", "en": "Strong winds *propelled* the sailboat across the lake.", "ko": "강한 바람이 돛단배를 호수 건너편으로 *나아가게 했다*."}]},
-{"n":"1725","w":"restore","confusable":false,"ex":[
- {"id": "a", "m": "[동] 되찾다, 회복시키다", "en": "A good night's sleep *restored* my energy.", "ko": "하룻밤 푹 자고 나니 기운이 *회복되었다*."},
- {"id": "b", "m": "[동] 복원[복구]하다", "en": "Experts *restored* the old painting to its original colors.", "ko": "전문가들이 그 옛 그림을 원래 색으로 *복원했다*."},
- {"id": "c", "m": "[동] 반환하다", "en": "The museum *restored* the stolen statue to its owner.", "ko": "박물관은 도난당한 조각상을 주인에게 *반환했다*."}]},
+{"n":"1725","w":"restore","confusable":false,"retired":["c"],"ex":[
+ {"id": "a", "m": "[동] 되찾다, 회복시키다; 반환하다", "en": "Sleep *restored* my energy, and police *restored* my lost bag to me.", "ko": "잠은 내 기운을 *회복시켰고*, 경찰은 잃어버린 가방을 내게 *반환했다*."},
+ {"id": "b", "m": "[동] 복원[복구]하다", "en": "Experts *restored* the old painting to its original colors.", "ko": "전문가들이 그 옛 그림을 원래 색으로 *복원했다*."}]},
 {"n":"1726","w":"sensual","confusable":false,"ex":[
  {"id": "a", "m": "[형] 감각적인, 관능적인", "en": "The song has a slow, *sensual* rhythm.", "ko": "그 노래는 느리고 *감각적인* 리듬을 지녔다."}]},
 {"n":"1727","w":"reciprocation","confusable":false,"ex":[
@@ -58,7 +57,7 @@
  {"id": "a", "m": "[형] 강력한, 힘센", "en": "The *mighty* river carried away the bridge.", "ko": "*강력한* 강물이 다리를 휩쓸어 갔다."},
  {"id": "b", "m": "[부] 대단히, 굉장히", "en": "That cake looks *mighty* good.", "ko": "저 케이크는 *굉장히* 맛있어 보인다."}]},
 {"n":"1745","w":"idealize","confusable":false,"ex":[
- {"id": "a", "m": "[동] 이상화하다", "en": "People often *idealize* their school days.", "ko": "사람들은 흔히 학창 시절을 *이상화한다*."}]},
+ {"id": "a", "m": "[동] 이상화하다", "en": "People often *idealize* their school days as perfect.", "ko": "사람들은 종종 학창 시절을 완벽했다고 *이상화한다*."}]},
 {"n":"1746","w":"prominent","confusable":false,"ex":[
  {"id": "a", "m": "[형] 유명한, 저명한", "en": "A *prominent* scientist gave a talk at our school.", "ko": "*저명한* 과학자가 우리 학교에서 강연을 했다."},
  {"id": "b", "m": "[형] 두드러진, 눈에 잘 띄는", "en": "Put the sign in a *prominent* place by the door.", "ko": "그 표지판을 문 옆 *눈에 잘 띄는* 곳에 두어라."}]},

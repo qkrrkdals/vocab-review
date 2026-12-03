@@ -7,14 +7,12 @@
  {"id": "b", "m": "[동] 고백하다", "en": "He finally *professed* his love for her.", "ko": "그는 마침내 그녀에게 사랑을 *고백했다*."}]},
 {"n":"1443","w":"criminal","confusable":false,"ex":[
  {"id": "a", "m": "[명] 범죄자, 범인 / [형] 범죄의", "en": "The police caught the *criminal* and checked his *criminal* record.", "ko": "경찰은 *범인*을 잡고 그의 *범죄* 기록을 확인했다."}]},
-{"n":"1444","w":"delay","confusable":false,"ex":[
- {"id": "a", "m": "[명] 지연, 지체 / [동] 지연시키다", "en": "The storm *delayed* our flight, and the *delay* lasted five hours.", "ko": "폭풍이 우리 비행기를 *지연시켰고*, 그 *지연*은 다섯 시간이나 됐다."},
- {"id": "b", "m": "[동] 미루다, 연기하다", "en": "Don't *delay* seeing a doctor if you feel sick.", "ko": "아프면 병원 가는 것을 *미루지* 마라."}]},
+{"n":"1444","w":"delay","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[명] 지연, 지체 / [동] 미루다, 연기하다; 지연시키다", "en": "Don't *delay* seeing a doctor; any *delay* can make it worse.", "ko": "병원 가는 것을 *미루지* 마라. 어떤 *지연*이든 병을 악화시킬 수 있다."}]},
 {"n":"1445","w":"upcycling","confusable":false,"ex":[
  {"id": "a", "m": "[명] 재활용품으로 기존제품보다 더 나은 새 제품을 만드는 과정", "en": "Through *upcycling*, old jeans became stylish bags.", "ko": "*재활용품으로 더 나은 새 제품을 만드는 과정*을 통해 낡은 청바지가 멋진 가방이 되었다."}]},
-{"n":"1446","w":"nasal","confusable":false,"ex":[
- {"id": "a", "m": "[형] 코의", "en": "This spray clears your *nasal* passages.", "ko": "이 스프레이는 *코의* 통로를 뚫어 준다."},
- {"id": "b", "m": "[형] 콧소리의", "en": "He spoke in a *nasal* voice because of his cold.", "ko": "그는 감기 때문에 *콧소리의* 목소리로 말했다."}]},
+{"n":"1446","w":"nasal","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[형] 코의; 콧소리의", "en": "A blocked *nasal* passage gave him a *nasal* voice.", "ko": "*코의* 통로가 막혀서 그는 *콧소리의* 목소리가 났다."}]},
 {"n":"1447","w":"regain","confusable":false,"ex":[
  {"id": "a", "m": "[동] 회복하다, 되찾다", "en": "After the accident, she slowly *regained* her strength.", "ko": "사고 후 그녀는 서서히 체력을 *회복했다*."}]},
 {"n":"1448","w":"bulletin","confusable":false,"ex":[
@@ -24,9 +22,8 @@
  {"id": "a", "m": "[형] 실용적인, 현실적인", "en": "We need a *pragmatic* solution, not a perfect one.", "ko": "우리는 완벽한 해결책이 아니라 *현실적인* 해결책이 필요하다."}]},
 {"n":"1450","w":"presuppose","confusable":false,"ex":[
  {"id": "a", "m": "[동] 예상하다; 상정하다, 추정하다", "en": "The plan *presupposes* that prices will stay the same.", "ko": "그 계획은 물가가 그대로일 거라고 *상정한다*."}]},
-{"n":"1451","w":"suffer","confusable":false,"ex":[
- {"id": "a", "m": "[동] (고통을) 겪다, (병을) 앓다", "en": "My grandfather *suffers* from back pain.", "ko": "할아버지는 허리 통증을 *앓고* 계신다."},
- {"id": "b", "m": "[동] (나쁜 일을) 경험하다", "en": "The company *suffered* huge losses last year.", "ko": "그 회사는 작년에 큰 손실을 *경험했다*."}]},
+{"n":"1451","w":"suffer","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[동] (고통을) 겪다, (병을) 앓다; (나쁜 일을) 경험하다", "en": "Grandpa *suffers* from back pain, and his shop *suffered* losses.", "ko": "할아버지는 허리 통증을 *앓으시고*, 가게는 손실을 *경험했다*."}]},
 {"n":"1452","w":"fate","confusable":false,"ex":[
  {"id": "a", "m": "[명] (피할 수 없는) 운명, 숙명", "en": "It was *fate* that brought them together again.", "ko": "그들을 다시 만나게 한 것은 *운명*이었다."}]},
 {"n":"1453","w":"litter","confusable":false,"ex":[
@@ -65,7 +62,7 @@
 {"n":"1465","w":"accumulate","confusable":false,"ex":[
  {"id": "a", "m": "[동] 축적하다, 모으다, 모이다", "en": "Dust *accumulated* on the old piano.", "ko": "낡은 피아노 위에 먼지가 *모였다*."}]},
 {"n":"1466","w":"biosphere","confusable":false,"ex":[
- {"id": "a", "m": "[명] 생물권", "en": "Pollution threatens every part of the Earth's *biosphere*.", "ko": "오염은 지구 *생물권*의 모든 부분을 위협한다."}]},
+ {"id": "a", "m": "[명] 생물권", "en": "The *biosphere* includes every place on Earth where life exists.", "ko": "*생물권*은 지구에서 생명이 존재하는 모든 곳을 포함한다."}]},
 {"n":"1467","w":"omit","confusable":false,"ex":[
  {"id": "a", "m": "[동] 빠뜨리다; 생략하다", "en": "You *omitted* your name on the form.", "ko": "너는 서식에 이름을 *빠뜨렸다*."}]},
 {"n":"1468","w":"seize","confusable":false,"ex":[
@@ -79,7 +76,8 @@
 {"n":"1471","w":"nuisance","confusable":false,"ex":[
  {"id": "a", "m": "[명] 성가신 사람, 골칫거리; 소란 행위", "en": "The barking dog next door is a real *nuisance*.", "ko": "옆집의 짖는 개는 정말 *골칫거리*다."}]},
 {"n":"1472","w":"component","confusable":false,"ex":[
- {"id": "a", "m": "[명] (구성) 요소, 부품, 성분", "en": "This factory makes car *components* like brakes.", "ko": "이 공장은 브레이크 같은 자동차 *부품*을 만든다."}]},
+ {"id": "a", "m": "[명] (구성) 요소, 부품, 성분", "en": "This factory makes car *components* like brakes.", "ko": "이 공장은 브레이크 같은 자동차 *부품*을 만든다."},
+ {"id": "b", "m": "[형] 구성하는, 성분의", "en": "Water breaks down into its *component* parts, hydrogen and oxygen.", "ko": "물은 그것을 *구성하는* 요소인 수소와 산소로 분해된다."}]},
 {"n":"1473","w":"deserted","confusable":false,"ex":[
  {"id": "a", "m": "[형] 버림받은", "en": "The *deserted* puppy was found in a box.", "ko": "*버림받은* 강아지가 상자 안에서 발견되었다."},
  {"id": "b", "m": "[형] 사람이 없는, 텅 빈", "en": "At midnight, the streets were *deserted*.", "ko": "자정이 되자 거리는 *텅 비었다*."}]},

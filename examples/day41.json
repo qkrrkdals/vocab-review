@@ -1,6 +1,7 @@
 {"day":41,"range":"1601–1640","words":[
 {"n":"1601","w":"patent","confusable":false,"ex":[
- {"id": "a", "m": "[명] 특허(권) / [동] 특허를 받다", "en": "Edison *patented* his light bulb and held the *patent* for years.", "ko": "에디슨은 전구로 *특허를 받았고* 수년간 그 *특허권*을 가졌다."}]},
+ {"id": "a", "m": "[명] 특허(권) / [동] 특허를 받다", "en": "Edison *patented* his light bulb and held the *patent* for years.", "ko": "에디슨은 전구로 *특허를 받았고* 수년간 그 *특허권*을 가졌다."},
+ {"id": "b", "m": "[형] 특허의, 특허를 얻은", "en": "Only one company can make this *patent* medicine.", "ko": "이 *특허를 얻은* 약은 한 회사만 만들 수 있다."}]},
 {"n":"1602","w":"magnify","confusable":false,"ex":[
  {"id": "a", "m": "[동] 확대하다", "en": "A microscope *magnifies* tiny cells.", "ko": "현미경은 아주 작은 세포를 *확대한다*."},
  {"id": "b", "m": "[동] 과장하다", "en": "The news *magnified* the danger to get more viewers.", "ko": "그 뉴스는 시청자를 더 모으려고 위험을 *과장했다*."}]},
@@ -48,7 +49,7 @@
  {"id": "a", "m": "[형] 고결한, 고상한", "en": "Helping the poor is a *noble* goal.", "ko": "가난한 사람을 돕는 것은 *고결한* 목표다."},
  {"id": "b", "m": "[형] 귀족의, 신분이 높은 / [명] 귀족 출신의 사람", "en": "The *nobles* lived in castles with their *noble* families.", "ko": "*귀족 출신의 사람*들은 *귀족의* 가문과 함께 성에서 살았다."}]},
 {"n":"1620","w":"indubitable","confusable":false,"ex":[
- {"id": "a", "m": "[형] 의심할 여지 없는, 명백한", "en": "Her talent for music is *indubitable*.", "ko": "그녀의 음악적 재능은 *의심할 여지 없다*."}]},
+ {"id": "a", "m": "[형] 의심할 여지 없는, 명백한", "en": "Her talent is *indubitable*; nobody doubts it.", "ko": "그녀의 재능은 *의심할 여지 없다*. 아무도 의심하지 않는다."}]},
 {"n":"1621","w":"shield","confusable":false,"ex":[
  {"id": "a", "m": "[동] 보호하다, 가리다 / [명] 방패; 보호장치", "en": "The knight *shielded* himself with his *shield*.", "ko": "기사는 *방패*로 자기 몸을 *보호했다*."}]},
 {"n":"1622","w":"celebrity","confusable":false,"ex":[
@@ -65,8 +66,8 @@
  {"id": "a", "m": "[동] 기다리다", "en": "We anxiously *awaited* the test results.", "ko": "우리는 초조하게 시험 결과를 *기다렸다*."},
  {"id": "b", "m": "[동] (어떤 일이) 준비되어 있다, 기다리다", "en": "A warm welcome *awaits* you at the hotel.", "ko": "호텔에서 따뜻한 환영이 당신을 *기다리고* 있다."}]},
 {"n":"1627","w":"glorify","confusable":false,"ex":[
- {"id": "a", "m": "[동] 미화하다", "en": "Some movies *glorify* violence.", "ko": "어떤 영화들은 폭력을 *미화한다*."},
- {"id": "b", "m": "[동] 찬미하다", "en": "The song *glorifies* God.", "ko": "그 노래는 신을 *찬미한다*."}]},
+ {"id": "a", "m": "[동] 미화하다", "en": "Some movies *glorify* violence, making it look cool.", "ko": "어떤 영화들은 폭력을 멋져 보이게 *미화한다*."},
+ {"id": "b", "m": "[동] 찬미하다", "en": "The church choir sang songs that *glorify* God.", "ko": "교회 성가대는 하나님을 *찬미하는* 노래를 불렀다."}]},
 {"n":"1628","w":"scrub","confusable":false,"ex":[
  {"id": "a", "m": "[동] 문질러 씻다", "en": "She *scrubbed* the dirty floor with a brush.", "ko": "그녀는 솔로 더러운 바닥을 *문질러 씻었다*."},
  {"id": "b", "m": "[동] 취소하다", "en": "The rocket launch was *scrubbed* because of bad weather.", "ko": "악천후로 로켓 발사가 *취소되었다*."}]},

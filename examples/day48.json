@@ -7,9 +7,8 @@
  {"id": "b", "m": "[동] 알려주다, 통지하다", "en": "Please *advise* us of any change in your address.", "ko": "주소가 바뀌면 저희에게 *알려주세요*."}]},
 {"n":"1883","w":"inflame","confusable":false,"ex":[
  {"id": "a", "m": "[동] 흥분시키다, 격앙시키다; (상황을) 악화시키다, 자극하다", "en": "His rude words *inflamed* the angry crowd even more.", "ko": "그의 무례한 말이 화난 군중을 더욱 *격앙시켰다*."}]},
-{"n":"1884","w":"faint","confusable":false,"ex":[
- {"id": "a", "m": "[형] 희미한, 흐릿한", "en": "I heard a *faint* sound from the basement.", "ko": "나는 지하실에서 *희미한* 소리를 들었다."},
- {"id": "b", "m": "[형] (가능성이) 아주 적은", "en": "There is only a *faint* chance of rain today.", "ko": "오늘 비가 올 가능성은 *아주 적다*."},
+{"n":"1884","w":"faint","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[형] 희미한, 흐릿한; (가능성이) 아주 적은", "en": "We saw a *faint* light, but the chance they were alive was *faint*.", "ko": "*희미한* 불빛이 보였지만, 그들이 살아 있을 가능성은 *아주 적었다*."},
  {"id": "c", "m": "[형] 기절할 듯한 / [동] 기절하다", "en": "Feeling *faint* from the heat, she finally *fainted*.", "ko": "더위에 *기절할 듯한* 느낌이 들더니 그녀는 결국 *기절했다*."}]},
 {"n":"1885","w":"causal","confusable":false,"ex":[
  {"id": "a", "m": "[형] 인과 관계의", "en": "Scientists found a *causal* link between smoking and cancer.", "ko": "과학자들은 흡연과 암 사이의 *인과 관계*를 발견했다."}]},
@@ -72,7 +71,7 @@
 {"n":"1909","w":"delete","confusable":false,"ex":[
  {"id": "a", "m": "[동] 삭제하다, 지우다", "en": "I accidentally *deleted* all my photos.", "ko": "나는 실수로 사진을 전부 *삭제했다*."}]},
 {"n":"1910","w":"revenge","confusable":false,"ex":[
- {"id": "a", "m": "[명] 복수", "en": "He wanted *revenge* on the man who hurt his family.", "ko": "그는 가족을 해친 남자에게 *복수*하고 싶었다."}]},
+ {"id": "a", "m": "[명] 복수 / [동] 복수하다", "en": "He swore to *revenge* his father's death and finally got *revenge*.", "ko": "그는 아버지의 죽음을 *복수하겠다고* 맹세했고 마침내 *복수*를 했다."}]},
 {"n":"1911","w":"inflict","confusable":false,"ex":[
  {"id": "a", "m": "[동] (괴로움 등을) 안기다, 가하다", "en": "The storm *inflicted* heavy damage on the town.", "ko": "폭풍은 그 마을에 큰 피해를 *가했다*."}]},
 {"n":"1912","w":"brew","confusable":false,"ex":[

@@ -1,9 +1,8 @@
 {"day":39,"range":"1521–1560","words":[
 {"n":"1521","w":"intermittent","confusable":false,"ex":[
  {"id": "a", "m": "[형] 간헐적인, 간간이 일어나는", "en": "We expect *intermittent* rain throughout the day.", "ko": "하루 종일 *간헐적인* 비가 예상된다."}]},
-{"n":"1522","w":"swap","confusable":false,"ex":[
- {"id": "a", "m": "[동] 교환하다, 맞바꾸다 / [명] 교환", "en": "We *swapped* lunches, and it was a fair *swap*.", "ko": "우리는 점심을 *맞바꿨고*, 공정한 *교환*이었다."},
- {"id": "b", "m": "[동] 교대로 하다 / [명] 교대", "en": "The two drivers *swapped* every two hours.", "ko": "두 운전자는 두 시간마다 *교대로 했다*."}]},
+{"n":"1522","w":"swap","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[동] 교환하다, 맞바꾸다; 교대로 하다 / [명] 교환; 교대", "en": "We *swapped* lunches, then *swapped* driving every two hours.", "ko": "우리는 점심을 *맞바꾸고*, 두 시간마다 운전을 *교대로 했다*."}]},
 {"n":"1523","w":"hardship","confusable":false,"ex":[
  {"id": "a", "m": "[명] 어려움, 곤란", "en": "The family faced great *hardship* after the war.", "ko": "그 가족은 전쟁 후 큰 *어려움*을 겪었다."}]},
 {"n":"1524","w":"clue","confusable":false,"ex":[
@@ -46,7 +45,8 @@
 {"n":"1538","w":"conduct","confusable":false,"ex":[
  {"id": "a", "m": "[동] 수행하다, 실시하다 / [명] 수행, 실시", "en": "Scientists *conducted* a survey on sleep habits.", "ko": "과학자들은 수면 습관에 관한 조사를 *실시했다*."},
  {"id": "b", "m": "[동] 지휘하다", "en": "She *conducts* the school orchestra.", "ko": "그녀는 학교 오케스트라를 *지휘한다*."},
- {"id": "c", "m": "[동] (전기·소리·열을) 전하다", "en": "Copper *conducts* electricity very well.", "ko": "구리는 전기를 매우 잘 *전한다*."}]},
+ {"id": "c", "m": "[동] (전기·소리·열을) 전하다", "en": "Copper *conducts* electricity very well.", "ko": "구리는 전기를 매우 잘 *전한다*."},
+ {"id": "d", "m": "[명] 행동 (=behavior)", "en": "His rude *conduct* in class got him sent to the principal.", "ko": "수업 중 무례한 *행동* 때문에 그는 교장실에 불려 갔다."}]},
 {"n":"1539","w":"hoof","confusable":false,"ex":[
  {"id": "a", "m": "[명] (소·말 등의) 발굽", "en": "The horse hurt its *hoof* on a sharp rock.", "ko": "말이 날카로운 바위에 *발굽*을 다쳤다."}]},
 {"n":"1540","w":"subtract","confusable":false,"ex":[
@@ -54,7 +54,7 @@
 {"n":"1541","w":"parental","confusable":false,"ex":[
  {"id": "a", "m": "[형] 부모(로서)의", "en": "Children under 14 need *parental* permission to join.", "ko": "14세 미만 어린이는 가입하려면 *부모의* 허락이 필요하다."}]},
 {"n":"1542","w":"segregation","confusable":false,"ex":[
- {"id": "a", "m": "[명] 분리, 차별", "en": "In 1954, the U.S. Supreme Court ruled school *segregation* illegal.", "ko": "1954년 미국 대법원은 학교의 인종 *분리*를 불법이라고 판결했다."}]},
+ {"id": "a", "m": "[명] 분리, 차별", "en": "Under *segregation*, Black and white children went to different schools.", "ko": "*분리* 정책 아래에서 흑인과 백인 아이들은 다른 학교에 다녔다."}]},
 {"n":"1543","w":"tedious","confusable":false,"ex":[
  {"id": "a", "m": "[형] 지루한, 지겨운", "en": "Copying the same words for hours is *tedious*.", "ko": "같은 단어를 몇 시간씩 베끼는 것은 *지루하다*."}]},
 {"n":"1544","w":"plunge","confusable":false,"ex":[

@@ -8,6 +8,7 @@
 - 파일명의 DAY 번호 = 안의 "day", range가 교재와 같음
 - DAY당 40단어, 번호·단어·혼동어휘 표시가 source/words.json(교재 원본)과 일치
 - 단어마다 예문 1개 이상, 예문마다 id(영소문자·숫자)·m(그 예문의 뜻, [품사] 포함)·en·ko 빈칸 없음, id는 단어 안에서 중복 금지
+- retired(지운 예문 id 목록)에 있는 id를 다시 쓰면 오류
 - 영어 예문에 *표제어*(또는 활용형) 강조, 해석에 *뜻* 강조, 별표 짝
 경고(빌드는 됨, 고치는 게 좋음)
 - 영어 예문이 75자 초과(별표 제외) — 폰(390px)에서 2줄을 넘기지 않기, 짧을수록 좋음
@@ -115,6 +116,8 @@ def main():
                     errors.append(f"{etag}: id가 없거나 형식이 틀림 (영소문자·숫자 1–8자)")
                 elif eid in ids:
                     errors.append(f"{etag}: id 중복")
+                elif eid in (w.get("retired") or []):
+                    errors.append(f"{etag}: 지운 예문의 id(retired)를 다시 씀 — 새 id를 쓸 것")
                 ids.add(eid)
                 en, ko, mm = str(e.get("en", "")).strip(), str(e.get("ko", "")).strip(), str(e.get("m", "")).strip()
                 if not en or not ko or not mm:

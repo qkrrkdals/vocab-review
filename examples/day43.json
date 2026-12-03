@@ -49,7 +49,7 @@
  {"id": "a", "m": "[동] 요새화하다", "en": "The king *fortified* the city with high walls.", "ko": "왕은 높은 성벽으로 도시를 *요새화했다*."},
  {"id": "b", "m": "[동] 강화하다; 기운을 돋우다", "en": "Hot soup *fortified* us against the cold.", "ko": "뜨거운 수프가 추위를 이길 *기운을 돋워* 주었다."}]},
 {"n":"1701","w":"irrigation","confusable":false,"ex":[
- {"id": "a", "m": "[명] 관개(灌漑), 물 대기", "en": "Farmers in dry areas depend on *irrigation*.", "ko": "건조한 지역의 농부들은 *관개*에 의존한다."}]},
+ {"id": "a", "m": "[명] 관개(灌漑), 물 대기", "en": "In dry areas, farmers use *irrigation* to bring water to crops.", "ko": "건조한 지역에서 농부들은 *관개*로 작물에 물을 댄다."}]},
 {"n":"1702","w":"fictive","confusable":false,"ex":[
  {"id": "a", "m": "[형] 상상의, 허구의; 창작상의", "en": "The novel is set in a *fictive* town.", "ko": "그 소설은 *허구의* 마을을 배경으로 한다."}]},
 {"n":"1703","w":"futile","confusable":false,"ex":[

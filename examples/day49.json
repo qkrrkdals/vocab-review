@@ -6,9 +6,8 @@
  {"id": "b", "m": "[형] 날카로운, 신랄한", "en": "The critic wrote a *pungent* review of the movie.", "ko": "그 평론가는 영화에 대해 *신랄한* 평을 썼다."}]},
 {"n":"1923","w":"suicide","confusable":false,"ex":[
  {"id": "a", "m": "[명] 자살", "en": "The campaign aims to lower the *suicide* rate among teens.", "ko": "그 캠페인은 십대 *자살*률을 낮추는 것을 목표로 한다."}]},
-{"n":"1924","w":"spoil","confusable":false,"ex":[
- {"id": "a", "m": "[동] 망치다, 못 쓰게 만들다", "en": "The rain *spoilt* our picnic.", "ko": "비가 우리의 소풍을 *망쳤다*."},
- {"id": "b", "m": "[동] 상하다", "en": "Milk *spoils* quickly in hot weather.", "ko": "우유는 더운 날씨에 빨리 *상한다*."},
+{"n":"1924","w":"spoil","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[동] 망치다, 못 쓰게 만들다; 상하다", "en": "The heat *spoilt* the milk and *spoilt* our picnic.", "ko": "더위에 우유가 *상했고* 우리 소풍도 *망쳤다*."},
  {"id": "c", "m": "[동] 버릇없게 만들다", "en": "Giving kids everything they want will *spoil* them.", "ko": "아이들이 원하는 것을 다 주면 *버릇없게 만든다*."}]},
 {"n":"1925","w":"lease","confusable":false,"ex":[
  {"id": "a", "m": "[동] 임대하다, 임차하다 / [명] 임대차 (계약)", "en": "We *leased* the apartment and signed a two-year *lease*.", "ko": "우리는 그 아파트를 *임차하고* 2년 *임대차 계약*에 서명했다."}]},
@@ -47,7 +46,7 @@
  {"id": "a", "m": "[동] 망치다, 파탄 내다", "en": "The scandal *wrecked* his career.", "ko": "그 스캔들이 그의 경력을 *망쳤다*."},
  {"id": "b", "m": "[동] (배를) 난파시키다 / [명] 사고; 난파(선)", "en": "A storm *wrecked* the ship, and divers found the *wreck* later.", "ko": "폭풍이 그 배를 *난파시켰고*, 잠수부들이 나중에 그 *난파선*을 찾았다."}]},
 {"n":"1940","w":"posterity","confusable":false,"ex":[
- {"id": "a", "m": "[명] 후세, 후대", "en": "We must protect nature for *posterity*.", "ko": "우리는 *후세*를 위해 자연을 보호해야 한다."}]},
+ {"id": "a", "m": "[명] 후세, 후대", "en": "We must protect nature for *posterity*, our grandchildren's children.", "ko": "우리는 *후세*, 즉 손주의 자녀들을 위해 자연을 보호해야 한다."}]},
 {"n":"1941","w":"jury","confusable":false,"ex":[
  {"id": "a", "m": "[명] 배심원단", "en": "The *jury* found the man guilty.", "ko": "*배심원단*은 그 남자가 유죄라고 판단했다."},
  {"id": "b", "m": "[명] 심사위원", "en": "The *jury* gave first prize to a young painter.", "ko": "*심사위원*들은 젊은 화가에게 1등 상을 주었다."}]},

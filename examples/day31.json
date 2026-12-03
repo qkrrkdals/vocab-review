@@ -34,7 +34,7 @@
  {"id": "a", "m": "[형] 떨리는, 휘청거리는; 불안정한", "en": "My legs felt *shaky* after the long run.", "ko": "오래 달린 뒤 다리가 *떨렸다*."}]},
 {"n":"1214","w":"incorporate","confusable":false,"ex":[
  {"id": "a", "m": "[동] 포함하다, 편입시키다", "en": "The new design *incorporates* ideas from users.", "ko": "새 디자인은 사용자들의 아이디어를 *포함한다*."},
- {"id": "b", "m": "[동] 법인 조직으로 만들다", "en": "The owners *incorporated* their bakery last year.", "ko": "주인들은 작년에 빵집을 *법인 조직으로 만들었다*."}]},
+ {"id": "b", "m": "[동] 법인 조직으로 만들다", "en": "The owners *incorporated* their small bakery as a company.", "ko": "주인들은 작은 빵집을 회사로 *법인 조직으로 만들었다*."}]},
 {"n":"1215","w":"county","confusable":false,"ex":[
  {"id": "a", "m": "[명] 자치주, (미국의) 군(郡)", "en": "He grew up in a small *county* in Texas.", "ko": "그는 텍사스의 작은 *군*에서 자랐다."}]},
 {"n":"1216","w":"rationale","confusable":false,"ex":[
@@ -74,12 +74,12 @@
 {"n":"1230","w":"cooperate","confusable":false,"ex":[
  {"id": "a", "m": "[동] 협력하다, 협동하다; 협조하다", "en": "The witness agreed to *cooperate* with the police.", "ko": "목격자는 경찰에 *협조하기로* 했다."}]},
 {"n":"1231","w":"unlettered","confusable":false,"ex":[
- {"id": "a", "m": "[형] 글을 못 읽는 (=illiterate)", "en": "My *unlettered* great-grandmother knew hundreds of songs by heart.", "ko": "*글을 못 읽는* 증조할머니는 수백 곡의 노래를 외우셨다."}]},
+ {"id": "a", "m": "[형] 글을 못 읽는 (=illiterate)", "en": "My *unlettered* great-grandmother couldn't read but knew many songs.", "ko": "*글을 못 읽는* 증조할머니는 책은 못 보셨지만 노래를 많이 아셨다."}]},
 {"n":"1232","w":"contemporary","confusable":false,"ex":[
  {"id": "a", "m": "[형] 현대의, 당대의 (=modern)", "en": "This gallery shows *contemporary* art by young artists.", "ko": "이 미술관은 젊은 작가들의 *현대의* 미술을 전시한다."},
  {"id": "b", "m": "[명] 동시대인, 동년배 / [형] 동시대의", "en": "Haydn was a *contemporary* of Mozart.", "ko": "하이든은 모차르트의 *동시대인*이었다."}]},
 {"n":"1233","w":"aisle","confusable":false,"ex":[
- {"id": "a", "m": "[명] 통로", "en": "The milk is in the third *aisle*.", "ko": "우유는 세 번째 *통로*에 있다."}]},
+ {"id": "a", "m": "[명] 통로", "en": "At the supermarket, the milk is in the third *aisle*.", "ko": "슈퍼마켓에서 우유는 세 번째 *통로*에 있다."}]},
 {"n":"1234","w":"televise","confusable":false,"ex":[
  {"id": "a", "m": "[동] 텔레비전으로 방송하다", "en": "The final will be *televised* around the world.", "ko": "결승전은 전 세계에 *텔레비전으로 방송될* 것이다."}]},
 {"n":"1235","w":"diminish","confusable":false,"ex":[
@@ -97,5 +97,4 @@
  {"id": "a", "m": "[명] (생물) 진화; 발전", "en": "The *evolution* of the phone took decades, step by step.", "ko": "전화기의 *발전*은 수십 년에 걸쳐 한 단계씩 이루어졌다."}]},
 {"n":"1240","w":"revolution","confusable":true,"ex":[
  {"id": "a", "m": "[명] 혁명, 큰 변화", "en": "Then the smartphone caused a sudden *revolution* in communication.", "ko": "그러다 스마트폰이 소통에 갑작스러운 *혁명*을 일으켰다."},
- {"id": "b", "m": "[명] 공전, 회전", "en": "One *revolution* of the Earth around the Sun takes a year.", "ko": "지구가 태양 주위를 한 번 *공전*하는 데 1년이 걸린다."}]}
-]}
+ {"id": "b", "m": "[명] 공전, 회전", "en": "One *revolution* of the Earth around the Sun takes a year.", "ko": "지구가 태양 주위를 한 번 *공전*하는 데 1년이 걸린다."}]}]}

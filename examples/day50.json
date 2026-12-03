@@ -46,7 +46,7 @@
 {"n":"1978","w":"starve","confusable":false,"ex":[
  {"id": "a", "m": "[동] 굶주리다, 굶어 죽다", "en": "Many animals *starve* in harsh winters.", "ko": "혹독한 겨울에는 많은 동물이 *굶어 죽는다*."}]},
 {"n":"1979","w":"sophomore","confusable":false,"ex":[
- {"id": "a", "m": "[명] (고등학교·대학의) 2학년생", "en": "My brother is a *sophomore* in college.", "ko": "우리 형은 대학 *2학년생*이다."}]},
+ {"id": "a", "m": "[명] (고등학교·대학의) 2학년생", "en": "My brother is a *sophomore*, in his second year of college.", "ko": "형은 대학에서 두 번째 해를 보내는 *2학년생*이다."}]},
 {"n":"1980","w":"revenue","confusable":false,"ex":[
  {"id": "a", "m": "[명] (기관의) 수입, 수익", "en": "Tourism brings in most of the island's *revenue*.", "ko": "관광업이 그 섬의 *수입* 대부분을 가져온다."}]},
 {"n":"1981","w":"stagnant","confusable":false,"ex":[
@@ -56,10 +56,9 @@
  {"id": "a", "m": "[형] 풍자적인, 비꼬는", "en": "The *satirical* cartoon made fun of greedy politicians.", "ko": "그 *풍자적인* 만화는 탐욕스러운 정치인들을 조롱했다."}]},
 {"n":"1983","w":"pat","confusable":false,"ex":[
  {"id": "a", "m": "[동] 쓰다듬다, 토닥거리다 / [명] 쓰다듬기, 토닥거리기", "en": "She *patted* the dog and gave it a gentle *pat*.", "ko": "그녀는 개를 *쓰다듬으며* 부드럽게 *토닥거리기*를 해 주었다."}]},
-{"n":"1984","w":"sterile","confusable":false,"ex":[
+{"n":"1984","w":"sterile","confusable":false,"retired":["c"],"ex":[
  {"id": "a", "m": "[형] 살균한", "en": "Doctors use *sterile* tools during surgery.", "ko": "의사들은 수술 중에 *살균한* 도구를 쓴다."},
- {"id": "b", "m": "[형] 불임의", "en": "Mules are almost always *sterile* and cannot have babies.", "ko": "노새는 거의 항상 *불임*이라 새끼를 낳을 수 없다."},
- {"id": "c", "m": "[형] 불모의, 척박한", "en": "Nothing grows in this *sterile* desert soil.", "ko": "이 *척박한* 사막 흙에서는 아무것도 자라지 않는다."}]},
+ {"id": "b", "m": "[형] 불임의; 불모의, 척박한", "en": "Mules are *sterile*, and nothing grows in *sterile* desert soil.", "ko": "노새는 *불임이고*, *척박한* 사막 흙에서는 아무것도 자라지 않는다."}]},
 {"n":"1985","w":"setback","confusable":false,"ex":[
  {"id": "a", "m": "[명] 좌절, 실패, 차질", "en": "The injury was a big *setback* to his career.", "ko": "그 부상은 그의 경력에 큰 *차질*이었다."}]},
 {"n":"1986","w":"courage","confusable":false,"ex":[

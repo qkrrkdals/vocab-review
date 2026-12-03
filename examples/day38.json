@@ -9,7 +9,7 @@
 {"n":"1484","w":"dormitory","confusable":false,"ex":[
  {"id": "a", "m": "[명] 기숙사", "en": "First-year students live in the school *dormitory*.", "ko": "1학년 학생들은 학교 *기숙사*에서 산다."}]},
 {"n":"1485","w":"facilitate","confusable":false,"ex":[
- {"id": "a", "m": "[동] 촉진하다, 용이하게[가능하게] 하다", "en": "Good lighting *facilitates* reading.", "ko": "좋은 조명은 독서를 *용이하게 한다*."}]},
+ {"id": "a", "m": "[동] 촉진하다, 용이하게[가능하게] 하다", "en": "Good lighting *facilitates* reading by making words easy to see.", "ko": "좋은 조명은 글자를 잘 보이게 해서 독서를 *용이하게 한다*."}]},
 {"n":"1486","w":"reflex","confusable":false,"ex":[
  {"id": "a", "m": "[명] 반사 운동, 반사 작용", "en": "Blinking when something flies at you is a *reflex*.", "ko": "무언가 날아올 때 눈을 깜빡이는 것은 *반사 작용*이다."}]},
 {"n":"1487","w":"drastic","confusable":false,"ex":[
@@ -20,15 +20,13 @@
  {"id": "b", "m": "[형] 즉각적인; 시간을 엄수하는", "en": "Thank you for your *prompt* reply.", "ko": "*즉각적인* 답장에 감사드립니다."}]},
 {"n":"1489","w":"compassion","confusable":false,"ex":[
  {"id": "a", "m": "[명] 연민, 동정심", "en": "The nurse treated every patient with *compassion*.", "ko": "그 간호사는 모든 환자를 *연민*을 갖고 대했다."}]},
-{"n":"1490","w":"rehabilitate","confusable":false,"ex":[
+{"n":"1490","w":"rehabilitate","confusable":false,"retired":["c"],"ex":[
  {"id": "a", "m": "[동] 재활 치료를 하다", "en": "Doctors *rehabilitated* the injured player for months.", "ko": "의사들은 부상당한 선수에게 몇 달간 *재활 치료를 했다*."},
- {"id": "b", "m": "[동] 명예를 회복시키다", "en": "The court *rehabilitated* the man after proving him innocent.", "ko": "법원은 그의 무죄를 입증한 뒤 그의 *명예를 회복시켰다*."},
- {"id": "c", "m": "[동] 복원시키다", "en": "The city *rehabilitated* the old river into a park.", "ko": "시는 오래된 강을 공원으로 *복원시켰다*."}]},
+ {"id": "b", "m": "[동] 명예를 회복시키다; 복원시키다", "en": "After the war, they *rehabilitated* the old town and the hero's name.", "ko": "전쟁 후 그들은 옛 마을을 *복원시키고* 그 영웅의 *명예를 회복시켰다*."}]},
 {"n":"1491","w":"deteriorate","confusable":false,"ex":[
  {"id": "a", "m": "[동] 악화되다, 더 나빠지다", "en": "His health *deteriorated* quickly after the winter.", "ko": "겨울이 지나자 그의 건강이 빠르게 *악화되었다*."}]},
-{"n":"1492","w":"expense","confusable":false,"ex":[
- {"id": "a", "m": "[명] 돈, 비용", "en": "We fixed the roof at great *expense*.", "ko": "우리는 큰 *비용*을 들여 지붕을 고쳤다."},
- {"id": "b", "m": "[명] ((~s)) 소요 경비", "en": "The company pays my travel *expenses*.", "ko": "회사가 내 출장 *소요 경비*를 지불한다."}]},
+{"n":"1492","w":"expense","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[명] 돈, 비용; ((~s)) 소요 경비", "en": "Hotel and food *expenses* add up, so travel is a big *expense*.", "ko": "호텔비와 식비 같은 *소요 경비*가 쌓여서 여행은 큰 *비용*이 든다."}]},
 {"n":"1493","w":"decode","confusable":false,"ex":[
  {"id": "a", "m": "[동] (암호 등을) 해독하다", "en": "During the war, experts *decoded* secret enemy messages.", "ko": "전쟁 중에 전문가들이 적의 비밀 메시지를 *해독했다*."},
  {"id": "b", "m": "[동] (외국어를) 이해하다", "en": "I could barely *decode* the menu in French.", "ko": "나는 프랑스어 메뉴를 겨우 *이해할* 수 있었다."}]},

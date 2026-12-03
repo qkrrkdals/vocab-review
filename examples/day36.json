@@ -43,9 +43,8 @@
  {"id": "a", "m": "[형] 신성한, 성스러운, 종교적인; 매우 중요한, 신성시되는", "en": "Cows are *sacred* animals in Hinduism.", "ko": "힌두교에서 소는 *신성한* 동물이다."}]},
 {"n":"1417","w":"feat","confusable":false,"ex":[
  {"id": "a", "m": "[명] (눈부신) 위업, 공적", "en": "Climbing Everest without oxygen is an amazing *feat*.", "ko": "산소 없이 에베레스트에 오르는 것은 놀라운 *위업*이다."}]},
-{"n":"1418","w":"mount","confusable":false,"ex":[
- {"id": "a", "m": "[동] 증가하다", "en": "Debts *mounted* as the shop lost customers.", "ko": "가게가 손님을 잃으면서 빚이 *증가했다*."},
- {"id": "b", "m": "[동] (계획적으로) 시작하다", "en": "Students *mounted* a campaign to save the old library.", "ko": "학생들은 오래된 도서관을 지키려는 운동을 *시작했다*."},
+{"n":"1418","w":"mount","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[동] 증가하다; (계획적으로) 시작하다", "en": "As debts *mounted*, the town *mounted* a campaign to save money.", "ko": "빚이 *증가하자* 마을은 돈을 아끼는 운동을 *시작했다*."},
  {"id": "c", "m": "[동] 올라가다, 올라타다", "en": "The knight *mounted* his horse and rode away.", "ko": "기사는 말에 *올라타* 떠났다."}]},
 {"n":"1419","w":"via","confusable":false,"ex":[
  {"id": "a", "m": "[전] ~을 거쳐, ~을 경유하여; ~을 통하여, ~을 매개로", "en": "We flew to London *via* Dubai.", "ko": "우리는 두바이를 *경유하여* 런던으로 날아갔다."}]},
@@ -68,7 +67,7 @@
 {"n":"1426","w":"possess","confusable":false,"ex":[
  {"id": "a", "m": "[동] 갖추다, 가지다; 소유하다", "en": "She *possesses* great skill as a pianist.", "ko": "그녀는 피아니스트로서 뛰어난 기량을 *갖추고* 있다."}]},
 {"n":"1427","w":"timber","confusable":false,"ex":[
- {"id": "a", "m": "[명] 목재, 재목", "en": "The old house was built of *timber*.", "ko": "그 오래된 집은 *목재*로 지어졌다."}]},
+ {"id": "a", "m": "[명] 목재, 재목", "en": "The old house was built of *timber* from the nearby forest.", "ko": "그 오래된 집은 근처 숲에서 베어 온 *목재*로 지어졌다."}]},
 {"n":"1428","w":"forge","confusable":false,"ex":[
  {"id": "a", "m": "[동] (관계 등을) 구축하다, 맺다", "en": "The two countries *forged* a strong friendship.", "ko": "두 나라는 굳건한 우호 관계를 *맺었다*."},
  {"id": "b", "m": "[동] 위조하다", "en": "He was caught for *forging* his father's signature.", "ko": "그는 아버지의 서명을 *위조하다가* 붙잡혔다."}]},

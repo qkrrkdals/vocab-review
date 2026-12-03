@@ -1,91 +1,90 @@
 {"day":32,"range":"1241–1280","words":[
 {"n":"1241","w":"overturn","confusable":false,"ex":[
- {"id":"a","m":"[동] 뒤집히다, 뒤집다","en":"The strong wind *overturned* our small boat.","ko":"강한 바람이 우리의 작은 배를 *뒤집었다*."}]},
+ {"id": "a", "m": "[동] 뒤집히다, 뒤집다", "en": "The strong wind *overturned* our small boat.", "ko": "강한 바람이 우리의 작은 배를 *뒤집었다*."}]},
 {"n":"1242","w":"confirm","confusable":false,"ex":[
- {"id":"a","m":"[동] (증거를 들어) 확인하다, 입증하다","en":"The test results *confirmed* the doctor's guess.","ko":"검사 결과가 의사의 추측을 *입증했다*."},
- {"id":"b","m":"[동] (예약 등을) 확인[확정]하다","en":"Please call us to *confirm* your reservation.","ko":"전화로 예약을 *확정해* 주세요."}]},
+ {"id": "a", "m": "[동] (증거를 들어) 확인하다, 입증하다", "en": "The test results *confirmed* the doctor's guess.", "ko": "검사 결과가 의사의 추측을 *입증했다*."},
+ {"id": "b", "m": "[동] (예약 등을) 확인[확정]하다", "en": "Please call us to *confirm* your reservation.", "ko": "전화로 예약을 *확정해* 주세요."}]},
 {"n":"1243","w":"adjacent","confusable":false,"ex":[
- {"id":"a","m":"[형] 인접한, 가까운","en":"Our school is *adjacent* to a big park.","ko":"우리 학교는 큰 공원과 *인접해* 있다."}]},
+ {"id": "a", "m": "[형] 인접한, 가까운", "en": "Our school is *adjacent* to a big park.", "ko": "우리 학교는 큰 공원과 *인접해* 있다."}]},
 {"n":"1244","w":"superb","confusable":false,"ex":[
- {"id":"a","m":"[형] 최고의, 대단히 훌륭한 (=excellent)","en":"The view from the mountaintop was *superb*.","ko":"산꼭대기에서 본 경치는 *최고였다*."}]},
+ {"id": "a", "m": "[형] 최고의, 대단히 훌륭한 (=excellent)", "en": "The view from the mountaintop was *superb*.", "ko": "산꼭대기에서 본 경치는 *최고였다*."}]},
 {"n":"1245","w":"accompany","confusable":false,"ex":[
- {"id":"a","m":"[동] 동행하다","en":"My dad *accompanied* me to the hospital.","ko":"아빠가 병원까지 나와 *동행하셨다*."},
- {"id":"b","m":"[동] 동반하다, 동시에 일어나다","en":"Thunder usually *accompanies* lightning.","ko":"천둥은 보통 번개와 *동시에 일어난다*."},
- {"id":"c","m":"[동] 반주하다","en":"She *accompanied* the singer on the piano.","ko":"그녀는 피아노로 가수의 노래를 *반주했다*."}]},
+ {"id": "a", "m": "[동] 동행하다", "en": "My dad *accompanied* me to the hospital.", "ko": "아빠가 병원까지 나와 *동행하셨다*."},
+ {"id": "b", "m": "[동] 동반하다, 동시에 일어나다", "en": "Thunder usually *accompanies* lightning.", "ko": "천둥은 보통 번개와 *동시에 일어난다*."},
+ {"id": "c", "m": "[동] 반주하다", "en": "She *accompanied* the singer on the piano.", "ko": "그녀는 피아노로 가수의 노래를 *반주했다*."}]},
 {"n":"1246","w":"candid","confusable":false,"ex":[
- {"id":"a","m":"[형] 솔직한 (=frank)","en":"Thank you for your *candid* answer.","ko":"*솔직한* 대답 고마워."}]},
+ {"id": "a", "m": "[형] 솔직한 (=frank)", "en": "Thank you for your *candid* answer.", "ko": "*솔직한* 대답 고마워."}]},
 {"n":"1247","w":"sympathy","confusable":false,"ex":[
- {"id":"a","m":"[명] 동정(심), 연민; 공감","en":"I felt deep *sympathy* for the lost child.","ko":"나는 길 잃은 아이에게 깊은 *연민*을 느꼈다."}]},
+ {"id": "a", "m": "[명] 동정(심), 연민; 공감", "en": "I felt deep *sympathy* for the lost child.", "ko": "나는 길 잃은 아이에게 깊은 *연민*을 느꼈다."}]},
 {"n":"1248","w":"deficit","confusable":false,"ex":[
- {"id":"a","m":"[명] 부족(액), 결손; 적자 (↔surplus)","en":"The country has a huge budget *deficit*.","ko":"그 나라는 엄청난 예산 *적자*를 안고 있다."}]},
+ {"id": "a", "m": "[명] 부족(액), 결손; 적자 (↔surplus)", "en": "The country has a huge budget *deficit*.", "ko": "그 나라는 엄청난 예산 *적자*를 안고 있다."}]},
 {"n":"1249","w":"sociology","confusable":false,"ex":[
- {"id":"a","m":"[명] 사회학","en":"She studies *sociology* to understand how groups behave.","ko":"그녀는 집단이 어떻게 행동하는지 알려고 *사회학*을 공부한다."}]},
+ {"id": "a", "m": "[명] 사회학", "en": "She studies *sociology* to understand how groups behave.", "ko": "그녀는 집단이 어떻게 행동하는지 알려고 *사회학*을 공부한다."}]},
 {"n":"1250","w":"casualty","confusable":false,"ex":[
- {"id":"a","m":"[명] 사상자; 피해자 (=victim)","en":"Luckily, the accident caused no *casualties*.","ko":"다행히 그 사고로 *사상자*는 없었다."}]},
+ {"id": "a", "m": "[명] 사상자; 피해자 (=victim)", "en": "Luckily, the accident caused no *casualties*.", "ko": "다행히 그 사고로 *사상자*는 없었다."}]},
 {"n":"1251","w":"confess","confusable":false,"ex":[
- {"id":"a","m":"[동] 자백하다, 고백하다; 인정하다","en":"He finally *confessed* that he broke the window.","ko":"그는 결국 자기가 창문을 깼다고 *자백했다*."}]},
+ {"id": "a", "m": "[동] 자백하다, 고백하다; 인정하다", "en": "He finally *confessed* that he broke the window.", "ko": "그는 결국 자기가 창문을 깼다고 *자백했다*."}]},
 {"n":"1252","w":"span","confusable":false,"ex":[
- {"id":"a","m":"[동] (얼마의 기간에) 걸치다 / [명] 기간","en":"Her career *spanned* five decades, a long *span* of time.","ko":"그녀의 경력은 50년에 *걸쳤는데*, 긴 *기간*이었다."},
- {"id":"b","m":"[명] 폭, 범위","en":"The *span* of the eagle's wings is about two meters.","ko":"그 독수리의 날개 *폭*은 약 2미터다."}]},
+ {"id": "a", "m": "[동] (얼마의 기간에) 걸치다 / [명] 기간", "en": "Her career *spanned* five decades, a long *span* of time.", "ko": "그녀의 경력은 50년에 *걸쳤는데*, 긴 *기간*이었다."},
+ {"id": "b", "m": "[명] 폭, 범위", "en": "The *span* of the eagle's wings is about two meters.", "ko": "그 독수리의 날개 *폭*은 약 2미터다."}]},
 {"n":"1253","w":"confer","confusable":false,"ex":[
- {"id":"a","m":"[동] 상의하다, 의논하다","en":"The doctors *conferred* before the surgery.","ko":"의사들은 수술 전에 *상의했다*."},
- {"id":"b","m":"[동] 수여하다, 부여하다","en":"The university *conferred* a degree on her.","ko":"대학은 그녀에게 학위를 *수여했다*."}]},
+ {"id": "a", "m": "[동] 상의하다, 의논하다", "en": "The doctors *conferred* before the surgery.", "ko": "의사들은 수술 전에 *상의했다*."},
+ {"id": "b", "m": "[동] 수여하다, 부여하다", "en": "The university *conferred* a degree on her.", "ko": "대학은 그녀에게 학위를 *수여했다*."}]},
 {"n":"1254","w":"disparity","confusable":false,"ex":[
- {"id":"a","m":"[명] 격차, 불공평한 차이 (=inequality)","en":"There is a large *disparity* between rich and poor.","ko":"부자와 가난한 사람 사이에 큰 *격차*가 있다."}]},
+ {"id": "a", "m": "[명] 격차, 불공평한 차이 (=inequality)", "en": "There is a large *disparity* between rich and poor.", "ko": "부자와 가난한 사람 사이에 큰 *격차*가 있다."}]},
 {"n":"1255","w":"sentiment","confusable":false,"ex":[
- {"id":"a","m":"[명] 정서, 감정","en":"Public *sentiment* slowly turned against the war.","ko":"대중의 *정서*가 서서히 전쟁에 반대하는 쪽으로 돌아섰다."}]},
+ {"id": "a", "m": "[명] 정서, 감정", "en": "Public *sentiment* slowly turned against the war.", "ko": "대중의 *정서*가 서서히 전쟁에 반대하는 쪽으로 돌아섰다."}]},
 {"n":"1256","w":"verse","confusable":false,"ex":[
- {"id":"a","m":"[명] (시의) 연(聯), (노래의) 절(節); 시(詩), 운문","en":"We sang the first *verse* of the song together.","ko":"우리는 그 노래의 첫 *절*을 함께 불렀다."}]},
+ {"id": "a", "m": "[명] (시의) 연(聯), (노래의) 절(節); 시(詩), 운문", "en": "We sang the first *verse* of the song together.", "ko": "우리는 그 노래의 첫 *절*을 함께 불렀다."}]},
 {"n":"1257","w":"conceit","confusable":false,"ex":[
- {"id":"a","m":"[명] 자만심 (=arrogance)","en":"His *conceit* made him unpopular with his classmates.","ko":"그는 *자만심* 때문에 반 친구들에게 인기가 없었다."}]},
+ {"id": "a", "m": "[명] 자만심 (=arrogance)", "en": "His *conceit*, always saying he was the best, made him unpopular.", "ko": "늘 자기가 최고라고 말하는 그의 *자만심* 때문에 그는 인기가 없었다."}]},
 {"n":"1258","w":"fiber","confusable":false,"ex":[
- {"id":"a","m":"[명] 섬유질, 섬유; (신경·근육 등의) 섬유 조직","en":"Vegetables and beans are rich in *fiber*.","ko":"채소와 콩에는 *섬유질*이 풍부하다."}]},
+ {"id": "a", "m": "[명] 섬유질, 섬유; (신경·근육 등의) 섬유 조직", "en": "Vegetables and beans are rich in *fiber*.", "ko": "채소와 콩에는 *섬유질*이 풍부하다."}]},
 {"n":"1259","w":"external","confusable":false,"ex":[
- {"id":"a","m":"[형] 외부의, 밖의 (↔internal)","en":"This cream is for *external* use only.","ko":"이 크림은 *외부* 사용 전용이다."},
- {"id":"b","m":"[형] 외국의, 대외적인 (↔internal)","en":"The country's *external* trade grew quickly last year.","ko":"작년에 그 나라의 *대외적인* 무역이 빠르게 늘었다."}]},
+ {"id": "a", "m": "[형] 외부의, 밖의 (↔internal)", "en": "This cream is for *external* use only.", "ko": "이 크림은 *외부* 사용 전용이다."},
+ {"id": "b", "m": "[형] 외국의, 대외적인 (↔internal)", "en": "The country's *external* trade grew quickly last year.", "ko": "작년에 그 나라의 *대외적인* 무역이 빠르게 늘었다."}]},
 {"n":"1260","w":"ridiculous","confusable":false,"ex":[
- {"id":"a","m":"[형] 말도 안 되는, 터무니없는","en":"Wearing a winter coat in summer is *ridiculous*.","ko":"여름에 겨울 코트를 입는 것은 *말도 안 된다*."}]},
+ {"id": "a", "m": "[형] 말도 안 되는, 터무니없는", "en": "Wearing a winter coat in summer is *ridiculous*.", "ko": "여름에 겨울 코트를 입는 것은 *말도 안 된다*."}]},
 {"n":"1261","w":"morale","confusable":false,"ex":[
- {"id":"a","m":"[명] 사기, 의욕","en":"Winning the first game boosted the team's *morale*.","ko":"첫 경기에서 이기자 팀의 *사기*가 올랐다."}]},
+ {"id": "a", "m": "[명] 사기, 의욕", "en": "Winning the first game boosted the team's *morale*.", "ko": "첫 경기에서 이기자 팀의 *사기*가 올랐다."}]},
 {"n":"1262","w":"soak","confusable":false,"ex":[
- {"id":"a","m":"[동] 젖다, 적시다; 담그다","en":"*Soak* the beans in water overnight.","ko":"콩을 밤새 물에 *담가* 두세요."},
- {"id":"b","m":"[명] (장시간의) 목욕","en":"After the hike, I enjoyed a long hot *soak*.","ko":"등산을 마치고 나는 오랫동안 따뜻한 *목욕*을 즐겼다."}]},
+ {"id": "a", "m": "[동] 젖다, 적시다; 담그다", "en": "*Soak* the beans in water overnight.", "ko": "콩을 밤새 물에 *담가* 두세요."},
+ {"id": "b", "m": "[명] (장시간의) 목욕", "en": "After the hike, I enjoyed a long hot *soak*.", "ko": "등산을 마치고 나는 오랫동안 따뜻한 *목욕*을 즐겼다."}]},
 {"n":"1263","w":"dairy","confusable":false,"ex":[
- {"id":"a","m":"[명] 낙농장 / [형] 유제품의; 낙농업의","en":"We visited a *dairy* and tasted fresh *dairy* products.","ko":"우리는 *낙농장*을 방문해 신선한 *유제품*을 맛보았다."}]},
+ {"id": "a", "m": "[명] 낙농장; 유제품 회사 / [형] 유제품의; 낙농업의", "en": "We toured a *dairy* that sells fresh milk and other *dairy* products.", "ko": "우리는 신선한 우유와 다른 *유제품의* 상품을 파는 *유제품 회사*를 둘러보았다."}]},
 {"n":"1264","w":"obstruct","confusable":false,"ex":[
- {"id":"a","m":"[동] (길·시야를) 막다 (=block); (일의 진행을) 방해하다 (=hinder)","en":"A fallen tree *obstructed* the road after the storm.","ko":"폭풍 뒤에 쓰러진 나무가 길을 *막았다*."}]},
+ {"id": "a", "m": "[동] (길·시야를) 막다 (=block); (일의 진행을) 방해하다 (=hinder)", "en": "A fallen tree *obstructed* the road after the storm.", "ko": "폭풍 뒤에 쓰러진 나무가 길을 *막았다*."}]},
 {"n":"1265","w":"protest","confusable":false,"ex":[
- {"id":"a","m":"[동] 항의하다, 이의를 제기하다 / [명] 항의, 반대, 시위","en":"Students *protested* the new rule, and the *protest* lasted days.","ko":"학생들은 새 규칙에 *항의했고*, 그 *시위*는 며칠간 이어졌다."}]},
+ {"id": "a", "m": "[동] 항의하다, 이의를 제기하다 / [명] 항의, 반대, 시위", "en": "Students *protested* the new rule, and the *protest* lasted days.", "ko": "학생들은 새 규칙에 *항의했고*, 그 *시위*는 며칠간 이어졌다."}]},
 {"n":"1266","w":"era","confusable":false,"ex":[
- {"id":"a","m":"[명] 시대","en":"The smartphone *era* began around 2007.","ko":"스마트폰 *시대*는 2007년 무렵에 시작되었다."}]},
+ {"id": "a", "m": "[명] 시대", "en": "The smartphone *era* began around 2007.", "ko": "스마트폰 *시대*는 2007년 무렵에 시작되었다."}]},
 {"n":"1267","w":"toxic","confusable":false,"ex":[
- {"id":"a","m":"[형] 유독한, 독성이 있는","en":"Some wild mushrooms are *toxic* to humans.","ko":"어떤 야생 버섯은 사람에게 *독성이 있다*."}]},
+ {"id": "a", "m": "[형] 유독한, 독성이 있는", "en": "Some wild mushrooms are *toxic* to humans.", "ko": "어떤 야생 버섯은 사람에게 *독성이 있다*."}]},
 {"n":"1268","w":"discrepancy","confusable":false,"ex":[
- {"id":"a","m":"[명] 차이, 불일치","en":"There was a *discrepancy* between his story and the facts.","ko":"그의 이야기와 사실 사이에는 *불일치*가 있었다."}]},
+ {"id": "a", "m": "[명] 차이, 불일치", "en": "There was a *discrepancy* between his story and the facts.", "ko": "그의 이야기와 사실 사이에는 *불일치*가 있었다."}]},
 {"n":"1269","w":"counterpart","confusable":false,"ex":[
- {"id":"a","m":"[명] 상대; 대응 관계에 있는 사람[것]","en":"Our minister met her Japanese *counterpart* in Tokyo.","ko":"우리 장관은 도쿄에서 일본 측 *상대*를 만났다."}]},
+ {"id": "a", "m": "[명] 상대; 대응 관계에 있는 사람[것]", "en": "Our minister met her Japanese *counterpart* in Tokyo.", "ko": "우리 장관은 도쿄에서 일본 측 *상대*를 만났다."}]},
 {"n":"1270","w":"diplomatic","confusable":false,"ex":[
- {"id":"a","m":"[형] 외교의, 외교상의","en":"The two countries finally restored *diplomatic* ties.","ko":"두 나라는 마침내 *외교* 관계를 회복했다."},
- {"id":"b","m":"[형] 교섭에 능한 (=tactful)","en":"Our *diplomatic* captain calmed down both angry teams.","ko":"*교섭에 능한* 우리 주장이 화난 두 팀을 진정시켰다."}]},
+ {"id": "a", "m": "[형] 외교의, 외교상의", "en": "The two countries finally restored *diplomatic* ties.", "ko": "두 나라는 마침내 *외교* 관계를 회복했다."},
+ {"id": "b", "m": "[형] 교섭에 능한 (=tactful)", "en": "Our *diplomatic* captain calmed down both angry teams.", "ko": "*교섭에 능한* 우리 주장이 화난 두 팀을 진정시켰다."}]},
 {"n":"1271","w":"betrayal","confusable":false,"ex":[
- {"id":"a","m":"[명] 배신, 배반","en":"Telling her secret to others felt like a *betrayal*.","ko":"그녀의 비밀을 남에게 말한 것은 *배신*처럼 느껴졌다."}]},
+ {"id": "a", "m": "[명] 배신, 배반", "en": "Telling her secret to others felt like a *betrayal*.", "ko": "그녀의 비밀을 남에게 말한 것은 *배신*처럼 느껴졌다."}]},
 {"n":"1272","w":"weird","confusable":false,"ex":[
- {"id":"a","m":"[형] 이상한, 괴상한, 기묘한","en":"I heard a *weird* noise from the kitchen.","ko":"부엌에서 *이상한* 소리가 들렸다."}]},
+ {"id": "a", "m": "[형] 이상한, 괴상한, 기묘한", "en": "I heard a *weird* noise from the kitchen.", "ko": "부엌에서 *이상한* 소리가 들렸다."}]},
 {"n":"1273","w":"commodity","confusable":false,"ex":[
- {"id":"a","m":"[명] 상품, 물품","en":"Coffee is one of the most traded *commodities*.","ko":"커피는 가장 많이 거래되는 *상품* 중 하나다."}]},
+ {"id": "a", "m": "[명] 상품, 물품", "en": "Coffee and oil are *commodities* traded all over the world.", "ko": "커피와 석유는 전 세계에서 거래되는 *상품*이다."}]},
 {"n":"1274","w":"blossom","confusable":false,"ex":[
- {"id":"a","m":"[동] (꽃이) 피다 (=bloom) / [명] 꽃","en":"Cherry trees *blossom* in spring and fill with pink *blossoms*.","ko":"벚나무는 봄에 *꽃이 피어* 분홍 *꽃*으로 가득해진다."},
- {"id":"b","m":"[동] (형편이) 좋아지다","en":"Their friendship *blossomed* during the long trip.","ko":"긴 여행 동안 그들의 우정은 *좋아졌다*."}]},
+ {"id": "a", "m": "[동] (꽃이) 피다 (=bloom) / [명] 꽃", "en": "Cherry trees *blossom* in spring and fill with pink *blossoms*.", "ko": "벚나무는 봄에 *꽃이 피어* 분홍 *꽃*으로 가득해진다."},
+ {"id": "b", "m": "[동] (형편이) 좋아지다", "en": "Their friendship *blossomed* during the long trip.", "ko": "긴 여행 동안 그들의 우정은 *좋아졌다*."}]},
 {"n":"1275","w":"disdain","confusable":false,"ex":[
- {"id":"a","m":"[동] 업신여기다, 무시하다 / [명] 업신여김, 무시 (=contempt)","en":"He *disdains* anyone who earns less money than he does.","ko":"그는 자기보다 돈을 적게 버는 사람은 누구든 *업신여긴다*."}]},
+ {"id": "a", "m": "[동] 업신여기다, 무시하다 / [명] 업신여김, 무시 (=contempt)", "en": "He *disdains* anyone who earns less money than he does.", "ko": "그는 자기보다 돈을 적게 버는 사람은 누구든 *업신여긴다*."}]},
 {"n":"1276","w":"recruit","confusable":false,"ex":[
- {"id":"a","m":"[동] (사원·회원 등을) 모집하다; 징집하다 / [명] 신입 사원; 신병","en":"Our club *recruited* ten new members this year.","ko":"우리 동아리는 올해 신입 회원 10명을 *모집했다*."}]},
+ {"id": "a", "m": "[동] (사원·회원 등을) 모집하다; 징집하다 / [명] 신입 사원; 신병", "en": "Our club *recruited* ten new members this year.", "ko": "우리 동아리는 올해 신입 회원 10명을 *모집했다*."}]},
 {"n":"1277","w":"contempt","confusable":true,"ex":[
- {"id":"a","m":"[명] 경멸, 멸시; 무시","en":"She felt only *contempt* for people who cheat.","ko":"그녀는 부정행위를 하는 사람들에게 *경멸*만 느꼈다."}]},
+ {"id": "a", "m": "[명] 경멸, 멸시; 무시", "en": "She felt only *contempt* for people who cheat.", "ko": "그녀는 부정행위를 하는 사람들에게 *경멸*만 느꼈다."}]},
 {"n":"1278","w":"tempt","confusable":true,"ex":[
- {"id":"a","m":"[동] 유혹하다, 부추기다; 유도하다","en":"Yet even she was *tempted* to cheat on the hard test.","ko":"그런 그녀조차 어려운 시험에서는 부정행위의 *유혹*을 받았다."}]},
+ {"id": "a", "m": "[동] 유혹하다, 부추기다; 유도하다", "en": "Yet even she was *tempted* to cheat on the hard test.", "ko": "그런 그녀조차 어려운 시험에서는 부정행위의 *유혹*을 받았다."}]},
 {"n":"1279","w":"ethnic","confusable":true,"ex":[
- {"id":"a","m":"[형] 인종의, 민족의, 종족의; 민족 전통의, 민속의","en":"Many *ethnic* groups live together in this city.","ko":"이 도시에는 많은 *민족* 집단이 함께 산다."}]},
+ {"id": "a", "m": "[형] 인종의, 민족의, 종족의; 민족 전통의, 민속의", "en": "Many *ethnic* groups live together in this city.", "ko": "이 도시에는 많은 *민족* 집단이 함께 산다."}]},
 {"n":"1280","w":"ethical","confusable":true,"ex":[
- {"id":"a","m":"[형] 윤리적인, 도덕적인 (=moral ↔unethical)","en":"Treating all of them fairly is an *ethical* duty.","ko":"그들 모두를 공정하게 대하는 것은 *윤리적인* 의무다."}]}
-]}
+ {"id": "a", "m": "[형] 윤리적인, 도덕적인 (=moral ↔unethical)", "en": "Treating all of them fairly is an *ethical* duty.", "ko": "그들 모두를 공정하게 대하는 것은 *윤리적인* 의무다."}]}]}

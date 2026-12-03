@@ -14,7 +14,8 @@
 {"n":"1806","w":"deference","confusable":false,"ex":[
  {"id": "a", "m": "[명] 존경[경의](을 표하는 행동)", "en": "He bowed in *deference* to the elderly man.", "ko": "그는 노인에게 *경의*를 표하며 고개 숙였다."}]},
 {"n":"1807","w":"savage","confusable":false,"ex":[
- {"id": "a", "m": "[형] 야만적인, 매우 사나운", "en": "The *savage* dog attacked a child in the park.", "ko": "*매우 사나운* 개가 공원에서 아이를 공격했다."}]},
+ {"id": "a", "m": "[형] 야만적인, 매우 사나운", "en": "The *savage* dog attacked a child in the park.", "ko": "*매우 사나운* 개가 공원에서 아이를 공격했다."},
+ {"id": "b", "m": "[명] 야만인", "en": "Early explorers wrongly called the native people *savages*.", "ko": "초기 탐험가들은 원주민을 *야만인*이라고 잘못 불렀다."}]},
 {"n":"1808","w":"patch","confusable":false,"ex":[
  {"id": "a", "m": "[명] 부분, 조각 / [동] 덧대다", "en": "Mom *patched* my jeans with a *patch* of red cloth.", "ko": "엄마는 빨간 천 *조각*을 내 청바지에 *덧댔다*."},
  {"id": "b", "m": "[명] 작은 땅", "en": "Grandpa grows beans on a *patch* of land behind his house.", "ko": "할아버지는 집 뒤 *작은 땅*에서 콩을 기르신다."}]},
@@ -53,9 +54,8 @@
  {"id": "b", "m": "[동] 증명하다", "en": "Her high grades *testify* to her hard work.", "ko": "그녀의 높은 성적은 그녀의 노력을 *증명한다*."}]},
 {"n":"1823","w":"utilize","confusable":false,"ex":[
  {"id": "a", "m": "[동] 활용하다, 이용하다", "en": "We should *utilize* solar energy more.", "ko": "우리는 태양 에너지를 더 *활용해야* 한다."}]},
-{"n":"1824","w":"condense","confusable":false,"ex":[
- {"id": "a", "m": "[동] (기체가) 응결되다, 응결시키다", "en": "Steam *condenses* into water on a cold window.", "ko": "수증기는 차가운 창문에서 물로 *응결된다*."},
- {"id": "b", "m": "[동] 농축되다, 농축시키다", "en": "*Condensed* milk is thick and very sweet.", "ko": "*농축시킨* 우유는 걸쭉하고 매우 달다."},
+{"n":"1824","w":"condense","confusable":false,"retired":["b"],"ex":[
+ {"id": "a", "m": "[동] (기체가) 응결되다, 응결시키다; 농축되다, 농축시키다", "en": "Steam *condenses* on cold glass, and boiling *condenses* milk.", "ko": "증기는 차가운 유리에 *응결되고*, 끓이면 우유가 *농축된다*."},
  {"id": "c", "m": "[동] 요약하다", "en": "Please *condense* your report into one page.", "ko": "보고서를 한 쪽으로 *요약해* 주세요."}]},
 {"n":"1825","w":"prosper","confusable":false,"ex":[
  {"id": "a", "m": "[동] 번영하다, 번성하다, 번창하다", "en": "The town *prospered* after the railroad arrived.", "ko": "철도가 들어온 뒤 그 마을은 *번영했다*."}]},
@@ -67,7 +67,7 @@
 {"n":"1828","w":"deviant","confusable":false,"ex":[
  {"id": "a", "m": "[형] (정상에서) 벗어난, 일탈적인", "en": "The study looks at *deviant* behavior among teens.", "ko": "그 연구는 십대들의 *일탈적인* 행동을 살펴본다."}]},
 {"n":"1829","w":"downplay","confusable":false,"ex":[
- {"id": "a", "m": "[동] 경시하다, 대단치 않게 생각하다", "en": "The company *downplayed* the safety problem.", "ko": "그 회사는 안전 문제를 *대단치 않게 생각했다*."}]},
+ {"id": "a", "m": "[동] 경시하다, 대단치 않게 생각하다", "en": "The company *downplayed* the problem, saying it was minor.", "ko": "회사는 그 문제가 사소하다며 *대단치 않게 생각했다*."}]},
 {"n":"1830","w":"bouquet","confusable":false,"ex":[
  {"id": "a", "m": "[명] 부케, 꽃다발", "en": "He gave her a *bouquet* of roses.", "ko": "그는 그녀에게 장미 *꽃다발*을 주었다."}]},
 {"n":"1831","w":"debris","confusable":false,"ex":[

@@ -4,7 +4,7 @@
 {"n":"1162","w":"reward","confusable":false,"ex":[
  {"id": "a", "m": "[명] 보상, 포상; 보상금, 사례금 / [동] 보상하다", "en": "He *rewarded* the boy with a $100 *reward*.", "ko": "그는 소년에게 100달러의 *사례금*으로 *보상했다*."}]},
 {"n":"1163","w":"propaganda","confusable":false,"ex":[
- {"id": "a", "m": "[명] (허위·과장된) 선전", "en": "The government spread war *propaganda* on TV.", "ko": "정부는 TV로 전쟁 *선전*을 퍼뜨렸다."}]},
+ {"id": "a", "m": "[명] (허위·과장된) 선전", "en": "The government used *propaganda* on TV to make people hate the enemy.", "ko": "정부는 국민이 적을 미워하게 하려고 TV로 *선전*을 했다."}]},
 {"n":"1164","w":"curriculum","confusable":false,"ex":[
  {"id": "a", "m": "[명] 교육 과정, 교과 과정, 커리큘럼", "en": "Coding is now part of our school *curriculum*.", "ko": "코딩은 이제 우리 학교 *교육 과정*의 일부다."}]},
 {"n":"1165","w":"survey","confusable":false,"ex":[
@@ -19,7 +19,7 @@
 {"n":"1168","w":"boundary","confusable":false,"ex":[
  {"id": "a", "m": "[명] 경계; 한계, 범위", "en": "Science keeps pushing the *boundaries* of human knowledge.", "ko": "과학은 인간 지식의 *한계*를 계속 넓혀 간다."}]},
 {"n":"1169","w":"regime","confusable":false,"ex":[
- {"id": "a", "m": "[명] 정권; 제도, 체제", "en": "The old *regime* fell after months of protests.", "ko": "몇 달간의 시위 끝에 옛 *정권*이 무너졌다."}]},
+ {"id": "a", "m": "[명] 정권; 제도, 체제", "en": "The cruel military *regime* fell after months of protests.", "ko": "몇 달간의 시위 끝에 잔인한 군사 *정권*이 무너졌다."}]},
 {"n":"1170","w":"internalize","confusable":false,"ex":[
  {"id": "a", "m": "[동] (신념·가치 등을) 내면화하다, 내재화하다", "en": "Children *internalize* their parents' values.", "ko": "아이들은 부모의 가치관을 *내면화한다*."}]},
 {"n":"1171","w":"assure","confusable":false,"ex":[
@@ -47,7 +47,7 @@
 {"n":"1181","w":"turmoil","confusable":false,"ex":[
  {"id": "a", "m": "[명] 혼란, 소란", "en": "After the earthquake, the city was in *turmoil*.", "ko": "지진 후에 그 도시는 *혼란*에 빠졌다."}]},
 {"n":"1182","w":"terrify","confusable":false,"ex":[
- {"id": "a", "m": "[동] 무섭게 하다, 겁나게 하다", "en": "Thunder *terrifies* my little dog.", "ko": "천둥은 우리 강아지를 *겁나게 한다*."}]},
+ {"id": "a", "m": "[동] 무섭게 하다, 겁나게 하다", "en": "Thunder *terrifies* my little dog, so he hides under the bed.", "ko": "천둥은 우리 작은 개를 *겁나게 해서* 개가 침대 밑에 숨는다."}]},
 {"n":"1183","w":"agriculture","confusable":false,"ex":[
  {"id": "a", "m": "[명] 농업, 농사", "en": "Most villagers make a living from *agriculture*.", "ko": "대부분의 마을 사람들은 *농업*으로 생계를 꾸린다."}]},
 {"n":"1184","w":"combustion","confusable":false,"ex":[
@@ -59,7 +59,7 @@
  {"id": "a", "m": "[동] 확보하다", "en": "Our team *secured* a place in the final.", "ko": "우리 팀은 결승 진출 자리를 *확보했다*."},
  {"id": "b", "m": "[동] 안전하게 하다 / [형] 안정된, 확실한 (↔insecure); 안전한", "en": "We *secured* the doors so everyone felt *secure*.", "ko": "우리는 모두가 *안전하다고* 느끼도록 문을 *안전하게 했다*."}]},
 {"n":"1187","w":"dispute","confusable":false,"ex":[
- {"id": "a", "m": "[명] 논란, 분쟁", "en": "The neighbors' *dispute* over the fence lasted for years.", "ko": "울타리를 둘러싼 이웃들의 *분쟁*은 몇 년간 이어졌다."},
+ {"id": "a", "m": "[명] 논란, 분쟁 / [동] 논쟁[분쟁]을 벌이다", "en": "The neighbors *disputed* over the fence, and the *dispute* lasted years.", "ko": "이웃들은 울타리를 두고 *분쟁을 벌였고*, 그 *분쟁*은 몇 년이나 이어졌다."},
  {"id": "b", "m": "[동] 반박하다, 이의를 제기하다", "en": "No one *disputes* that exercise is good for you.", "ko": "운동이 몸에 좋다는 것에 *이의를 제기하는* 사람은 없다."}]},
 {"n":"1188","w":"nonliterate","confusable":false,"ex":[
  {"id": "a", "m": "[형] 문자를 가지지 않은, 읽고 쓸 줄 모르는 (↔literate)", "en": "*Nonliterate* societies passed down their history through songs.", "ko": "*문자를 가지지 않은* 사회는 노래로 역사를 전했다."}]},
@@ -89,5 +89,4 @@
  {"id": "a", "m": "[형] 똑똑한, 총명한; 지능이 있는", "en": "My grandpa is *intelligent* and fixes anything quickly.", "ko": "할아버지는 *똑똑하셔서* 무엇이든 빨리 고치신다."},
  {"id": "b", "m": "[형] (기계 등이) 지능적인", "en": "His *intelligent* speaker turns on the lights for him.", "ko": "할아버지의 *지능적인* 스피커는 그를 위해 불을 켜 준다."}]},
 {"n":"1200","w":"intellectual","confusable":true,"ex":[
- {"id": "a", "m": "[형] 지적인, 지성의; 이지적인 / [명] 지식인", "en": "*Intellectuals* often visit him for *intellectual* talks about history.", "ko": "*지식인*들이 역사에 관한 *지적인* 대화를 하러 종종 그를 찾아온다."}]}
-]}
+ {"id": "a", "m": "[형] 지적인, 지성의; 이지적인 / [명] 지식인", "en": "*Intellectuals* often visit him for *intellectual* talks about history.", "ko": "*지식인*들이 역사에 관한 *지적인* 대화를 하러 종종 그를 찾아온다."}]}]}
